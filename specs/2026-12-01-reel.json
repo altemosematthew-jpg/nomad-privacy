@@ -1,0 +1,805 @@
+{
+ "title": "17 tankers hit in Hormuz in November | Supply or fear?",
+ "seed": "2026-12-01-hormuz-tankers-mines-oil-november",
+ "publish_date": "2026-12-01",
+ "cover_scene": 0,
+ "cover_t": 3.6,
+ "scenes": [
+  {
+   "dur": 4.0,
+   "tag": "NOVEMBER 2026 · STRAIT OF HORMUZ",
+   "tag_tone": "red",
+   "hl": "red",
+   "cam": "out",
+   "headline": "17 TANKERS HIT IN HORMUZ.\n[OIL FELL] ANYWAY.",
+   "sub": "A shipping monitor counts 17 tankers struck since 1 November. Oil just had its first monthly loss since June.",
+   "map": {
+    "bbox": [
+     43,
+     18,
+     67,
+     35
+    ],
+    "bbox_to": [
+     53.6,
+     24.3,
+     59.3,
+     28.6
+    ],
+    "tint": {}
+   },
+   "names": [
+    {
+     "lon": 54.6,
+     "lat": 28.2,
+     "text": "Iran",
+     "min_y": 790
+    },
+    {
+     "lon": 57.0,
+     "lat": 23.0,
+     "text": "Oman"
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 56.45,
+     "lat": 26.55,
+     "tone": "red",
+     "t": 0.15
+    }
+   ],
+   "pins": [
+    {
+     "lon": 56.45,
+     "lat": 26.55,
+     "text": "Strait of Hormuz",
+     "tone": "red",
+     "t": 0.15,
+     "dx": 0,
+     "dy": -84,
+     "anchor": "mm",
+     "size": 28
+    }
+   ],
+   "src": "Sources: JMIC via IBTimes, UKMTO via CBS News, Reuters"
+  },
+  {
+   "dur": 5.5,
+   "tag": "MON 30 NOV · TEHRAN'S VERSION",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "IRAN'S REVOLUTIONARY GUARD:\nA 3RD TANKER [HIT A MINE]",
+   "sub": "It says the ship was abandoned after a fire near Ghanam Island, on a route it calls unsafe and illegal.",
+   "map": {
+    "bbox": [
+     54.4,
+     24.9,
+     58.4,
+     28.0
+    ],
+    "bbox_to": [
+     55.2,
+     25.5,
+     57.6,
+     27.4
+    ],
+    "tint": {}
+   },
+   "names": [
+    {
+     "lon": 57.15,
+     "lat": 27.3,
+     "text": "Iran"
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 56.36,
+     "lat": 26.37,
+     "tone": "red",
+     "t": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "lon": 56.36,
+     "lat": 26.37,
+     "text": "Ghanam Island, Oman\n(approx.)",
+     "tone": "red",
+     "t": 0.3,
+     "dx": 0,
+     "dy": 70,
+     "anchor": "mm",
+     "size": 28
+    },
+    {
+     "lon": 56.27,
+     "lat": 27.18,
+     "text": "Bandar Abbas",
+     "tone": "grey",
+     "t": 1.0,
+     "dx": 0,
+     "dy": -34,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "The statement ran on Iran's Tasnim and IRNA\nnews agencies. It named no ship."
+   },
+   "src": "Sources: CNBC, National Herald, The Maritime Executive"
+  },
+  {
+   "dur": 5.5,
+   "tag": "WASHINGTON'S VERSION",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE US: THE ROUTES ARE\n[CLEAR OF MINES]",
+   "sub": "Central Command says it destroyed an Iranian sea drone on Sunday, before it could lay any.",
+   "map": {
+    "bbox": [
+     53.6,
+     24.2,
+     59.4,
+     28.4
+    ],
+    "bbox_to": [
+     54.2,
+     24.7,
+     58.8,
+     28.0
+    ],
+    "tint": {}
+   },
+   "names": [
+    {
+     "lon": 57.2,
+     "lat": 27.9,
+     "text": "Iran"
+    },
+    {
+     "lon": 56.22,
+     "lat": 25.95,
+     "text": "Oman"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       54.9,
+       25.95
+      ],
+      [
+       55.7,
+       26.25
+      ],
+      [
+       56.25,
+       26.52
+      ],
+      [
+       56.6,
+       26.42
+      ],
+      [
+       56.85,
+       25.9
+      ],
+      [
+       57.3,
+       25.1
+      ]
+     ],
+     "tone": "gold",
+     "t0": 0.6,
+     "dur": 1.5,
+     "flow": true,
+     "width": 7
+    }
+   ],
+   "pins": [
+    {
+     "lon": 56.6,
+     "lat": 26.42,
+     "text": "US-backed southern\nroute (approx.)",
+     "tone": "amber",
+     "t": 1.6,
+     "dx": 30,
+     "dy": -10
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.8,
+    "text": "CENTCOM: 4,000+ commercial ships crossed\nunder US protection in recent months"
+   },
+   "src": "Sources: US Central Command via The Maritime Executive, CBS News"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The monitors",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "NO AUTHORITY HAS\n[CONFIRMED] THE MINES",
+   "sub": "That is what the shipping monitor JMIC reports. Its own count is of tankers struck.",
+   "map": {
+    "bbox": [
+     50,
+     21.5,
+     62,
+     30.5
+    ],
+    "bbox_to": [
+     51,
+     22.3,
+     61,
+     29.8
+    ],
+    "tint": {}
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 830,
+    "t": 0.7,
+    "title": "Joint Maritime Information Center (JMIC)",
+    "stat": {
+     "value": 17,
+     "label": "tankers struck in the strait since 1 November",
+     "tone": "red",
+     "size": 200,
+     "notes_t": 1.9,
+     "notes_gap": 1.3,
+     "notes": [
+      "Iran's mine claims: confirmed by no official or national authority, it says.",
+      "A security firm, Vanguard, confirmed one strike: the Saudi-flagged supertanker Dorra."
+     ]
+    }
+   },
+   "src": "Sources: JMIC via IBTimes and Meridian, The Maritime Executive"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The traffic",
+   "tag_tone": "amber",
+   "hl": "red",
+   "headline": "109 CROSSINGS IN 3 DAYS.\n[NORMAL: 138 A DAY]",
+   "sub": "That is JMIC's count for the 72 hours to Sunday, against its average for 2025.",
+   "map": {
+    "bbox": [
+     52,
+     22.8,
+     60.5,
+     29.2
+    ],
+    "bbox_to": [
+     52.8,
+     23.4,
+     59.8,
+     28.7
+    ],
+    "tint": {}
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 880,
+    "t": 0.7,
+    "title": "Ships crossing the strait, per day (JMIC)",
+    "bars": [
+     {
+      "label": "2025 average",
+      "value": "138",
+      "frac": 1.0,
+      "tone": "grey"
+     },
+     {
+      "label": "The 72 hours to Sun 29 Nov",
+      "value": "about 36",
+      "frac": 0.263,
+      "tone": "red"
+     }
+    ]
+   },
+   "src": "Sources: JMIC via CNBC, The Maritime Executive"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The market",
+   "tag_tone": "amber",
+   "hl": "red",
+   "headline": "THE BRENT OIL FUND:\n[−16.8%] IN NOVEMBER",
+   "sub": "Oil had its first monthly loss since June. Reuters says Gulf producers kept exporting despite the attacks.",
+   "map": {
+    "bbox": [
+     44,
+     19,
+     66,
+     34
+    ],
+    "bbox_to": [
+     46,
+     20.4,
+     64,
+     32.6
+    ],
+    "tint": {}
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "h": 600,
+    "t": 0.7,
+    "title": "Brent oil fund (BNO) · close: 30 Oct $71.39, 30 Nov $59.41",
+    "chart": {
+     "series": [
+      [
+       "2026-10-01",
+       62.95
+      ],
+      [
+       "2026-10-02",
+       63.1
+      ],
+      [
+       "2026-10-05",
+       61.45
+      ],
+      [
+       "2026-10-06",
+       61.93
+      ],
+      [
+       "2026-10-07",
+       61.9
+      ],
+      [
+       "2026-10-08",
+       63.64
+      ],
+      [
+       "2026-10-09",
+       63.99
+      ],
+      [
+       "2026-10-12",
+       65.12
+      ],
+      [
+       "2026-10-13",
+       65.1
+      ],
+      [
+       "2026-10-14",
+       65.06
+      ],
+      [
+       "2026-10-15",
+       64.86
+      ],
+      [
+       "2026-10-16",
+       67.19
+      ],
+      [
+       "2026-10-19",
+       67.12
+      ],
+      [
+       "2026-10-20",
+       66.87
+      ],
+      [
+       "2026-10-21",
+       67.05
+      ],
+      [
+       "2026-10-22",
+       68.91
+      ],
+      [
+       "2026-10-23",
+       70.99
+      ],
+      [
+       "2026-10-26",
+       70.07
+      ],
+      [
+       "2026-10-27",
+       69.67
+      ],
+      [
+       "2026-10-28",
+       70.14
+      ],
+      [
+       "2026-10-29",
+       70.76
+      ],
+      [
+       "2026-10-30",
+       71.39
+      ],
+      [
+       "2026-11-02",
+       65.95
+      ],
+      [
+       "2026-11-03",
+       66.11
+      ],
+      [
+       "2026-11-04",
+       60.4
+      ],
+      [
+       "2026-11-05",
+       62.53
+      ],
+      [
+       "2026-11-06",
+       62.22
+      ],
+      [
+       "2026-11-09",
+       58.93
+      ],
+      [
+       "2026-11-10",
+       58.36
+      ],
+      [
+       "2026-11-11",
+       58.75
+      ],
+      [
+       "2026-11-12",
+       61.01
+      ],
+      [
+       "2026-11-13",
+       61.06
+      ],
+      [
+       "2026-11-16",
+       58.66
+      ],
+      [
+       "2026-11-17",
+       58.96
+      ],
+      [
+       "2026-11-18",
+       58.02
+      ],
+      [
+       "2026-11-19",
+       58.84
+      ],
+      [
+       "2026-11-20",
+       59.02
+      ],
+      [
+       "2026-11-23",
+       56.66
+      ],
+      [
+       "2026-11-24",
+       57.75
+      ],
+      [
+       "2026-11-25",
+       59.4
+      ],
+      [
+       "2026-11-27",
+       58.93
+      ],
+      [
+       "2026-11-30",
+       59.41
+      ]
+     ],
+     "tone": "red",
+     "t0": 0.5,
+     "dur": 2.4,
+     "marks": [
+      {
+       "date": "2026-10-30",
+       "text": "$71.39 30 OCT",
+       "tone": "white",
+       "dy": -4,
+       "dx": -210
+      },
+      {
+       "date": "2026-11-30",
+       "text": "$59.41 30 NOV",
+       "tone": "red",
+       "dy": -96,
+       "dx": -120
+      }
+     ]
+    }
+   },
+   "src": "Sources: Robinhood (BNO closes to 30 Nov), Reuters"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The supply",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "GULF OIL EXPORTS ROSE:\n[12.5 MILLION] BARRELS A DAY",
+   "sub": "ANZ's analysts still call that weak. The energy agency IEA expects a surplus as early as this quarter.",
+   "map": {
+    "bbox": [
+     44,
+     20,
+     64,
+     33
+    ],
+    "bbox_to": [
+     45.5,
+     21,
+     62.5,
+     32
+    ],
+    "tint": {}
+   },
+   "names": [
+    {
+     "lon": 54.5,
+     "lat": 30.6,
+     "text": "Iran"
+    },
+    {
+     "lon": 46.0,
+     "lat": 23.6,
+     "text": "Saudi Arabia"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       49.4,
+       28.7
+      ],
+      [
+       51.4,
+       27.1
+      ],
+      [
+       53.6,
+       26.0
+      ],
+      [
+       55.6,
+       26.3
+      ],
+      [
+       56.4,
+       26.6
+      ],
+      [
+       57.0,
+       26.0
+      ],
+      [
+       58.4,
+       24.9
+      ],
+      [
+       60.6,
+       23.6
+      ]
+     ],
+     "tone": "gold",
+     "t0": 0.5,
+     "dur": 1.6,
+     "flow": true,
+     "width": 7
+    }
+   ],
+   "pins": [
+    {
+     "lon": 56.45,
+     "lat": 26.55,
+     "text": "Strait of Hormuz",
+     "tone": "amber",
+     "t": 0.4,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Reuters: exports rose in the week to 27 Nov,\nled by the UAE"
+   },
+   "src": "Sources: Reuters, ANZ via Reuters, IEA via CNBC"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The standoff",
+   "tag_tone": "red",
+   "hl": "red",
+   "headline": "TWO SETS OF RULES,\n[ONE STRAIT]",
+   "sub": "Iran says ships need its permit to cross. The US blocks ships that load at Iranian ports and escorts others.",
+   "map": {
+    "bbox": [
+     50.5,
+     22.6,
+     61.5,
+     30.4
+    ],
+    "bbox_to": [
+     51.5,
+     23.3,
+     60.5,
+     29.8
+    ],
+    "tint": {}
+   },
+   "names": [
+    {
+     "lon": 55.0,
+     "lat": 29.3,
+     "text": "Iran"
+    }
+   ],
+   "rings": [
+    {
+     "lon": 56.45,
+     "lat": 26.55,
+     "r": 70,
+     "tone": "red",
+     "t": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "lon": 56.27,
+     "lat": 27.18,
+     "text": "Bandar Abbas",
+     "tone": "grey",
+     "t": 0.8,
+     "dx": 0,
+     "dy": -110,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1270,
+    "tone": "red",
+    "t": 2.2,
+    "text": "Guard spokesman, via Tasnim: ships crossing “without\ncoordination will certainly encounter an incident”\nCENTCOM: it stays “prepared to protect\nthe freedom of navigation”"
+   },
+   "src": "Sources: Tasnim via IBTimes, CENTCOM via CBS News, Reuters"
+  },
+  {
+   "dur": 5.5,
+   "tag": "What's next",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "OPEC+ PUT OFF ITS\n[2027 TARGETS]",
+   "sub": "Iraq disputes a review of how much each member can pump. Reuters sources say it is weighing leaving OPEC. Baghdad denies it.",
+   "map": {
+    "bbox": [
+     34,
+     15,
+     64,
+     39
+    ],
+    "bbox_to": [
+     36,
+     16.6,
+     62,
+     37.6
+    ],
+    "tint": {}
+   },
+   "names": [
+    {
+     "lon": 54.0,
+     "lat": 32.5,
+     "text": "Iran"
+    }
+   ],
+   "pins": [
+    {
+     "lon": 44.37,
+     "lat": 33.31,
+     "text": "Baghdad",
+     "tone": "amber",
+     "t": 0.4,
+     "dx": 0,
+     "dy": -34,
+     "anchor": "mm"
+    },
+    {
+     "lon": 46.68,
+     "lat": 24.71,
+     "text": "Riyadh",
+     "tone": "amber",
+     "t": 1.0,
+     "dx": 0,
+     "dy": 36,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "The group met on Sunday 29 Nov and left\nits output policy unchanged"
+   },
+   "src": "Sources: Reuters, CNBC"
+  },
+  {
+   "dur": 5.0,
+   "tag": "Your call",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "MORE [SUPPLY] OR\nMORE [FEAR]?",
+   "sub": "What moves oil in December: the barrels getting out, or the attacks? Comment one word.",
+   "map": {
+    "bbox": [
+     42,
+     17,
+     68,
+     36
+    ],
+    "bbox_to": [
+     45,
+     19,
+     65,
+     34
+    ],
+    "tint": {}
+   },
+   "rings": [
+    {
+     "lon": 56.45,
+     "lat": 26.55,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "end": {
+    "t": 1.6,
+    "y": 1330,
+    "handle": "@thegildedticker",
+    "note": "Follow for the next chapter"
+   },
+   "src": "News, not financial advice · prices up to 30 Nov 2026"
+  }
+ ]
+}

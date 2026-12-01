@@ -7,6 +7,7 @@ with `main`. It holds the code that builds the daily Instagram Reels for @thegil
 - `pipeline/tape_reel.py` — "Ten on the Tape" as a Reel. From 21 Nov 2026: a 26–34 second Reel that opens on the
   day's biggest move and gives 3–5 stocks a chart each (ten stocks in the spec still gives the older 36-second one).
 - `pipeline/reel.py` — the map-explainer geopolitics Reel (video, cover and an original synthesized soundtrack).
+- `pipeline/frames.py` — single scenes of a map Reel at full size, to check labels and routes before the full render.
 - `pipeline/finish.py` — film grain, vignette, handle bug and sound effects shared by both Reels.
 - `pipeline/budget.py` — how many posts are left on Metricool's Free plan (20 a month) and how to ration them.
 - `pipeline/mkspec.py` — turns story notes plus Robinhood price history into the Tape spec.

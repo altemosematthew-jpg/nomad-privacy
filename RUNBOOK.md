@@ -245,6 +245,11 @@ Reel, so its reason has to be the best-sourced one.
   capitals with one `[highlight]`, under 8 words, saying who reported it when it is a report. `"reel_sub"`: one
   short plain sentence (it is on screen for 2.4 seconds). Optional `"reel_outro"`
   (default "WHICH ONE ARE\nYOU [WATCHING]?"). The Reel prints `scene 1: $SYM −x.x%` so you can check which stock leads.
+- **A move over 80%** stops the render ("check for a split or bad data"). When it is real (1 Dec 2026: Summit
+  Therapeutics +92% on trial results), check it three ways: the official close and its date, the daily bars around
+  it (no split: the days before sit at the old price and the session bar has heavy volume), and two published
+  closing moves. Then write how you checked in that stock's `"big_move_checked"` field in stories.json. Without
+  the note the spec is refused. If any of the three checks fails, drop the stock.
 - `python3 pipeline/mkspec.py work/stories.json specs/D-tape.json work/<history files>`
 - `python3 pipeline/tape_reel.py specs/D-tape.json out/D/finance --preview` (2 seconds). It stops with a clear
   message if a headline does not fit. **Look at** `out/D/finance/_preview.jpg` and `cover.jpg` with the Read
@@ -373,6 +378,13 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
   put "REPORTS:" in the hook, date every statement that could change ("by early Wednesday"), build the hook on a
   number that stays true whatever is announced (the 16 on the US list since March), and say in the report that the
   official news may land before the Reel goes out. A whole-world map works: `"bbox": [-128, -14, 152, 68]`.
+- The layout check does not know land from sea. Before the full render, look at two or three scenes at full size:
+  `python3 pipeline/frames.py specs/D-reel.json work/check.jpg 1@3.6 3@5.0` (scene number @ seconds). On 1 Dec the
+  label "Oman" sat in the Gulf of Oman until it was moved; a route has to stay on water; a country name that ends
+  up beside the text on the cover can be faded there with `"min_y"` on the name.
+- A quoted phrase that reached you through a translation or an aggregator (1 Dec: Iran's Guard on the "southern
+  route", "unsafe and illegal" in one outlet and "unsafe and unauthorised" in another) goes on screen without
+  quotation marks, as "a route it calls unsafe and illegal".
 - `get_equity_historicals` saves its answer to a file only when it is large. Ask for all the day's symbols in one
   call from about 1 April (about 160 bars each) and it lands in the session's `tool-results/` folder, ready for
   `mkspec.py`, which keeps the last 70 bars.

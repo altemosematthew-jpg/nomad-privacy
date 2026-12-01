@@ -89,8 +89,11 @@ def validate(spec, counts=(10,)):
                 break
         if b[-1][5] <= 0:
             errs.append(f"{s['sym']}: no volume on the session day (interpolated bar?)")
-        if abs(pct(s["close"], s["prev_close"])) > 80:
-            errs.append(f"{s['sym']}: move over 80% - check for a split or bad data")
+        # A move this big is usually a split or bad data. When it is real (1 Dec 2026: SMMT +92% on trial results),
+        # check it (official close, the daily bars around it, two published closing moves) and write how you
+        # checked in the stock's "big_move_checked" field. Without that note the spec is refused.
+        if abs(pct(s["close"], s["prev_close"])) > 80 and not str(s.get("big_move_checked", "")).strip():
+            errs.append(f"{s['sym']}: move over 80% - check for a split or bad data, then say how you checked in \"big_move_checked\"")
     if errs:
         raise SystemExit("SPEC ERRORS:\n  " + "\n  ".join(errs))
 

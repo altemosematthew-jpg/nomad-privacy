@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-01",
+ "built": "2026-12-01 05:36-06:02 CT (scheduled run, started 05:35 CT; Tuesday; the last session was Monday 30 Nov)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled. First posts of December.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 0,
+  "published": 0,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "finance"
+   ],
+   "default": "finance",
+   "remaining": 20,
+   "weekdays_left": 22,
+   "why": "20 left for 22 trading days: one Reel (finance by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec returned an empty list at about 05:37 CT, and for 1 Dec again at about 05:59 CT, just before each createScheduledPost. After the run it returns exactly two posts, both PENDING: the finance Reel at 09:40 and the geopolitics Reel at 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's one-a-day answer is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "0 of 20 published in December so far; today's two will be the 1st and 2nd. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, the gilded-ticker branch's newest commit was the 30 Nov log, the project reference page is unchanged, and getBrandSettings shows no plan."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-11-30",
+  "title": "Ten on the Tape | Summit Therapeutics stock (SMMT) jumped 92% after its lung cancer drug beat Keytruda in a trial",
+  "hook": "$SMMT +92.0% · ITS LUNG CANCER DRUG [BEAT KEYTRUDA] IN A TRIAL",
+  "hook_sub": "Summit says the cancer took a median 4 months longer to worsen.",
+  "tickers": [
+   [
+    "SMMT",
+    92.0
+   ],
+   [
+    "GOOGL",
+    7.35
+   ],
+   [
+    "BE",
+    18.03
+   ],
+   [
+    "LULU",
+    -6.43
+   ],
+   [
+    "LIND",
+    24.84
+   ]
+  ],
+  "headlines": {
+   "SMMT": "Cancer drug beat Keytruda",
+   "GOOGL": "Led the rebound in AI stocks",
+   "BE": "Named in a SpaceX permit filing",
+   "LULU": "Weak Black Friday store traffic",
+   "LIND": "A $41-a-share cash buyout"
+  },
+  "closes": {
+   "SMMT": "10.63 -> 20.41",
+   "GOOGL": "274.96 -> 295.16",
+   "BE": "163.02 -> 192.42",
+   "LULU": "108.01 -> 101.06",
+   "LIND": "32.49 -> 40.56"
+  },
+  "facts_on_screen": {
+   "SMMT": "6.3x normal volume, -30% from 52-week high",
+   "GOOGL": "1.8x normal volume, -28% from 52-week high",
+   "BE": "1.4x normal volume, -45% from 52-week high",
+   "LULU": "1.5x normal volume, -55% from 52-week high",
+   "LIND": "9.0x normal volume, hit a 52-week high"
+  },
+  "indices": "Monday: S&P 500 +0.6% (7,297.49 -> 7,344.73, Robinhood SPX) · Nasdaq +1.4% (Composite 24,129.50 -> 24,479.21, CappNotes and Motley Fool) · Dow +0.1% (50,774.94 -> 50,823.73, CappNotes and Motley Fool; Robinhood DJX 507.75 -> 508.24). Nasdaq 100 +1.27% (26,726.39 -> 27,065.43, Robinhood NDX) is not shown. The caption adds that the S&P 500 lost 3.1% in November, its third monthly loss in a row (CappNotes citing MarketWatch; Reuters; CNBC's headline).",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 449284343,
+  "uuid": "-2037940145985011496",
+  "scheduled_for": "2026-12-01T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-2037940145985011496",
+  "media": "gilded-ticker-media-2026-12/2026-12-01/finance/reel-e6e180c8d9.mp4 (12.2 MB), cover-1b851207e7.jpg (media commit 77273f9, the first commit of the new month's branch)",
+  "spec": "specs/2026-12-01-tape.json",
+  "caption": "specs/2026-12-01-finance-caption.txt",
+  "big_move": "SMMT's +92% tripped the renderer's 'move over 80%' guard. It is real: official close 20.41 (close.date 2026-11-30) against 10.63 on Friday; the split-adjusted bars run 10.3 to 10.6 for the five sessions before and Monday's bar opened at 17.12 on 63.3 million shares; Motley Fool prints 'surged 92% ... closing at $20.41' and CappNotes +92.00%. pipeline/tape.py now lets such a move through only when the stock carries a 'big_move_checked' note (see notes).",
+  "left_out": "Anthropic (ANT +15.9%, CappNotes and Reuters): RUNBOOK step 2 says not to feature Anthropic stories just because they exist, and five other stocks had sourced reasons. Tesla and SpaceX (+3.4% and +3.2% on a Wall Street Journal report of merger talks): smaller moves. Dick's (-8.4%), Bath & Body Works (-8.7%) and Urban Outfitters (-8.6%) fell more than Lululemon, but only Lululemon's fall had a reason two outlets reported. Viasat (+14.3%, a Barclays upgrade), Seagate, Western Digital and Palo Alto Networks (each about +10%, no company news)."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "17 tankers hit in Hormuz in November | Supply or fear?",
+  "hook": "17 TANKERS HIT IN HORMUZ. [OIL FELL] ANYWAY.",
+  "topic": "Attacks on tankers in the Strait of Hormuz and why oil still had its first monthly loss since June. Iran's Revolutionary Guard said early on Monday 30 Nov (statement carried by Tasnim, per CNBC, and by IRNA, per National Herald) that a third tanker had exploded after striking a naval mine off Ghanam Island and was abandoned after a severe fire, on a 'southern route' it called unsafe and illegal (CNBC's wording; 'unsafe and unauthorised' in National Herald); it named no ship. US Central Command said its forces struck an Iranian unmanned surface vessel on Sunday 29 Nov before any mines were laid and that 'Primary transit routes through the Strait of Hormuz remain clear of sea mines'; more than 4,000 commercial vessels crossed under US protection in recent months (The Maritime Executive, CBS News, IBTimes). The Joint Maritime Information Center (JMIC) counts 17 tankers struck in the strait since 1 November, rates the threat 'severe' and says Iran's mine-strike claims have not been confirmed by any official or national authority (IBTimes Australia, Meridian; CBS News attributes the 17 to UKMTO). Vanguard confirmed one strike, on the Saudi-flagged VLCC Dorra (The Maritime Executive). JMIC: 109 crossings in the 72 hours to 29 Nov against an average of about 138 a day in 2025 (CNBC as summarised by KhanList; the 109 also in The Maritime Executive). Reuters (Georgina McCartney, 30 Nov): Brent lost just under 19% and WTI just shy of 21% in November, the first monthly losses since June, as Middle East producers pushed on with exports despite the attacks; Gulf crude exports rose in the week to 27 Nov, led by the UAE, and ANZ says they 'remain weak at 12.5 million barrels per day'. The IEA expects a surplus as early as this quarter (Reuters copy on political.org; CNBC via The Circuitry). Iran requires transit permits from its 'Persian Gulf Strait Authority'; Guard spokesman Hossein Mohebbi told Tasnim: 'Any vessel seeking to pass through without coordination will certainly encounter an incident' (IBTimes); the US keeps its blockade of ships loading at Iranian ports (Reuters) and CENTCOM says it remains 'prepared to protect the freedom of navigation' (CBS News). OPEC+ met on Sunday 29 Nov, left output policy unchanged and put off its 2027 targets after Iraq challenged a capacity review; three people told Reuters Iraq is considering suspending its OPEC membership or leaving, and Baghdad denied it on Monday (Reuters; CNBC via The Circuitry).",
+  "market_scene": "BNO (United States Brent Oil Fund, 'the Brent oil fund' on screen) official closes: 71.39 on Fri 30 Oct -> 59.41 on Mon 30 Nov = -16.8% in November (+0.8% on Monday, from 58.93). Chart shows 1 Oct to 30 Nov closes. Brent futures fell just under 19% in the month (Reuters); they are not on screen because the chart is the fund (rule 3).",
+  "question": "SUPPLY or FEAR?",
+  "first_comment": "SUPPLY or FEAR? One word.",
+  "seconds": 53.5,
+  "scenes": 10,
+  "metricool_id": 449284770,
+  "uuid": "404792313045467992",
+  "scheduled_for": "2026-12-01T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=404792313045467992",
+  "media": "gilded-ticker-media-2026-12/2026-12-01/reel/reel-2cc7a3d2ba.mp4 (30.0 MB), cover-cf0be1e811.jpg (media commit 77273f9)",
+  "spec": "specs/2026-12-01-reel.json",
+  "caption": "specs/2026-12-01-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the US chip rule (17 Nov), the Trump-Xi-Putin summit and its declaration (18 and 20 Nov), the Saudi-Houthi strikes (21 Nov), the Russian missiles in Poland (22 Nov), Taiwan's short-sale ban (23 Nov), the warship sunk at Benghazi (24 Nov) and the US tariff reports (25 Nov, built but never published). The Strait of Hormuz was none of them. The 21 Nov Reel also explained why oil fell after an attack; this one is a different place, a different dispute (two versions of the same strait) and a month's price move, with a different question.",
+  "other_topics_seen": "Spain's election (CappNotes: the People's Party and Vox won an outright majority; the IBEX 35 closed flat) and the OPEC+ split, which became scene 9."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "Whether Metricool's allowance really reset on 1 December. Both posts were accepted as PENDING, which proves nothing (Metricool accepted the 25 Nov Reels too and failed them at their time). The proof is their status after 09:40 and 11:40 today: tomorrow's run must look first.",
+  "The Hormuz story is live. Iran's mine claims are unconfirmed and both sides may say more before 11:40. The Reel dates and attributes each statement (Iran's Guard on Monday 30 Nov, Central Command on Sunday's strike) and its numbers are a month's count and a month's price move, which a new statement does not change.",
+  "The figure of about 138 crossings a day in 2025 reached this run through one outlet (CNBC, as summarised by the aggregator KhanList). The 109 crossings in 72 hours are in two.",
+  "cnbc.com and centcom.mil could not be opened by the session's fetch helper (client_error). CNBC's reporting was read through KhanList's summary, The Circuitry and search-result headlines; Central Command's statement as quoted by The Maritime Executive, CBS News and IBTimes.",
+  "Summit: only the 8-K's Item 8.01 text was read, not its press-release and slide exhibits. It says nothing about overall survival, so neither does the Reel. Motley Fool notes that FDA approval 'remains a significant hurdle'.",
+  "The project's memory could not be read from this session (the Projects tool has no memory route here), so an answer the owner gave in a chat and that was saved only there would not have been seen."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (official closes, close.date 2026-11-30, for SPY, QQQ, DIA and 20 candidates), get_equity_historicals (17 symbols, daily bars 1 Apr to 30 Nov), get_equity_fundamentals (market_date 2026-11-30), get_index_quotes and get_index_historicals (SPX, NDX, DJX).",
+  "Market wraps for Monday 30 Nov 2026: CappNotes Closing Look (cappnotes.substack.com); Motley Fool, 'Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008' (RJ Fulton); Reuters via MarketScreener, 'Wall Street ends up, led by rebounding Alphabet, other AI stocks' (read as the fetch helper's summary of the article body).",
+  "Stocks: Summit Therapeutics Form 8-K of 30 Nov 2026 (sec.gov); Motley Fool on Summit via Yahoo Finance; Motley Fool on Alphabet (Robert Izquierdo); Lindblad Expeditions press release of 30 Nov 2026 (SEC, exhibit 99.1); FinanceFeeds on Bloom Energy (citing Bloomberg); FashionUnited (citing Bloomberg), StockTwits via Yahoo Finance and Wisevoter on Nike and Lululemon.",
+  "Hormuz: The Maritime Executive, 'U.S. Strikes Unmanned Vessel Laying Mines in the Strait of Hormuz' (30 Nov); IBTimes Australia, 'Strait of Hormuz Still Choked as US Destroys Iranian Mine-Laying Drone and 17 Tankers Are Hit in One Month' (1 Dec); CBS News via Yahoo, 'Iran threatens to inflict greatest economic crisis of century' (1 Dec); National Herald, 'Iran's IRGC says third oil tanker hit mine in Strait of Hormuz' (30 Nov); Meridian (30 Nov); KhanList's summary of CNBC's 'Third tanker hits naval mine in Strait of Hormuz, IRGC claims' (30 Nov); Wikipedia, '2026 Strait of Hormuz campaign' (background only).",
+  "Oil: Reuters via Yahoo Finance, 'Oil falls and marks first monthly loss since June on Middle East exports' (30 Nov); political.org, 'Oil Rises More Than $1 as Hormuz Shipping Attacks Offset Supply Glut Fears' (30 Nov); The Circuitry citing CNBC, 'Brent settles at $95.66 and WTI at $82.40 after a 21% November drop' (30 Nov).",
+  "Metricool: getScheduledPosts (1 to 31 Dec and 1 Dec, before and after), getBrandSettings, createScheduledPost twice. Project reference page claude/gilded-ticker-daily-format.md (read only)."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:36 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused.",
+  "pipeline/tape_reel.py already existed. Code changed today: pipeline/tape.py (the 'move over 80%' guard now passes only when the stock has a 'big_move_checked' note saying how the move was verified; without the note it still stops) and pipeline/frames.py (new: renders single scenes of a map Reel at full size so labels and routes can be checked before the full render). RUNBOOK.md: one bullet in step 4 (the 80% guard) and two under 'Things learned the hard way' (check names and routes at full size; no quotation marks around a phrase that came through a translation).",
+  "Map fixes found by looking at full-size frames: the label 'Oman' first sat in the Gulf of Oman and was moved onto land; the US-backed route was moved closer to the Omani side; Ghanam Island is marked approximate.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "gilded-ticker-media-2026-12 is new: publish.py started it with a README and today's four files. gilded-ticker-media-2026-11 was not touched.",
+  "Next run, Wednesday 2 December. Step 0 first: read the status of today's two Reels. PUBLISHED means the allowance reset: count N = 2 and carry on (4 of 20 after tomorrow). ERROR with the limit message means it did not: build nothing and report the message word for word. The two ERROR Reels of 25 Nov and the 12 Nov draft are November posts and do not count.",
+  "Report pushed to the owner's phone: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, what is uncertain, and that he can delete or edit either Reel in Metricool."
+ ]
+}
