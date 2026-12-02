@@ -1,0 +1,654 @@
+{
+ "title": "China puts its advanced robots under export licences | Security or leverage?",
+ "seed": "2026-12-02-china-robot-export-licences",
+ "publish_date": "2026-12-02",
+ "cover_scene": 0,
+ "cover_t": 3.6,
+ "scenes": [
+  {
+   "dur": 4.0,
+   "tag": "MON 30 NOV · BEIJING",
+   "tag_tone": "red",
+   "hl": "red",
+   "cam": "out",
+   "headline": "ROBOT DOGS: NEARLY 70% CHINESE.\n[BEIJING JUST LIMITED EXPORTS]",
+   "sub": "That share of world sales is Beijing's own figure. From 29 December its most capable legged robots need an export licence.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     98,
+     20,
+     127,
+     45
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "names": [
+    {
+     "lon": 104.0,
+     "lat": 34.0,
+     "text": "China"
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "tone": "red",
+     "t": 0.15
+    }
+   ],
+   "pins": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Beijing",
+     "tone": "red",
+     "t": 0.15,
+     "dx": 0,
+     "dy": -70,
+     "anchor": "mm",
+     "size": 28
+    }
+   ],
+   "src": "Sources: AP, China's State Council Information Office via AP"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The rule",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "A LICENCE TO EXPORT\n[ADVANCED ROBOTS]",
+   "sub": "China's commerce ministry and customs agency announced it late on Monday. It takes effect on 29 December.",
+   "map": {
+    "bbox": [
+     100,
+     18,
+     129,
+     46
+    ],
+    "bbox_to": [
+     104,
+     21,
+     127,
+     44
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "names": [
+    {
+     "lon": 108.0,
+     "lat": 33.0,
+     "text": "China"
+    }
+   ],
+   "pins": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Beijing",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Announcement No. 63 of 2026, issued with\nthe State Council's approval"
+   },
+   "src": "Sources: AP, Bloomberg via TNW"
+  },
+  {
+   "dur": 5.5,
+   "tag": "What it covers",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "WHAT COUNTS AS\n[ADVANCED]?",
+   "sub": "A legged robot needs a licence if it passes any one of these marks.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     76,
+     16,
+     134,
+     52
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "t": 0.6,
+    "title": "Any one is enough (AP)",
+    "list": [
+     {
+      "text": "Weighs 80 kg or more with batteries",
+      "t": 0.9
+     },
+     {
+      "text": "Top speed of 20 km/h or more",
+      "t": 1.7
+     },
+     {
+      "text": "Runs in −30°C cold or 55°C heat",
+      "t": 2.5
+     },
+     {
+      "text": "Jumps 60 cm or climbs 30 cm",
+      "t": 3.3
+     }
+    ]
+   },
+   "src": "Sources: AP, Bloomberg via TNW"
+  },
+  {
+   "dur": 5.5,
+   "tag": "Beijing's reason",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "BEIJING: THESE ROBOTS HAVE\n[MILITARY USES]",
+   "sub": "The commerce ministry names reconnaissance and bomb disposal. It says exports that meet the rules will be approved.",
+   "map": {
+    "bbox": [
+     103,
+     27,
+     129,
+     47
+    ],
+    "bbox_to": [
+     107,
+     30,
+     126,
+     45
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Commerce ministry",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1310,
+    "tone": "amber",
+    "t": 2.8,
+    "text": "A Georgetown researcher, to Bloomberg: China is\nputting controls on technologies its firms\nplay a key role in making"
+   },
+   "src": "Sources: AP, Bloomberg via TNW"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The market",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "CHINA'S ROBOT MAKERS FELL.\nA US ROBOT FUND [ROSE 1.7%]",
+   "sub": "Unitree lost over 8% and UBTech over 3% on Tuesday, AP reports. KOID, a US-listed humanoid robot fund, rose that day.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     76,
+     16,
+     134,
+     52
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "h": 600,
+    "t": 0.7,
+    "title": "Robot fund (KOID) · close: 30 Nov $33.33, 1 Dec $33.90",
+    "chart": {
+     "series": [
+      [
+       "2026-10-01",
+       35.96
+      ],
+      [
+       "2026-10-02",
+       36.74
+      ],
+      [
+       "2026-10-05",
+       36.85
+      ],
+      [
+       "2026-10-06",
+       37.02
+      ],
+      [
+       "2026-10-07",
+       36.17
+      ],
+      [
+       "2026-10-08",
+       34.96
+      ],
+      [
+       "2026-10-09",
+       35.42
+      ],
+      [
+       "2026-10-12",
+       34.68
+      ],
+      [
+       "2026-10-13",
+       34.67
+      ],
+      [
+       "2026-10-14",
+       33.36
+      ],
+      [
+       "2026-10-15",
+       32.87
+      ],
+      [
+       "2026-10-16",
+       32.47
+      ],
+      [
+       "2026-10-19",
+       33.05
+      ],
+      [
+       "2026-10-20",
+       33.58
+      ],
+      [
+       "2026-10-21",
+       33.91
+      ],
+      [
+       "2026-10-22",
+       32.48
+      ],
+      [
+       "2026-10-23",
+       33.21
+      ],
+      [
+       "2026-10-26",
+       33.75
+      ],
+      [
+       "2026-10-27",
+       34.48
+      ],
+      [
+       "2026-10-28",
+       35.25
+      ],
+      [
+       "2026-10-29",
+       34.83
+      ],
+      [
+       "2026-10-30",
+       33.385
+      ],
+      [
+       "2026-11-02",
+       33.6
+      ],
+      [
+       "2026-11-03",
+       33.67
+      ],
+      [
+       "2026-11-04",
+       33.64
+      ],
+      [
+       "2026-11-05",
+       31.4
+      ],
+      [
+       "2026-11-06",
+       31.97
+      ],
+      [
+       "2026-11-09",
+       33.65
+      ],
+      [
+       "2026-11-10",
+       33.48
+      ],
+      [
+       "2026-11-11",
+       34.44
+      ],
+      [
+       "2026-11-12",
+       33.5669
+      ],
+      [
+       "2026-11-13",
+       33.1122
+      ],
+      [
+       "2026-11-16",
+       31.88
+      ],
+      [
+       "2026-11-17",
+       31.03
+      ],
+      [
+       "2026-11-18",
+       31.26
+      ],
+      [
+       "2026-11-19",
+       30.7
+      ],
+      [
+       "2026-11-20",
+       28.68
+      ],
+      [
+       "2026-11-23",
+       31.54
+      ],
+      [
+       "2026-11-24",
+       30.86
+      ],
+      [
+       "2026-11-25",
+       30.62
+      ],
+      [
+       "2026-11-27",
+       32.15
+      ],
+      [
+       "2026-11-30",
+       33.33
+      ],
+      [
+       "2026-12-01",
+       33.9
+      ]
+     ],
+     "tone": "amber",
+     "t0": 0.5,
+     "dur": 2.4,
+     "marks": [
+      {
+       "date": "2026-10-01",
+       "text": "$35.96 1 OCT",
+       "tone": "white",
+       "dy": 70,
+       "dx": 150
+      },
+      {
+       "date": "2026-12-01",
+       "text": "$33.90 1 DEC",
+       "tone": "amber",
+       "dy": -96,
+       "dx": -120
+      }
+     ]
+    }
+   },
+   "src": "Sources: Robinhood (KOID closes to 1 Dec), AP"
+  },
+  {
+   "dur": 5.5,
+   "tag": "Washington",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE US BLOCKED NEW\n[FOREIGN ROBOTS] IN JULY",
+   "sub": "The FCC cited national security. Its ban, aimed at China, blocks new foreign-made humanoids and robot dogs.",
+   "map": {
+    "bbox": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "bbox_to": [
+     -116,
+     24,
+     -66,
+     50
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1270,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Mon 30 Nov: a US advisory says China's new\nbusiness rules mark “a significant deterioration”\nin its investment climate.\nBeijing calls the accusations unwarranted."
+   },
+   "src": "Sources: AP, TNW, AFP, MENAFN"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The catch",
+   "tag_tone": "red",
+   "hl": "red",
+   "headline": "HUMANOIDS LOOK\n[MOSTLY EXEMPT]",
+   "sub": "AP: finished two-legged robots appear broadly exempted. UBTech reports no direct impact so far.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     76,
+     16,
+     134,
+     52
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.7,
+    "title": "China's humanoid robots (AP)",
+    "stat": {
+     "text": "400+",
+     "label": "humanoid models, over half the world's total",
+     "tone": "amber",
+     "size": 180,
+     "notes_t": 1.9,
+     "notes_gap": 1.3,
+     "notes": [
+      "Still restricted: some joints and design know-how for legged robots.",
+      "Unitree makes more than 40% of its sales abroad."
+     ]
+    }
+   },
+   "src": "Sources: AP, Bloomberg via TNW"
+  },
+  {
+   "dur": 5.5,
+   "tag": "What's next",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE RULE STARTS [29 DEC].\nTRUMP AND XI MAY MEET FIRST.",
+   "sub": "They are expected to meet at the G20 summit in Miami in mid-December, AFP and AP report.",
+   "map": {
+    "bbox": [
+     -128,
+     -14,
+     152,
+     68
+    ],
+    "tint": {
+     "CHN": "gold",
+     "USA": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -80.19,
+     "lat": 25.76,
+     "text": "Miami · G20 summit",
+     "tone": "amber",
+     "t": 0.5,
+     "dx": 0,
+     "dy": 40,
+     "anchor": "mm"
+    },
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Beijing",
+     "tone": "amber",
+     "t": 1.1,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "It would be their fourth meeting this year (AFP)"
+   },
+   "src": "Sources: AFP, AP via TNW",
+   "routes": [
+    {
+     "points": [
+      [
+       116.4,
+       39.9
+      ],
+      [
+       -80.19,
+       25.76
+      ]
+     ],
+     "arc": 0.16,
+     "tone": "gold",
+     "t0": 1.3,
+     "dur": 1.6,
+     "dash": true,
+     "width": 5
+    }
+   ]
+  },
+  {
+   "dur": 5.0,
+   "tag": "Your call",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "[SECURITY] OR\n[LEVERAGE]?",
+   "sub": "Is Beijing guarding military technology, or building bargaining power? Comment one word.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     80,
+     17,
+     134,
+     51
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "rings": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "end": {
+    "t": 1.6,
+    "y": 1330,
+    "handle": "@thegildedticker",
+    "note": "Follow for the next chapter"
+   },
+   "src": "News, not financial advice · prices up to 1 Dec 2026"
+  }
+ ]
+}

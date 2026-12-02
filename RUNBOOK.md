@@ -78,6 +78,9 @@ both Reels every day ("create exactly these two Reels") and does not mention the
   20 are PUBLISHED, stop as above. If one of yesterday's posts shows ERROR, report its `detailedStatus` word for
   word. If a `createScheduledPost` call is refused with a plan or limit error: no retry, no workaround, report its
   exact message; if that happens on the first Reel, do not create the second.
+- **2 Dec: the allowance did reset.** Both 1 Dec Reels show PUBLISHED with Instagram links, so December started
+  at 0 of 20 as the help centre says. Keep counting N every morning (step 0): at two a day the 20th post goes out
+  on 10 December.
 - **The owner's choice** (put to him in the 26 Nov report; when he answers, write his answer here, delete the
   bullets above and act on it):
   1. Upgrade Metricool. Its pricing page (26 Nov) lists the Starter plan with unlimited scheduling, "From
@@ -385,6 +388,15 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
 - A quoted phrase that reached you through a translation or an aggregator (1 Dec: Iran's Guard on the "southern
   route", "unsafe and illegal" in one outlet and "unsafe and unauthorised" in another) goes on screen without
   quotation marks, as "a route it calls unsafe and illegal".
+- News that lands after the close has no session move (1 Dec 2026: Berkshire Hathaway said at 6:01 PM ET that
+  Warren Buffett had died). It gets no card in the finance Reel: one attributed sentence in the caption's day line,
+  and a line in the report so the owner can decide on a post of his own.
+- Check that the hook's number belongs to what a rule really covers. On 2 Dec outlets led China's robot export
+  rule with humanoids (97% of shipments, Bloomberg), but AP reported that finished humanoids look exempt. The hook
+  used the robot-dog share of world sales (nearly 70%, AP) instead.
+- A market scene can show a fund that did not react (2 Dec: the US-listed robot fund KOID rose while Unitree fell
+  in Shanghai). Then the headline's only number is the fund's own move; the foreign shares go in the sub with their source.
+- The session refuses `rm` with a wildcard inside `work/`. Write check frames to a new folder name instead.
 - `get_equity_historicals` saves its answer to a file only when it is large. Ask for all the day's symbols in one
   call from about 1 April (about 160 bars each) and it lands in the session's `tool-results/` folder, ready for
   `mkspec.py`, which keeps the last 70 bars.

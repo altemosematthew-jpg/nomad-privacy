@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-02",
+ "built": "2026-12-02 05:35-06:02 CT (scheduled run, started 05:35 CT; Wednesday; the last session was Tuesday 1 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 2,
+  "published": 2,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "geo"
+   ],
+   "default": "geo",
+   "remaining": 18,
+   "weekdays_left": 21,
+   "why": "18 left for 21 trading days: one Reel (geo by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:38 CT returned two posts, both PUBLISHED with Instagram links: the finance Reel of 1 Dec (id 449284343, https://www.instagram.com/reel/DgaUtP9B1GN/) and the geopolitics Reel of 1 Dec (id 449284770, https://www.instagram.com/reel/DgaicIct8wq/). So Metricool's allowance did reset on 1 December. getScheduledPosts for 2 Dec returned an empty list at about 06:00 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run the month's list has four posts: two PUBLISHED (1 Dec), two PENDING (2 Dec, 09:40 and 11:40).",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's one-a-day answer is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "2 of 20 published in December; today's two will be the 3rd and 4th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, the gilded-ticker branch's newest commit was the 1 Dec log, the project reference page is unchanged, and the project's memory cannot be read from this session."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-01",
+  "title": "Ten on the Tape | Vaxcyte stock (PCVX) fell 23% after its infant vaccine missed on four strains",
+  "hook": "$PCVX -23.1% · ITS INFANT VACCINE [MISSED] ON 4 STRAINS",
+  "hook_sub": "Four strains missed the benchmark against Pfizer's Prevnar 20 in a Phase 2 trial.",
+  "tickers": [
+   [
+    "PCVX",
+    -23.12
+   ],
+   [
+    "CBRS",
+    17.29
+   ],
+   [
+    "HUT",
+    15.21
+   ],
+   [
+    "RBRK",
+    -13.6
+   ],
+   [
+    "SNAP",
+    11.03
+   ]
+  ],
+  "headlines": {
+   "PCVX": "Vaccine missed on 4 strains",
+   "CBRS": "A multi-year Nvidia deal",
+   "HUT": "A $7.2 billion AI lease",
+   "RBRK": "Forecast below last quarter",
+   "SNAP": "Wells Fargo lifts its target"
+  },
+  "closes": {
+   "PCVX": "65.04 -> 50.00",
+   "CBRS": "99.56 -> 116.77",
+   "HUT": "56.35 -> 64.92",
+   "RBRK": "116.73 -> 100.85",
+   "SNAP": "5.35 -> 5.94"
+  },
+  "facts_on_screen": {
+   "PCVX": "7.6x normal volume, -45% from 52-week high",
+   "CBRS": "2.4x normal volume, -70% from 52-week high",
+   "HUT": "1.2x normal volume, -54% from 52-week high",
+   "RBRK": "4.1x normal volume, -28% from 52-week high",
+   "SNAP": "1.2x normal volume, -35% from 52-week high"
+  },
+  "indices": "Tuesday: S&P 500 +0.8% (7,344.73 -> 7,404.20, Robinhood SPX; Reuters +0.81%) · Nasdaq +1.3% (Composite 24,479.21 -> 24,800.05, Reuters and Motley Fool) · Dow +0.2% (50,823.73 -> 50,935.33, Reuters and Motley Fool; Robinhood DJX 508.24 -> 509.35). Nasdaq 100 +1.69% (Robinhood NDX) is not shown.",
+  "caption_day_line": "Stocks rose for a third day on Tuesday as chip and AI names kept recovering (Reuters: third straight day, AI-linked shares extended their recovery, chip index +4.7%). After the close, Berkshire Hathaway said Warren Buffett had died at 96 (Berkshire's release at 6:01 PM ET, per StockTitan's live blog; Reuters: 'died peacefully on Tuesday at the age of 96, Berkshire said').",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 450872309,
+  "uuid": "8176446396066909665",
+  "scheduled_for": "2026-12-02T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=8176446396066909665",
+  "media": "gilded-ticker-media-2026-12/2026-12-02/finance/reel-b1ba0deaf5.mp4 (12.1 MB), cover-12e9f276bf.jpg (media commit 38b8c79)",
+  "spec": "specs/2026-12-02-tape.json",
+  "caption": "specs/2026-12-02-finance-caption.txt",
+  "left_out": "American Bitcoin (ABTC +44.67%, the day's biggest move among the candidates): it is the same story as Hut 8 (Hut 8 pays it up to $460 million to leave its sites, The Block), it is worth about $425 million (Robinhood), under the $1 billion the runbook prefers, and Reuters' wrap led with Hut 8. Bloom Energy (+18.09%, 192.42 -> 227.22): in yesterday's Reel, and Reuters and Motley Fool give the same SpaceX report as the reason, so no new news. Aehr Test Systems (+16.55%, a first order from OpenLight Photonics) and Progress Software (-14.29%, a new chief executive): smaller companies. Trump Media (+15.24%, paid off $883.5 million of convertible notes): left out to keep the Reel out of politics. Sol-Gel (+36.71%) and SEALSQ (+27.59%, an Anthropic-related story): small. Nio (-7.27%): closed at $2.68, under the $3 floor. Dell (+7.49%), Strategy (+7.34%), Robinhood (+6.52%, weekend trading from January), Marvell (+6.03% before results, then down after hours), Cardinal Health (-5.53%), Microsoft (-2.41%), Nvidia (+2.70%): smaller moves. After-hours movers on results (GitLab about +28%, Credo, MongoDB, Okta, Marvell down) belong to Wednesday's session.",
+  "buffett": "Berkshire Hathaway said on Tuesday evening that Warren Buffett had died at 96. The news came after the close, so Tuesday's session has no Berkshire move (BRK.B closed at 573.72, -0.07%). The Reel has no card for it; the caption carries one attributed sentence. If Berkshire's shares move on Wednesday, that is a candidate for Thursday's Reel."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "China puts its advanced robots under export licences | Security or leverage?",
+  "hook": "ROBOT DOGS: NEARLY 70% CHINESE. [BEIJING JUST LIMITED EXPORTS]",
+  "topic": "China's export licences for advanced legged robots. AP (Chan Ho-Him, 1 Dec 2026, read as reprinted by Fast Company): 'The measures take effect on Dec. 29, China's commerce ministry and its customs agency announced late Monday.' Licences are needed to export legged or wheel-legged robots that meet any one of several marks (80 kg or more with batteries; stable operation at 55 C or higher or -30 C or lower; top speed of 20 km/h or more; a jump of 60 cm or more; climbing of 30 cm or more), plus some technology, including 'intelligent flexible joints'. The government says the items can be used 'for military applications such as reconnaissance' and have 'clear dual-use attributes'. 'Exports of finished two-legged humanoid robots appear to be broadly exempted, reflecting their limited potential for military uses.' 'Quadruped robots developed by China account for nearly 70% of global sales, the State Council Information Office said in July.' 'China's more than 400 humanoid robot models represent more than half of the global total.' Unitree 'said overseas revenue accounted for more than 40% of its total sales'. 'Unitree's share price fell over 8% on Tuesday, while UBTech shed more than 3%.' UBTech said 'the new measures have no direct impact on its overall business or product offerings so far'. 'In July, the U.S. Federal Communications Commission announced a ban on advanced robot imports targeting China, effectively blocking imports of new models of foreign-made humanoids and quadruped robots for national security reasons.' TNW (Alina Maria Stan, 1 Dec 2026, citing Bloomberg): Announcement No. 63 of 2026 of the Ministry of Commerce and the General Administration of Customs, approved by the State Council; a spokesperson said the items 'can be used in military fields such as reconnaissance and explosive ordnance disposal', that China had told its export-control dialogue partners and that it will approve applications that meet the rules; Georgetown's Jacob Feldgoise told Bloomberg that China is systematically identifying and controlling technologies its firms play a key role in producing ('robotics is no exception'); Unitree fell as much as 9.2% in Shanghai and UBTech as much as 5.6% in Hong Kong; Chinese firms made 97% of the humanoid robots shipped in the first three quarters of 2026 (not used: humanoids look exempt). The same Monday the US State Department, Homeland Security and the Trade Representative issued a 'China Business Advisory' saying six State Council decrees 'mark a significant deterioration in China's investment climate' (TNW; AFP via Daily Tribune). China's foreign ministry spokesperson Mao Ning said on Tuesday that the US 'made unwarranted accusations against China's legitimate and lawful measures' (MENAFN). AFP: the G20 summit in Miami is about two weeks away and Trump is expected to meet Xi for the fourth time this year.",
+  "market_scene": "KOID (KraneShares Global Humanoid Robotics and Physical AI Index ETF, 'a US-listed humanoid robot fund' on screen): 33.33 on Mon 30 Nov -> 33.90 on Tue 1 Dec = +1.7% (official close 33.90, close.date 2026-12-01; Monday is the daily bar). Chart shows 1 Oct ($35.96) to 1 Dec closes. The headline's only number is the fund's; Unitree (over 8%) and UBTech (over 3%) are in the sub, from AP. For the record, HUMN closed -0.1% and BOTZ +0.2% on Tuesday; all three rose 3% to 6% on Monday.",
+  "question": "SECURITY or LEVERAGE?",
+  "first_comment": "SECURITY or LEVERAGE? One word.",
+  "seconds": 48.0,
+  "scenes": 9,
+  "metricool_id": 450872799,
+  "uuid": "3502367308439965121",
+  "scheduled_for": "2026-12-02T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=3502367308439965121",
+  "media": "gilded-ticker-media-2026-12/2026-12-02/reel/reel-efdc0d6297.mp4 (35.9 MB), cover-6e111fe93f.jpg (media commit 38b8c79)",
+  "spec": "specs/2026-12-02-reel.json",
+  "caption": "specs/2026-12-02-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the US chip rule (17 Nov), the Trump-Xi-Putin summit (18 and 20 Nov), the Saudi-Houthi strikes (21 Nov), the Russian missiles in Poland (22 Nov), Taiwan's short-sale ban (23 Nov), the warship sunk at Benghazi (24 Nov), the US tariff reports (25 Nov, built but never published) and the tankers in Hormuz (1 Dec). China's own export controls were none of them.",
+  "other_topics_seen": "Oil rose almost 5% on Tuesday (Brent $94.79, WTI $86.41, Bloomberg via Rigzone; BNO +4.3%) after Iran's Guard claimed more tanker mine strikes, the Saudi-led coalition reported more Houthi missiles and drones, and Trump said the US is 'not looking for an agreement' with Iran. It was the day's biggest geopolitical market move, but Hormuz and oil were yesterday's Reel and the task asks for a different topic within 7 days. It is a candidate again from 9 December, or sooner as a clearly new chapter if the owner prefers. Also seen: Kushner on Ukraine talks, the dollar above 160 yen, the Nvidia hearings in Congress (left alone: the story turns on a personal allegation about a named person)."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and 1 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "The finance caption carries one sentence on Warren Buffett's death, as Berkshire announced it. The owner may prefer the caption without it, or a post of his own; he can edit the caption in Metricool before 09:40.",
+  "Snap's reason rests on one outlet (Motley Fool: Wells Fargo lifted its price target to $7 from $6). A second article that a search returned was from July 2025 and was not used.",
+  "Vaxcyte's own release was not read directly; its content came through GuruFocus and StockTitan, which agree on the four strains.",
+  "The robot rule's details come from AP and from TNW's account of Bloomberg's report. Bloomberg, Quartz, The Hill and cappnotes.substack.com could not be opened by the session's fetch helper (client_error). The Chinese ministry's own text was not read.",
+  "TNW puts the falls in Unitree and UBTech on Monday; AP says Tuesday. The Reel follows AP.",
+  "Mao Ning's words reached this run through one outlet (MENAFN), so they are on screen without quotation marks.",
+  "The project's memory cannot be read from this session, so an answer the owner gave in a chat and that was saved only there would not have been seen."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (official closes, close.date 2026-12-01, for SPY, QQQ, DIA and about 45 candidates and funds), get_equity_historicals (35 symbols, daily bars 1 Apr to 1 Dec; KOID, HUMN and BOTZ from 28 Sep), get_equity_fundamentals (market_date 2026-12-01), get_index_quotes and get_index_historicals (SPX, NDX, DJX), search (KOID's name).",
+  "Market wraps for Tuesday 1 Dec 2026: Reuters, 'Wall Street ends higher as bruised AI trade steadies' (via Free Malaysia Today); Motley Fool, 'Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November' (RJ Fulton); StockTitan's live blog for 1 Dec 2026; Saxo's Market Quick Take of 2 Dec 2026.",
+  "Stocks: GuruFocus on Vaxcyte (Khac Phu Nguyen); Reuters on Cerebras (Jaspreet Singh, via MarketScreener); The Block on Hut 8 (James Hunt); Rubrik's press release of 30 Nov 2026 (SEC, exhibit 99.1) and Motley Fool on Rubrik (Anders Bylund); Motley Fool on Snap (Robert Izquierdo).",
+  "Buffett: Reuters via Investing.com, 'Tributes pour in for Warren Buffett after legendary investor dies' (Manya Saini and Jonathan Stempel); StockTitan's live blog (Berkshire's release, 6:01 PM ET).",
+  "Robots: AP via Fast Company, 'Why China is tightening export controls on advanced robots' (1 Dec 2026); TNW, 'China will require licences to export advanced legged robots from December' and 'US warns American companies that six new Chinese decrees put them at risk' (both 1 Dec 2026); AFP via Daily Tribune, 'U.S. warns Beijing's new rules pose greater risks to foreign firms'; MENAFN, 'China Rejects US Business Warning, Defends Foreign-Related Regulations'.",
+  "Also read for the topic choice: Newsquawk's US opening news of 1 Dec 2026; Bloomberg via Rigzone, 'Oil Surges as Middle East Risks Intensify'.",
+  "Metricool: getScheduledPosts (1 to 31 Dec before and after; 2 Dec three times), createScheduledPost twice. Project reference page claude/gilded-ticker-daily-format.md (read only)."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:53 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code changed today. RUNBOOK.md: one bullet under 'Posting budget' (the allowance reset on 1 December) and four under 'Things learned the hard way' (news after the close; the hook's number must belong to what a rule covers; a fund that did not react; no wildcard rm in work/).",
+  "The map Reel was rendered twice. The first render was stopped part-way to correct the market scene (its first headline called one fund 'robot stocks in New York') and to complete the advisory quote in the Washington scene. Nothing from the first render was hosted.",
+  "A session safety check refused one command, 'rm -f work/fr/*', meant to clear a folder of check frames. Nothing was deleted; the frames went to a new folder instead.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Thursday 3 December. Step 0 first: the status of today's two Reels (PUBLISHED means N = 4). Candidates to remember: Berkshire's move on Wednesday; results from Salesforce and Snowflake, due on Wednesday (Saxo's calendar); GitLab, Okta, MongoDB, Credo and Marvell after Tuesday night's results.",
+  "Report pushed to the owner's phone: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, what is uncertain, and that he can delete or edit either Reel in Metricool."
+ ]
+}
