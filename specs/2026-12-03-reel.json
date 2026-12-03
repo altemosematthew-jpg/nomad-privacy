@@ -1,0 +1,743 @@
+{
+ "title": "A US chip bill gives allies 150 days. The Dutch say no | Loophole or coercion?",
+ "seed": "2026-12-03-match-act-asml-dutch-letter",
+ "publish_date": "2026-12-03",
+ "cover_scene": 0,
+ "cover_t": 3.6,
+ "scenes": [
+  {
+   "dur": 4.0,
+   "tag": "THU 3 DEC · THE HAGUE",
+   "tag_tone": "red",
+   "hl": "red",
+   "cam": "out",
+   "headline": "150 DAYS TO MATCH US CHIP RULES.\n[THE DUTCH SAY NO]",
+   "sub": "A bill in Congress would curb ASML's chip-machine business in China. Dutch lawmakers have written to Congress to stop it.",
+   "map": {
+    "bbox": [
+     -14,
+     38,
+     26,
+     63
+    ],
+    "bbox_to": [
+     -2,
+     47.5,
+     13,
+     56.5
+    ],
+    "tint": {
+     "NLD": "gold"
+    }
+   },
+   "pulses": [
+    {
+     "lon": 4.3,
+     "lat": 52.08,
+     "tone": "red",
+     "t": 0.15
+    }
+   ],
+   "pins": [
+    {
+     "lon": 4.3,
+     "lat": 52.08,
+     "text": "The Hague · Netherlands",
+     "tone": "red",
+     "t": 0.15,
+     "dx": 0,
+     "dy": -70,
+     "anchor": "mm",
+     "size": 28
+    }
+   ],
+   "src": "Sources: NL Times, Techzine, Reuters"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The letter",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "DUTCH MPs WROTE TO\n[THE US CONGRESS]",
+   "sub": "Their letter says the bill puts coercion in place of partnership, NL Times reports.",
+   "map": {
+    "bbox": [
+     -4,
+     46.5,
+     14,
+     57
+    ],
+    "bbox_to": [
+     -96,
+     18,
+     26,
+     66
+    ],
+    "tint": {
+     "NLD": "gold",
+     "USA": "gold"
+    }
+   },
+   "cam_span": [
+    1.8,
+    4.2
+   ],
+   "pins": [
+    {
+     "lon": 4.3,
+     "lat": 52.08,
+     "text": "The Hague",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    },
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 3.6,
+     "dx": 0,
+     "dy": 44,
+     "anchor": "mm"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       4.3,
+       52.08
+      ],
+      [
+       -77.04,
+       38.9
+      ]
+     ],
+     "arc": 0.16,
+     "tone": "gold",
+     "t0": 2.4,
+     "dur": 1.6,
+     "dash": true,
+     "width": 5
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 3.0,
+    "text": "RTL Nieuws obtained the letter. Sources told it a\nstronger message is still being prepared."
+   },
+   "src": "Sources: NL Times, Techzine (letter obtained by RTL Nieuws)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The bill",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE [MATCH ACT]:\nWHAT IT WOULD DO",
+   "sub": "Lawmakers of both parties introduced it in April. It covers the immersion DUV machines ASML sells.",
+   "map": {
+    "bbox": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "bbox_to": [
+     -116,
+     24,
+     -66,
+     50
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "t": 0.6,
+    "title": "The MATCH Act, as its sponsors describe it",
+    "list": [
+     {
+      "text": "No immersion DUV chip machines for China",
+      "t": 0.9
+     },
+     {
+      "text": "A US licence to service 5 Chinese firms' plants",
+      "t": 1.7
+     },
+     {
+      "text": "Allies get 150 days to match the rules",
+      "t": 2.5
+     },
+     {
+      "text": "If they don't, US controls reach their tools",
+      "t": 3.3
+     }
+    ]
+   },
+   "src": "Sources: Rep. Goodlander's office, Asia Times, Techzine"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The sponsors' case",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "SPONSORS: CHINA IS\n[EXPLOITING LOOPHOLES]",
+   "sub": "Rep. Baumgartner says America and its allies must “move in lockstep”. A House committee backed the bill 36 to 8 in April.",
+   "map": {
+    "bbox": [
+     -128,
+     -14,
+     152,
+     68
+    ],
+    "tint": {
+     "USA": "gold",
+     "CHN": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 0.4,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    },
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Beijing",
+     "tone": "amber",
+     "t": 1.0,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Named in the bill: plants run by SMIC, Huawei,\nHua Hong, CXMT and YMTC"
+   },
+   "src": "Sources: Reps. Baumgartner and Goodlander (release), Asia Times"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The company",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "ASML: [A FIFTH] OF ITS SALES\nCOMES FROM CHINA",
+   "sub": "That is ASML's own expectation for 2026, down from about a third in 2025.",
+   "map": {
+    "bbox": [
+     -12,
+     8,
+     140,
+     66
+    ],
+    "bbox_to": [
+     -8,
+     10,
+     136,
+     64
+    ],
+    "tint": {
+     "NLD": "gold",
+     "CHN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.7,
+    "title": "ASML and China",
+    "stat": {
+     "text": "20%",
+     "label": "of ASML's 2026 sales expected from China",
+     "tone": "amber",
+     "size": 180,
+     "notes_t": 1.9,
+     "notes_gap": 1.3,
+     "notes": [
+      "JPMorgan: 2028 revenue about 10% lower if the curbs take effect.",
+      "Over 300 ASML DUV machines are thought to run in Chinese plants."
+     ]
+    }
+   },
+   "src": "Sources: Techzine, NL Times (JPMorgan), Asia Times, IO+"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The market",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "ASML IN NEW YORK:\n[−1.6% ON WEDNESDAY]",
+   "sub": "Chip stocks fell broadly that day: the chip fund SMH lost 2.5%. Since 1 October ASML is down 27% and SMH 26%.",
+   "map": {
+    "bbox": [
+     -14,
+     38,
+     26,
+     63
+    ],
+    "bbox_to": [
+     -10,
+     40,
+     22,
+     61
+    ],
+    "tint": {
+     "NLD": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "h": 600,
+    "t": 0.7,
+    "title": "ASML (US shares) · close: 1 Dec $1,332.50, 2 Dec $1,311.45",
+    "chart": {
+     "series": [
+      [
+       "2026-10-01",
+       1808.49
+      ],
+      [
+       "2026-10-02",
+       1867.31
+      ],
+      [
+       "2026-10-05",
+       1859.86
+      ],
+      [
+       "2026-10-06",
+       1834.1
+      ],
+      [
+       "2026-10-07",
+       1804.96
+      ],
+      [
+       "2026-10-08",
+       1769.79
+      ],
+      [
+       "2026-10-09",
+       1780.34
+      ],
+      [
+       "2026-10-12",
+       1750.24
+      ],
+      [
+       "2026-10-13",
+       1717.76
+      ],
+      [
+       "2026-10-14",
+       1650.0
+      ],
+      [
+       "2026-10-15",
+       1657.44
+      ],
+      [
+       "2026-10-16",
+       1641.52
+      ],
+      [
+       "2026-10-19",
+       1647.12
+      ],
+      [
+       "2026-10-20",
+       1630.84
+      ],
+      [
+       "2026-10-21",
+       1676.69
+      ],
+      [
+       "2026-10-22",
+       1560.54
+      ],
+      [
+       "2026-10-23",
+       1571.8
+      ],
+      [
+       "2026-10-26",
+       1590.9
+      ],
+      [
+       "2026-10-27",
+       1635.57
+      ],
+      [
+       "2026-10-28",
+       1662.85
+      ],
+      [
+       "2026-10-29",
+       1675.7
+      ],
+      [
+       "2026-10-30",
+       1565.9
+      ],
+      [
+       "2026-11-02",
+       1526.14
+      ],
+      [
+       "2026-11-03",
+       1552.14
+      ],
+      [
+       "2026-11-04",
+       1496.3
+      ],
+      [
+       "2026-11-05",
+       1356.65
+      ],
+      [
+       "2026-11-06",
+       1424.75
+      ],
+      [
+       "2026-11-09",
+       1513.25
+      ],
+      [
+       "2026-11-10",
+       1507.85
+      ],
+      [
+       "2026-11-11",
+       1534.42
+      ],
+      [
+       "2026-11-12",
+       1497.12
+      ],
+      [
+       "2026-11-13",
+       1495.16
+      ],
+      [
+       "2026-11-16",
+       1406.785
+      ],
+      [
+       "2026-11-17",
+       1383.11
+      ],
+      [
+       "2026-11-18",
+       1395.27
+      ],
+      [
+       "2026-11-19",
+       1356.2
+      ],
+      [
+       "2026-11-20",
+       1266.22
+      ],
+      [
+       "2026-11-23",
+       1383.78
+      ],
+      [
+       "2026-11-24",
+       1336.06
+      ],
+      [
+       "2026-11-25",
+       1303.08
+      ],
+      [
+       "2026-11-27",
+       1325.82
+      ],
+      [
+       "2026-11-30",
+       1316.13
+      ],
+      [
+       "2026-12-01",
+       1332.5
+      ],
+      [
+       "2026-12-02",
+       1311.45
+      ]
+     ],
+     "tone": "amber",
+     "t0": 0.5,
+     "dur": 2.4,
+     "marks": [
+      {
+       "date": "2026-10-01",
+       "text": "$1,808 1 OCT",
+       "tone": "white",
+       "dy": 70,
+       "dx": 150
+      },
+      {
+       "date": "2026-12-02",
+       "text": "$1,311 2 DEC",
+       "tone": "amber",
+       "dy": -96,
+       "dx": -120
+      }
+     ]
+    }
+   },
+   "src": "Sources: Robinhood (ASML and SMH closes to 2 Dec)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The Dutch answer",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "DUTCH PM: THE BILL IS\n[“EXTREMELY UNWISE”]",
+   "sub": "Rob Jetten said so in Paris on Wednesday. His trade minister says the Netherlands will not have its policies dictated to it.",
+   "map": {
+    "bbox": [
+     -8,
+     43,
+     18,
+     57
+    ],
+    "bbox_to": [
+     -4,
+     45.5,
+     14,
+     56
+    ],
+    "tint": {
+     "NLD": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": 4.3,
+     "lat": 52.08,
+     "text": "The Hague",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    },
+    {
+     "lon": 2.35,
+     "lat": 48.86,
+     "text": "Paris",
+     "tone": "amber",
+     "t": 0.9,
+     "dx": 0,
+     "dy": 44,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Dutch and European officials also say it would\nspeed up China's own rival technology (Reuters)"
+   },
+   "src": "Sources: Reuters, Bloomberg via The Inference, Xinhua"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The catch",
+   "tag_tone": "red",
+   "hl": "red",
+   "headline": "THE DUTCH SHARE THE WORRY,\n[NOT THE METHOD]",
+   "sub": "Their letter agrees that China mixes military and civilian technology. It objects to US rules imposed on allies.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     78,
+     17,
+     134,
+     51
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "names": [
+    {
+     "lon": 104.0,
+     "lat": 34.0,
+     "text": "China"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "ASML is already barred from selling its most\nadvanced machines, EUV, to China (Techzine)"
+   },
+   "src": "Sources: NL Times, Techzine"
+  },
+  {
+   "dur": 5.5,
+   "tag": "What's next",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "IT COULD PASS [THIS MONTH]\nIN THE DEFENSE BILL",
+   "sub": "Reuters reports it may be adopted as soon as December as part of the annual defense bill. Talks on attaching it continue.",
+   "map": {
+    "bbox": [
+     -128,
+     -14,
+     152,
+     68
+    ],
+    "tint": {
+     "USA": "gold",
+     "NLD": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -80.19,
+     "lat": 25.76,
+     "text": "Miami · G20 summit",
+     "tone": "amber",
+     "t": 0.5,
+     "dx": 0,
+     "dy": 44,
+     "anchor": "mm"
+    },
+    {
+     "lon": 4.3,
+     "lat": 52.08,
+     "text": "The Hague",
+     "tone": "amber",
+     "t": 1.1,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       4.3,
+       52.08
+      ],
+      [
+       -80.19,
+       25.76
+      ]
+     ],
+     "arc": 0.16,
+     "tone": "gold",
+     "t0": 1.3,
+     "dur": 1.6,
+     "dash": true,
+     "width": 5
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Jetten plans to raise it with Trump at the G20\nsummit in Miami on 14-15 December"
+   },
+   "src": "Sources: Reuters, Asia Times, The Inference"
+  },
+  {
+   "dur": 5.0,
+   "tag": "Your call",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "[LOOPHOLE] OR\n[COERCION]?",
+   "sub": "Sponsors say the bill closes loopholes. The Dutch letter calls it coercion. Comment one word.",
+   "map": {
+    "bbox": [
+     -96,
+     18,
+     26,
+     66
+    ],
+    "bbox_to": [
+     -90,
+     20,
+     22,
+     64
+    ],
+    "tint": {
+     "USA": "gold",
+     "NLD": "gold"
+    }
+   },
+   "rings": [
+    {
+     "lon": 4.3,
+     "lat": 52.08,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.3
+    },
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.6
+    }
+   ],
+   "end": {
+    "t": 1.6,
+    "y": 1330,
+    "handle": "@thegildedticker",
+    "note": "Follow for the next chapter"
+   },
+   "src": "News, not financial advice · prices up to 2 Dec 2026"
+  }
+ ]
+}

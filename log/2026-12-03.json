@@ -1,0 +1,139 @@
+{
+ "date": "2026-12-03",
+ "built": "2026-12-03 05:35-06:01 CT (scheduled run, started 05:35 CT; Thursday; the last session was Wednesday 2 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 4,
+  "published": 4,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "finance"
+   ],
+   "default": "finance",
+   "remaining": 16,
+   "weekdays_left": 20,
+   "why": "16 left for 20 trading days: one Reel (finance by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:37 CT returned four posts, all PUBLISHED with Instagram links: the Reels of 1 Dec (ids 449284343 and 449284770) and of 2 Dec (id 450872309, https://www.instagram.com/reel/Dgc57_AsvDN/, and id 450872799, https://www.instagram.com/reel/DgdHPP3T2u1/). No ERROR, no draft. getScheduledPosts for 3 Dec returned an empty list at about 06:00 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run the month's list has six posts: four PUBLISHED, two PENDING (3 Dec, 09:40 and 11:40).",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's one-a-day answer is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "4 of 20 published in December; today's two will be the 5th and 6th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 2 Dec log. The project's memory was not read."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-02",
+  "title": "Ten on the Tape | MongoDB stock (MDB) fell 19% after it forecast slower sales growth",
+  "hook": "$MDB -19.4% · IT SEES GROWTH SLOWING [FROM 24% TO 17-18%]",
+  "hook_sub": "MongoDB beat estimates, but its own outlook points to slower sales growth this quarter.",
+  "tickers": [
+   [
+    "MDB",
+    -19.38
+   ],
+   [
+    "M",
+    -15.38
+   ],
+   [
+    "NWL",
+    17.75
+   ],
+   [
+    "ARGX",
+    16.1
+   ],
+   [
+    "GTLB",
+    12.91
+   ]
+  ],
+  "headlines": {
+   "MDB": "Sees growth slowing to 17-18%",
+   "M": "Sales forecast fell short",
+   "NWL": "RBC upgrade, $12 price target",
+   "ARGX": "Nerve drug met Phase 3 goals",
+   "GTLB": "Raised its sales forecast"
+  },
+  "closes": {
+   "MDB": "336.00 -> 270.88",
+   "M": "24.78 -> 20.97",
+   "NWL": "5.86 -> 6.90",
+   "ARGX": "986.78 -> 1145.67",
+   "GTLB": "47.57 -> 53.71"
+  },
+  "facts_on_screen": {
+   "MDB": "5.1x normal volume, -43% from 52-week high",
+   "M": "4.0x normal volume, -21% from 52-week high",
+   "NWL": "3.7x normal volume, hit a 52-week high",
+   "ARGX": "2.9x normal volume, hit a 52-week high",
+   "GTLB": "5.3x normal volume, hit a 52-week high"
+  },
+  "indices": "Wednesday: S&P 500 -0.04%, shown as -0.0% (7,404.20 -> 7,401.26, Robinhood SPX; Motley Fool, Atlas and Saxo print 7,401.26) · Nasdaq -0.4% (Composite 24,800.05 -> 24,689.01, -111.03 points, Motley Fool and Investrade) · Dow +0.6% (50,935.33 -> 51,257.32, +321.99 points, Motley Fool, Atlas and Saxo; Robinhood DJX 509.35 -> 512.57). Nasdaq 100 -0.57% (Robinhood NDX) is not shown.",
+  "caption_day_line": "The Dow rose for a seventh day on Wednesday while Nvidia and other chip stocks fell. (Robinhood DJX: seven higher closes in a row from 481.47 on 20 Nov to 512.57; Investrade/Hammerstone: 'advanced for a 7th straight day'. Nvidia 156.67 -> 151.72, -3.2%; SMH -2.5%; Saxo: the Philadelphia Semiconductor Index 'dropped ~2.6%'.)",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 452437102,
+  "uuid": "1100731076835886351",
+  "scheduled_for": "2026-12-03T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=1100731076835886351",
+  "media": "gilded-ticker-media-2026-12/2026-12-03/finance/reel-7a8073363c.mp4 (11.6 MB), cover-77ea313eae.jpg (media commit d5b683c)",
+  "spec": "specs/2026-12-03-tape.json",
+  "caption": "specs/2026-12-03-finance-caption.txt",
+  "left_out": "Maase (MAAS +26.78%, the biggest move among the candidates): no reason was read, and it traded 198,000 shares. Deluxe (DLX -12.84%, a 2027 revenue forecast that disappointed, Motley Fool): worth about $1 billion and less known than GitLab. Alexandria Real Estate (-8.65%, a 2027 FFO forecast below estimates), Box (+8.47%), Astera Labs (-8.30%, after Marvell's chief executive spoke about Ethernet), NetApp (-6.78%), Moderna (+5.93%), Humana (+5.25%), Celsius (-5.15%): smaller moves. Nvidia (-3.16%): lawmakers said its chief executive acknowledged that some chips were diverted to China, and he testifies in public on Thursday; left alone because the story turns on a personal allegation about a named person, as on 2 Dec. Marvell closed +0.16% and Okta +1.97% after falling early. Berkshire Hathaway closed +0.39% (573.72 -> 575.96) in its first session after Warren Buffett's death was announced: not a mover, so it has no card and no line.",
+  "next_session_candidates": "These reported after Wednesday's close, so their moves belong to Thursday's session and to Friday's Reel: Salesforce (about -10% before the open on a fourth-quarter forecast below estimates), Snowflake (about +8%, raised product revenue forecast, a Microsoft Azure commitment), C3.ai (about -19%, guidance), Netskope (about +13%), Five Below (about +9%), American Eagle (about -9%). Also before the open on Thursday: bitcoin fell about 10% to under $54,000 (Newsquawk ties it to post-quantum cryptography fears), with Coinbase, Strategy and Robinhood lower, while Palo Alto Networks, CrowdStrike and Zscaler rose 6.7% to 8.2% (Reuters)."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "A US chip bill gives allies 150 days. The Dutch say no | Loophole or coercion?",
+  "hook": "150 DAYS TO MATCH US CHIP RULES. [THE DUTCH SAY NO]",
+  "topic": "The MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act) and the Dutch pushback over ASML. NL Times (3 Dec 2026, 12:00) and Techzine (Erik van Klinken, 3 Dec, 10:31): the Dutch House of Representatives sent a letter to American lawmakers urging them not to pass the bill; RTL Nieuws obtained it; 'The legislation substitutes coercion for partnership,' the letter states (NL Times); it agrees with Washington that China mixes military and civilian technology, uses state subsidies to distort markets and pressures other countries through trade, and argues that forcing allies to copy US rules would damage cooperation; RTL's sources say a stronger message is still being prepared. Bloomberg's headline of 3 Dec: 'Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports' (page not readable). Reuters (2 Dec, via GSM): Prime Minister Rob Jetten in Paris on 2 December: 'The fact that the U.S. Congress is now considering unilateral and extra-jurisdictional measures, such as the MATCH Act, is extremely unwise.'; the bill 'may be adopted as soon as this month as part of Washington's annual defense spending bill'; Dutch and European officials call it a violation of sovereignty and say it would speed China's development of rival technology. Xinhua (The Hague, 27 Nov): trade minister Sjoerd Sjoerdsma told parliament 'The Netherlands will not have its policies dictated to it'; the bill gives 150 days to assess whether allies have adopted comparable restrictions, after which the Commerce Department would have to extend US controls to their equipment. Rep. Maggie Goodlander's office (release of 3 Apr 2026): introduced by Rep. Michael Baumgartner with Goodlander; Senate companion from Sens. Pete Ricketts and Andy Kim; a country-wide prohibition on DUV immersion lithography (and cryogenic etch tools); covered facilities are all fabs run by CXMT, Hua Hong, Huawei, SMIC and YMTC; a 150-day deadline for allies; Goodlander: 'closing dangerous loopholes that China is exploiting'; Baumgartner: 'I introduced the MATCH Act to ensure that America and our allies move in lockstep to close these gaps'. TechWire Asia (24 Apr): the House Foreign Affairs Committee advanced it on 22 April; the country-wide ban on cryogenic etch tools was rolled back, the DUV restrictions stayed. Asia Times (Jeff Pao, 28 Nov, updated 2 Dec): passed the committee 36 to 8; 'US lawmakers are now negotiating whether to attach it to the Fiscal Year 2027 National Defense Authorization Act (NDAA) in mid-December'; servicing at the named facilities needs a US licence; about 343 ASML immersion DUV systems imported by China as of early 2026 (a think-tank estimate); 'ASML declined to comment on Thursday'. Numbers: China about one-third of ASML's revenue in 2025 and about one-fifth expected for 2026 (Techzine; NL Times 'roughly 20 percent'; ITdaily; The Inference: 19% in the first nine months of 2026); JPMorgan: 2028 revenue about 10% below its earlier forecast if the restrictions take effect (NL Times; boerse-global via ad-hoc-news); more than 300 DUV machines thought to be running in Chinese fabs (IO+, boerse-global). Jetten plans to raise the bill with President Trump at the G20 summit in Miami on 14-15 December (The Inference; boerse-global; Asia Times).",
+  "market_scene": "ASML's US shares (Nasdaq: ASML): 1,332.50 on Tue 1 Dec -> 1,311.45 on Wed 2 Dec = -1.6% (official close 1,311.45, close.date 2026-12-02; Tuesday is the daily bar). Chart shows 1 Oct ($1,808.49) to 2 Dec closes: -27.5%. The chip fund SMH fell 2.5% on Wednesday (467.13 -> 455.42) and 26.3% since 1 Oct (617.81), so the sub says chip stocks fell broadly and gives both numbers. No move is tied to the bill.",
+  "question": "LOOPHOLE or COERCION?",
+  "first_comment": "LOOPHOLE or COERCION? One word.",
+  "seconds": 53.5,
+  "scenes": 10,
+  "metricool_id": 452437464,
+  "uuid": "-8021754424037588292",
+  "scheduled_for": "2026-12-03T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-8021754424037588292",
+  "media": "gilded-ticker-media-2026-12/2026-12-03/reel/reel-c72ba0ec6c.mp4 (38.4 MB), cover-dae750b9d4.jpg (media commit d5b683c)",
+  "spec": "specs/2026-12-03-reel.json",
+  "caption": "specs/2026-12-03-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the tankers in Hormuz (1 Dec) and China's export licences for robots (2 Dec); none went out from 26 to 30 Nov. Before that: the US tariff reports (25 Nov, built but never published), the warship sunk at Benghazi (24 Nov), Taiwan's short-sale ban (23 Nov), the Russian missiles in Poland (22 Nov), the Saudi-Houthi strikes (21 Nov), the Trump-Xi-Putin summit (18 and 20 Nov) and the US chip rule (17 Nov). Yesterday's Reel was a Chinese rule on robots; today's is a US bill, an ally's objection and a Dutch company, with different maps and a different question.",
+  "other_topics_seen": "Hormuz: the New York Times reports US-Iran clashes at their highest intensity since the summer, Iran's Guard claimed two more tankers hit, and Brent settled at $95.33 on Wednesday, a third gain and more than 5% above Monday (Saxo, Newsquawk); the US Treasury marked 100 days of its 'Operation Economic Outcast' sanctions campaign on Iran. It is the biggest market mover, but Hormuz and oil were the 1 Dec Reel and the task asks for a different topic within 7 days; a candidate again from 9 December. The yen: USD/JPY above 161, its weakest since July's joint intervention, and the US and Japanese finance chiefs (Bessent and Katayama) were due to talk online at 14:00 GMT on Thursday, that is 08:00 CT, before the Reel's time, so a Reel built at 06:00 could be overtaken; a candidate for Friday once the outcome is known. The Nvidia chief executive's Senate hearing on Thursday (left alone: a personal allegation about a named person). Bitcoin's 10% fall (a finance story for Friday)."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and 1 and 2 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "The Dutch letter itself was not read: its content comes from NL Times and Techzine, which cite RTL Nieuws. Its one quoted phrase is on screen without quotation marks. The outlets say 'the House of Representatives' sent it and do not say who signed, so the Reel says 'Dutch MPs' and 'Dutch lawmakers'.",
+  "Jetten's words reached this run through Reuters as republished by GSM and through Bloomberg as summarised by The Inference; both give 'extremely unwise'. Reuters, Bloomberg and CNBC pages could not be opened directly by the session's fetch helper.",
+  "No official Chinese reaction to the bill was found, and ASML declined to comment (Asia Times), so the Reel gives the sponsors' case and the Dutch answer only.",
+  "The JPMorgan estimate (about 10% of 2028 revenue) reached this run through NL Times and boerse-global, not from the bank's note. 'Over 300 machines' is an estimate (IO+, boerse-global; Asia Times cites a think tank's count of about 343 imported).",
+  "Congress could act on the defense bill at any time; the Reel says only that the bill 'could pass this month' and attributes it to Reuters.",
+  "GitLab: no outlet printed its closing move (+12.9%). Outlets printed +28% before the open, +14% at midday and +8% in the afternoon; the previous close they imply ($47.57) matches Robinhood's.",
+  "Argenx: two outlets differ on whether its drug 'matched' or 'beat' the standard treatment, so the Reel says only that it met the trial's goals. The company's own release was not read.",
+  "The S&P 500 fell 0.04% and shows as -0.0% on the last card and in the caption."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (official closes, close.date 2026-12-02, for SPY, QQQ, DIA, BRK.B and about 45 candidates and funds), get_equity_historicals (44 symbols, daily bars 1 Apr to 2 Dec), get_equity_fundamentals (market_date 2026-12-02), get_index_quotes and get_index_historicals (SPX, NDX, DJX).",
+  "Market wraps for Wednesday 2 Dec 2026: Motley Fool, 'Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide' (RJ Fulton, 5:03 PM EST) and its midday version via Yahoo Finance; CNBC's 'Stocks making the biggest moves Wednesday' (read as republished by WhistleBuzz); Investrade's closing recap (Hammerstone); Atlas's after-close brief; Saxo's Market Quick Take and Asia Market Quick Take of 3 Dec; Newsquawk's US opening news of 3 Dec (via StockNow); Reuters, 'Wall St futures fall as investors await Huang's Senate hearing' (via Rallies); Yahoo Finance's live blog of 3 Dec.",
+  "Stocks: MongoDB's press release and management overview of 1 Dec 2026 (SEC, exhibits 99.1 and 99.2), Startup Fortune and TokenPost on MongoDB; Reuters on Macy's (Danielle Kaye and Sanskriti Shekhar, via Lufkin Daily News) and CNBC on Macy's (via WhistleBuzz); Benzinga on Newell Brands and on GitLab (via Longbridge), GuruFocus on Newell Brands; GuruFocus and TIKR (via Yahoo Finance) on Argenx; GitLab's press release of 1 Dec 2026 (SEC, exhibit 99.1) and StockTwits on GitLab (via Yahoo Finance).",
+  "MATCH Act: NL Times, 'Dutch lawmakers urge U.S. Congress not to reject law that would cut ASML's revenue 10%' (3 Dec 2026); Techzine, 'Dutch send letter to U.S. to keep ASML's exports to China alive' (3 Dec); Reuters via GSM, 'Dutch PM Jetten Calls Proposed U.S. MATCH Act Extremely Unwise' (2 Dec); Xinhua, 'Roundup: The Netherlands strongly opposes U.S. semiconductor export control bill' (27 Nov); Rep. Goodlander's office, 'Goodlander Helps Introduce Bipartisan Bill to Tighten Controls on Sensitive Chipmaking Equipment' (3 Apr); TechWire Asia (24 Apr); Asia Times, 'US MATCH Act may idle ASML's DUV machines in China' (28 Nov, updated 2 Dec); The Inference (3 Dec); ITdaily (25 Nov); IO+ (12 Oct); boerse-global via ad-hoc-news (3 Dec); Digital Today (6 Apr); Newsquawk's headline of 3 Dec.",
+  "Metricool: getScheduledPosts (1 to 31 Dec before and after; 3 Dec twice), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:54 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code changed today. RUNBOOK.md: four bullets under 'Things learned the hard way' (a movers list mixes sessions; an intraday line checks the base price; an index move under 0.05% shows as -0.0%; do not pick a topic whose decisive event falls before 11:40).",
+  "Map fixes after the layout check: the name 'Netherlands' sat behind the pin in scene 1 and 'France' behind the callout in scene 7; both names were removed and the pin now reads 'The Hague · Netherlands'. Each Reel was rendered once.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Friday 4 December. Step 0 first: the status of today's two Reels (PUBLISHED means N = 6). Candidates: see finance.next_session_candidates and reel.other_topics_seen.",
+  "Report pushed to the owner's phone: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, what is uncertain, and that he can delete or edit either Reel in Metricool."
+ ]
+}

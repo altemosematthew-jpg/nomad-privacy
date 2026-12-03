@@ -400,3 +400,14 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
 - `get_equity_historicals` saves its answer to a file only when it is large. Ask for all the day's symbols in one
   call from about 1 April (about 160 bars each) and it lands in the session's `tool-results/` folder, ready for
   `mkspec.py`, which keeps the last 70 bars.
+- A "biggest movers" list mixes sessions. On 3 Dec CNBC's Wednesday list carried C3.ai (−19%), Netskope (+11%),
+  Salesforce, Snowflake, Five Below and American Eagle, which all reported after Wednesday's close: their official
+  Wednesday closes had barely moved. Work out every move from the official close and the previous daily bar before
+  you believe a list, and carry the after-hours names to the next morning's candidates.
+- When no outlet prints a stock's closing move, an intraday line still checks the base price: Benzinga's "up 19.97%
+  at $7.03" gives Newell's previous close ($5.86). Say in `data_notes` which kind of check each stock had.
+- An index that moves less than 0.05% shows as −0.0% on the last card and in the caption (3 Dec: S&P 500 −0.04%).
+  The checker wants the two to agree, so leave it.
+- Do not pick a geopolitics topic whose decisive event falls between the run and 11:40 (3 Dec: the US and Japanese
+  finance chiefs were due to talk about the yen at 08:00 CT). Take a story the morning's news cannot overturn and
+  note the other one in the log for the next run.
