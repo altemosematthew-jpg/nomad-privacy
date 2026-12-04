@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-04",
+ "built": "2026-12-04 05:35-06:10 CT (scheduled run, started 05:35 CT; Friday; the last session was Thursday 3 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 6,
+  "published": 6,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "geo"
+   ],
+   "default": "geo",
+   "remaining": 14,
+   "weekdays_left": 19,
+   "why": "14 left for 19 trading days: one Reel (geo by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:36 CT returned six posts, all PUBLISHED with Instagram links: the Reels of 1 Dec (ids 449284343 and 449284770), of 2 Dec (ids 450872309 and 450872799) and of 3 Dec (id 452437102, https://www.instagram.com/reel/DgfeUdoPkV3/, and id 452437464, https://www.instagram.com/reel/DgfsDVqzUca/). No ERROR, no draft. getScheduledPosts for 4 Dec returned an empty list at about 05:36 CT and again at about 06:05 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 4 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's one-a-day answer is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "6 of 20 published in December; today's two will be the 7th and 8th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, the gilded-ticker branch's newest commit was the 3 Dec log, and the project reference page (searched, read only) still carries the 25 Nov text."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-03",
+  "title": "Ten on the Tape | C3.ai stock (AI) fell 34% after it withdrew its full-year forecast",
+  "hook": "$AI -34.5% · IT WITHDREW ITS [FULL-YEAR FORECAST]",
+  "hook_sub": "Quarterly revenue fell 29% from a year earlier, to $53.2 million.",
+  "tickers": [
+   [
+    "AI",
+    -34.46
+   ],
+   [
+    "MSTR",
+    -15.49
+   ],
+   [
+    "PANW",
+    14.17
+   ],
+   [
+    "BIIB",
+    18.71
+   ],
+   [
+    "DXCM",
+    -15.92
+   ]
+  ],
+  "headlines": {
+   "AI": "Pulled its full-year forecast",
+   "MSTR": "Bitcoin fell to a 2-year low",
+   "PANW": "A federal encryption warning",
+   "BIIB": "Skin lupus drug met its goal",
+   "DXCM": "A narrower Medicare proposal"
+  },
+  "closes": {
+   "AI": "10.97 -> 7.19",
+   "MSTR": "83.97 -> 70.96",
+   "PANW": "404.58 -> 461.91",
+   "BIIB": "259.67 -> 308.25",
+   "DXCM": "85.09 -> 71.54"
+  },
+  "facts_on_screen": {
+   "AI": "6.0x normal volume, hit a 52-week low",
+   "MSTR": "3.6x normal volume, hit a 52-week low",
+   "PANW": "2.2x normal volume, hit a 52-week high",
+   "BIIB": "4.4x normal volume, hit a 52-week high",
+   "DXCM": "3.9x normal volume, -23% from 52-week high"
+  },
+  "indices": "Thursday: S&P 500 +0.06%, shown as +0.1% (7,401.26 -> 7,405.98, Robinhood SPX; Motley Fool's ticker prints 7,405.98, +4.72) · Nasdaq +0.3% (Composite 24,689.01 -> 24,773.02, +84.01 points, Motley Fool) · Dow -0.2% (51,257.32 -> 51,156.87, -100.45 points, Yahoo Finance and Motley Fool; Robinhood DJX 512.57 -> 511.57). Nasdaq 100 +0.89% (Robinhood NDX) is not shown. A Substack wrap (The Weekend Spread) printed different closes; not used.",
+  "caption_day_line": "Bitcoin fell to its lowest since August 2024 on Thursday after US security agencies urged a faster switch to quantum-safe encryption. Cybersecurity stocks jumped, and the Dow's seven-day run ended. (CoinDesk: 'as low as $50,800', lowest since August 2024; Euronews and Motley Fool: the NSA, CISA and the Office of the National Cyber Director told operators of national security systems to accelerate the move to post-quantum cryptography and said the advances 'do not present an immediate and widespread threat'; Motley Fool: PANW, CRWD, NET, FTNT and ZS 'closed up between 11% and 14%'; CNBC's headline: 'Dow snaps 7-day rally'.)",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 454007636,
+  "uuid": "-2515275273561619101",
+  "scheduled_for": "2026-12-04T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-2515275273561619101",
+  "media": "gilded-ticker-media-2026-12/2026-12-04/finance/reel-9f9e1cc3d5.mp4 (11.6 MB), cover-3f293a066e.jpg (media commit fbc52f9)",
+  "spec": "specs/2026-12-04-tape.json",
+  "caption": "specs/2026-12-04-finance-caption.txt",
+  "left_out": "Netskope (NTSK +30.76%, 28.32 -> 37.03, the second biggest move among the candidates): results plus the sector's rally, a less known name, and CNBC printed only an early +14%. The encryption story lifted many stocks: IonQ +20.32% (Motley Fool: a US agency's push for faster post-quantum upgrades), F5 +18.14%, Rigetti +16.12%, Zscaler +14.27%, CrowdStrike +13.53%, D-Wave +13.43%, Cloudflare +13.23%, Fortinet +11.32%, Okta +10.38%. Palo Alto stands for that group: it is the largest and the one both Motley Fool and CNBC name. The same story sank Bullish (-12.66%), the bitcoin fund IBIT (-12.01%), Coinbase (-9.92%), Circle (-9.49%) and Mara (-8.92%); Strategy stands for them. Hormel (-11.60%, 22.07 -> 19.51, a profit forecast below estimates, CNBC): a smaller move than the five. Cisco (+7.51%, a partnership announcement, Motley Fool), AMD (+7.14%), Intel (+4.23%), Snowflake (-5.07% after rising after hours on Wednesday), Salesforce (-4.93%, a fourth-quarter forecast below estimates), Stellantis (-3.85%, a UBS downgrade; $3.50), Five Below (+3.24%), American Eagle (-2.67%), Moderna (-2.66%): smaller moves. Nvidia (-0.76% on the day its chief executive testified to the Senate Banking Committee): left alone, as on 2 and 3 Dec. Anthropic (ANT +8.3% in Motley Fool's ticker, a record): not featured just because it exists.",
+  "next_session_candidates": "Friday's session, for Saturday's Reel. Before the open: Nasdaq futures down about 2% after a Wall Street Journal report that OpenAI trails its own revenue targets (Newsquawk, Forbes); Nvidia about -4% and AMD about -6% in early trading (Robinhood quotes at 05:36 CT, not closes); South Korea's KOSPI -5%. After Thursday's close (CNBC via WhistleBuzz): SentinelOne (about +10%, results and a $300 million buyback), Guidewire (about -15%, forecast), Veeva (about -7%), PagerDuty (about +10%), UiPath (about -9%), Argan (+4%); Ulta, DocuSign and Samsara also reported. The November jobs report is due at 07:30 CT on Friday and Nvidia's delayed 10-Q the same day (The Weekend Spread). On Saturday get_equity_quotes still shows Thursday's close: Friday's closes come from the daily bars after the three checks (RUNBOOK step 3)."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "Japan spent $169 billion on the yen. It fell back to 161 | Fix or delay?",
+  "hook": "JAPAN SPENT $169 BILLION. [THE YEN FELL BACK TO 161]",
+  "topic": "The yen at a four-month low, Thursday's Katayama-Bessent call and the record 2026 interventions. Reuters (Takaya Yamaguchi and Leika Kihara, Tokyo, 3 Dec 2026, read as carried by Lufkin Daily News): the dollar hit a four-month high of 161.47 yen on Wednesday; Katayama spoke to reporters after a 25-minute online meeting with Bessent late on Thursday and said she had told him again that Tokyo would not hesitate to take firm and decisive action and would continue to work in close coordination; 'The leaders of both countries are in agreement that an undervalued yen is undesirable'; news of the talks pulled the dollar back below 161 yen; Japan and the US conducted a 'rare coordinated intervention' on 31 July; the Bank of Japan raised its policy rate to 1.25% in September, a 31-year high, and Governor Ueda's remarks on Monday flagged a rise at the meeting ending 18 December; analysts at Mizuho Securities wrote that in their view there will not even be solo intervention until dollar/yen hits fresh 2026 highs. US Treasury readout of 3 Dec (govdelivery bulletin, 09:55 AM EST), read directly: 'Noting the importance of sound economic fundamentals, Secretary Bessent and Minister Katayama also discussed Japan's yen outlook and developments in currency markets.' Its four sentences cover the virtual meeting, the alliance, supply chains and critical minerals (and 'Super Intelligence'), and the yen; the words intervention, joint, coordinated, disorderly and undervalued do not appear. Japan's Ministry of Finance, 'Statement by Ms. KATAYAMA Satsuki, Minister of Finance', 3 Aug 2026, read directly: 'On Friday 31st, July (U.S. Eastern Time), Japan's Ministry of Finance purchased the Japanese yen in coordination with the U.S. Department of the Treasury'; the action 'countered excessive volatility and disorderly movements in the Japanese yen in recent months'; 'We will not hesitate to conduct further joint intervention.' Ministry of Finance data as listed by MacroSetup (page updated 12 Nov 2026; dollar/yen from the Federal Reserve's H.10 noon rates): yen bought on 30 Apr (6,278.7 billion yen, 160.23 -> 156.66), 4 May (780.2 billion), 6 May (4,675.9 billion), 30 Jul (7,975.6 billion, 163.86 -> 159.47), 31 Jul (5,552.3 billion, 'together with the US Treasury, the first joint yen buying in 28 years') and 3 Aug (1,871.4 billion, 159.16 -> 156.96); monthly totals 11,734.9 billion (28 Apr to 27 May) and 15,399.3 billion (30 Jul to 26 Aug); '2026 so far' 27,134.2 billion in two rounds. The Edge (4 Aug, updated 15 Aug): first joint US-Japan yen-buying in 28 years (its correction note cites Katayama's press conference of 4 Aug); 163.73 at the Tokyo fixing on 30 July and 156.76 on 3 August; a teaser of its later article says the ministry's tables show none from 27 August to 26 November. BigGo Finance (4 Dec): the yen touched 161.47, 'its weakest level since late July'; 7.9756 trillion yen on 30 July, 'the largest single-day intervention on record'; 2026 to date 27.1342 trillion yen, about $168.9 billion. Lazard Asset Management (Christian Antunez, 1 July 2026): 'a record 11.73 trillion yen ($73.35 billion)' in April and May; 'intervention will continue to buy time, not direction.' Europa Press via Celsmar and Zhitong via Longbridge: about 164 (163.99) in late July, the weakest in nearly 40 years. Fed: target range 3.75% to 4.00% after a quarter-point rise on 16 September (Admirals, citing Reuters via Kitco; FXStreet via FinScans), decision on Wednesday 9 December at 1:00 PM CT, futures odds of a quarter-point rise above 91% (FXStreet; The Weekend Spread). Newsquawk's US opening news of 4 Dec (10:45 GMT): USD/JPY 161.02, range 160.66 to 161.13; Bank of Japan sources (Reuters) see inflation pressure worsening next year.",
+  "market_scene": "FXY (Invesco CurrencyShares Japanese Yen Trust, 'the yen fund FXY' on screen), Robinhood daily closes 1 Jul to 3 Dec: lowest close $56.00 on 28 Jul, $57.58 on 30 Jul, $58.50 on 3 Aug, highest close $59.70 on 9 Sep, $56.97 on Thu 3 Dec (official close 56.97, close.date 2026-12-03) = -4.6% from the September high and 1.7% above the July low. The headline's only number is the fund's. Dollar/yen levels on other scenes are sourced figures (Reuters, the Fed's rates via MacroSetup), not chart readings.",
+  "question": "FIX or DELAY?",
+  "first_comment": "FIX or DELAY? One word.",
+  "seconds": 54.0,
+  "scenes": 10,
+  "metricool_id": 454008055,
+  "uuid": "1010325180716828284",
+  "scheduled_for": "2026-12-04T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=1010325180716828284",
+  "media": "gilded-ticker-media-2026-12/2026-12-04/reel/reel-f730c8aa93.mp4 (32.7 MB), cover-cef9125819.jpg (media commit fbc52f9)",
+  "spec": "specs/2026-12-04-reel.json",
+  "caption": "specs/2026-12-04-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the tankers in Hormuz (1 Dec), China's export licences for robots (2 Dec) and the MATCH Act and ASML (3 Dec); none went out from 26 to 30 Nov. Before that: the US tariff reports (25 Nov, built but never published), the warship sunk at Benghazi (24 Nov), Taiwan's short-sale ban (23 Nov) and the Russian missiles in Poland (22 Nov). A currency and the US-Japan interventions were none of them. The 3 Dec log named the yen as Friday's candidate once the outcome of Thursday's call was known.",
+  "why_it_could_run_today": "The 3 Dec lesson says not to pick a topic whose decisive event falls between the run and 11:40. The call itself was over. What remains is the US jobs report at 07:30 CT and the chance that Japan steps in at any moment. So every statement is dated (Wednesday's 161.47, Thursday night's call, July's operations), the hook rests on numbers that are already history (27.1 trillion yen bought, 161 reached), and the question (does buying yen fix the slide or delay it) still makes sense if Japan buys yen this morning. The report tells the owner to delete or edit the Reel if that happens.",
+  "other_topics_seen": "Hormuz: Iran's Guard said three more tankers hit mines since Thursday night and two turned back, and an Iranian official said the strait stays closed until seven conditions are met; oil still fell (Brent below $91, Newsquawk). Same topic as 1 Dec; a candidate from 9 December. The shipping carbon price: the Financial Times reported on Friday that the chair of the US Federal Maritime Commission warned major flag states of consequences of 'billions of dollars' if they backed it (Reuters via MarineLink; GSM), and the IMO talks ended without agreement on a carbon price (Newsquawk). A candidate for Saturday; the FT itself could not be read, and there is no clear market number. Tariffs: the Wall Street Journal reports the US is preparing to raise tariffs on China, the EU and others (reported, not announced). Israel: Eisenkot, Bennett and Lapid reached a coalition agreement (1 to 3 Dec). Ukraine: Rubio told NATO diplomats Russia is not serious about a deal (WSJ via Newsquawk); British, French and German security advisers meet him on Friday at 10:30 CT. India's central bank raised rates by half a point against a quarter expected. The encryption warning and bitcoin are the finance Reel's story."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and 1, 2 and 3 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "The yen story is live. The US jobs report at 07:30 CT can move the yen before 11:40, and Japan can step in at any time. The Reel's statements are dated and its question survives an intervention, but if one happens the owner should delete or edit it.",
+  "'$169 billion' is a conversion of the 27.1 trillion yen in the finance ministry's data: BigGo prints about $168.9 billion; Lazard gives $73.35 billion for the first round, and the second round is about $96 billion at the rates of those days. The Reel says 'about' in scene 4 and in the caption.",
+  "Japan Times, Bloomberg, CNBC and the Financial Times could not be opened by the session's fetch helper. The ministry's intervention figures came through MacroSetup, The Edge and BigGo, which agree to the decimal; the ministry's own data tables were not read. Its statement of 3 August and the US Treasury readout were read directly.",
+  "'A first in 28 years' is how MacroSetup, The Edge (citing Katayama on 4 August), The Economy and BigGo describe the joint operation of 31 July. The ministry's statement does not say 'first', and Reuters says 'rare'.",
+  "Katayama's words of Thursday reached this run through Reuters' English report, so they are on screen without quotation marks. The two quoted phrases on screen are from English originals: the ministry's 3 August statement and the Treasury readout.",
+  "The Fed's range of 3.75% to 4.00% comes from Admirals and FXStreet (via FinScans), not from the Fed's own page.",
+  "Mizuho's note was read only as Reuters reports it.",
+  "Biogen's own release was not read; TIKR (via Yahoo Finance) and CNBC agree that the skin lupus trial met its main goal and the two systemic lupus trials missed theirs.",
+  "Bitcoin's fall on Thursday is given as 9% to 12% depending on the outlet and the hour, so no bitcoin percentage is on screen. 'A 2-year low' follows CoinDesk (lowest since August 2024) and Euronews.",
+  "C3.ai is worth about $1.15 billion (Robinhood), just above the $1 billion the runbook prefers. It leads because its move was the biggest and its reason is the company's own filing.",
+  "The S&P 500 rose 0.06% and shows as +0.1% on the last card and in the caption."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (official closes, close.date 2026-12-03, for SPY, QQQ, DIA and about 35 candidates and funds), get_equity_historicals (45 symbols, daily bars 1 Apr to 3 Dec), get_equity_fundamentals (market_date 2026-12-03), get_index_quotes and get_index_historicals (SPX, NDX, DJX).",
+  "Market wraps for Thursday 3 Dec 2026: Motley Fool, 'Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips' (RJ Fulton, 4:45 PM EST) and 'Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge' (4:56 PM EST); CNBC's 'Stocks making the biggest moves Thursday' (read as republished by WhistleBuzz); Yahoo Finance's live blog of 3 Dec; The Weekend Spread, 'The Close: Thursday, December 3, 2026' (its index closes were not used); Newsquawk's US and European opening news of 4 Dec.",
+  "Stocks: C3.ai's press release of 2 Dec 2026 (SEC, exhibit 99.1), Proactive via Yahoo Finance UK, Motley Fool (Johnny Rice) on C3.ai; CoinDesk (Francisco Rodrigues), Euronews (Quirino Mealha), Motley Fool (Jonathan Ponciano) and StockAnalysis on the encryption warning, bitcoin, Strategy and the cybersecurity stocks; TIKR via Yahoo Finance (Michael Douglass) and GuruFocus on Biogen; MedTech Dive (Elise Reuter) and Motley Fool (Anders Bylund) on Dexcom.",
+  "The yen: Reuters via Lufkin Daily News, 'Japan, US finance chiefs reaffirm FX cooperation as yen slumps' (3 Dec 2026); US Treasury, 'READOUT: Secretary of the Treasury Scott Bessent's Call with Japanese Minister of Finance Satsuki Katayama' (3 Dec); Japan's Ministry of Finance, 'Statement by Ms. KATAYAMA Satsuki, Minister of Finance, Japan' (3 Aug 2026); MacroSetup, 'Yen intervention: when Japan steps in, and how much' (updated 12 Nov); The Edge, 'Japan and US Run First Joint Yen Intervention in 28 Years and Signal More' (4 Aug); BigGo Finance (4 Dec and 7 Aug); Lazard Asset Management, 'Japan's Yen Interventions: Buying Time, Not Direction' (1 July); Zhitong via Longbridge (4 Dec); Celsmar citing Europa Press (3 Dec); FXStreet via TMGM and FinScans (3 and 4 Dec); Investing.com via Finwire (3 Dec); The Economy (1 Sep); Political.org (2 Aug); Admirals' preview of the Fed's December meeting.",
+  "Also read for the topic choice: Reuters via MarineLink and GSM on the US threat over the shipping carbon price; Newsquawk's two headlines on it.",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 4 Dec four times), createScheduledPost twice. Project reference page claude/gilded-ticker-daily-format.md (searched, read only)."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:40 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code changed today. RUNBOOK.md: three bullets under 'Things learned the hard way' (a highlight must open and close on one line; a currency story uses a currency fund and says which way the rate reads; a story with a market event before 11:40 can run if nothing in it can be overturned).",
+  "Each Reel was rendered once. Fixes after the map Reel's preview: a highlight that ran over two lines printed a stray bracket in scene 8 (the layout check did not see it), and two price labels on the FXY chart were moved off the line and the month names.",
+  "In the map Reel the headline fades in during the first third of a second (reel.py has always done this): the number is on screen from about 0.2 s, and the cover carries the full hook.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Saturday 5 December. Step 0 first: the status of today's two Reels (PUBLISHED means N = 8). Candidates: see finance.next_session_candidates and reel.other_topics_seen. If Japan intervened on Friday, that is a new chapter of today's story, not a new topic.",
+  "Report pushed to the owner's phone at about 06:07 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the jobs-report warning for the yen Reel, the month's count and the 10 December date, what is uncertain, and that he can delete or edit either Reel in Metricool."
+ ]
+}

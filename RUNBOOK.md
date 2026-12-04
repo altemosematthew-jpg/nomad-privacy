@@ -411,3 +411,14 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
 - Do not pick a geopolitics topic whose decisive event falls between the run and 11:40 (3 Dec: the US and Japanese
   finance chiefs were due to talk about the yen at 08:00 CT). Take a story the morning's news cannot overturn and
   note the other one in the log for the next run.
+- A story with a market event before 11:40 can still run if nothing in it can be overturned (4 Dec: the yen, with the
+  US jobs report at 07:30 CT and Japan able to step in at any moment). Date every statement, build the hook on numbers
+  that are already history (money spent, a level already reached), ask a question that still makes sense if the event
+  happens ("FIX or DELAY?", not "INTERVENE or WAIT?"), and tell the owner in the report what would make him delete it.
+- A highlight in a map Reel headline must open and close on the same line. `[US 3.75-4%,\nJAPAN 1.25%]` printed a
+  stray bracket on 4 Dec and the LAYOUT CHECK still said ok: look at every headline on the preview sheet.
+- A currency story: Robinhood has no exchange rates, so the chart panel shows a currency fund (FXY for the yen) and
+  the headline's number is the fund's own move. Say once on screen which way the rate reads ("More yen per dollar
+  means a weaker yen"). Japan's intervention amounts come from its finance ministry's releases; when its pages and
+  the Japan Times cannot be opened, macrosetup.com/yen-intervention lists them by day (check a total against a
+  second outlet).

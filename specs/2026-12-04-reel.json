@@ -1,0 +1,994 @@
+{
+ "title": "Japan spent $169 billion on the yen. It fell back to 161 | Fix or delay?",
+ "seed": "2026-12-04-yen-161-katayama-bessent-call",
+ "publish_date": "2026-12-04",
+ "cover_scene": 0,
+ "cover_t": 3.6,
+ "scenes": [
+  {
+   "dur": 4.0,
+   "tag": "FRI 4 DEC · TOKYO",
+   "tag_tone": "red",
+   "hl": "red",
+   "cam": "out",
+   "headline": "JAPAN SPENT $169 BILLION.\n[THE YEN FELL BACK TO 161]",
+   "sub": "Tokyo bought ¥27 trillion of yen this year to prop it up. On Wednesday the dollar still hit 161.47 yen, a four-month high.",
+   "map": {
+    "bbox": [
+     108,
+     16,
+     166,
+     56
+    ],
+    "bbox_to": [
+     124,
+     28,
+     152,
+     47
+    ],
+    "tint": {
+     "JPN": "gold"
+    }
+   },
+   "pulses": [
+    {
+     "lon": 139.69,
+     "lat": 35.68,
+     "tone": "red",
+     "t": 0.15
+    }
+   ],
+   "pins": [
+    {
+     "lon": 139.69,
+     "lat": 35.68,
+     "text": "Tokyo · Japan",
+     "tone": "red",
+     "t": 0.15,
+     "dx": 0,
+     "dy": -70,
+     "anchor": "mm",
+     "size": 28
+    }
+   ],
+   "src": "Sources: Japan's Ministry of Finance data, Reuters"
+  },
+  {
+   "dur": 5.5,
+   "tag": "This week",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE YEN: WEAKEST\n[SINCE LATE JULY]",
+   "sub": "More yen per dollar means a weaker yen. In July it sank to nearly 164, the lowest in almost 40 years.",
+   "map": {
+    "bbox": [
+     118,
+     22,
+     158,
+     52
+    ],
+    "bbox_to": [
+     122,
+     24,
+     154,
+     50
+    ],
+    "tint": {
+     "JPN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.7,
+    "title": "Yen per US dollar",
+    "stat": {
+     "value": 161.47,
+     "decimals": 2,
+     "text": "161.47",
+     "label": "on Wednesday 2 December, a four-month high for the dollar",
+     "tone": "amber",
+     "size": 170,
+     "notes_t": 1.9,
+     "notes_gap": 1.3,
+     "notes": [
+      "Late July: nearly 164, before the rescue.",
+      "Early August, after it: about 157."
+     ]
+    }
+   },
+   "src": "Sources: Reuters, Federal Reserve rates via MacroSetup, Europa Press"
+  },
+  {
+   "dur": 6.0,
+   "tag": "July",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "IN JULY THE US JOINED IN:\n[A FIRST IN 28 YEARS]",
+   "sub": "Japan bought a record ¥8 trillion of yen on 30 July. The next day it bought more, together with the US Treasury.",
+   "map": {
+    "bbox": [
+     -128,
+     -14,
+     152,
+     68
+    ],
+    "tint": {
+     "JPN": "gold",
+     "USA": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": 139.69,
+     "lat": 35.68,
+     "text": "Tokyo",
+     "tone": "amber",
+     "t": 0.4,
+     "dx": -30,
+     "dy": -40,
+     "anchor": "mm"
+    },
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 1.0,
+     "dx": 0,
+     "dy": 44,
+     "anchor": "mm"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       139.69,
+       35.68
+      ]
+     ],
+     "arc": 0.16,
+     "tone": "gold",
+     "t0": 1.3,
+     "dur": 1.6,
+     "dash": true,
+     "width": 5
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.8,
+    "text": "Katayama's statement of 3 August: “We will not\nhesitate to conduct further joint intervention.”"
+   },
+   "src": "Sources: Japan's Ministry of Finance (statement and data)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The bill",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "2026 SO FAR: [¥27 TRILLION]\nOF YEN BOUGHT",
+   "sub": "That is about $169 billion, in two rounds. Japan's data show no intervention from 27 August to 26 November.",
+   "map": {
+    "bbox": [
+     118,
+     22,
+     158,
+     52
+    ],
+    "bbox_to": [
+     122,
+     24,
+     154,
+     50
+    ],
+    "tint": {
+     "JPN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.6,
+    "title": "Yen bought by Japan's finance ministry",
+    "bars": [
+     {
+      "label": "30 April, 4 and 6 May",
+      "value": "¥11.7 trillion",
+      "frac": 0.76,
+      "tone": "amber"
+     },
+     {
+      "label": "30 and 31 July, 3 August",
+      "value": "¥15.4 trillion",
+      "frac": 1.0,
+      "tone": "red"
+     }
+    ],
+    "note": "Total ¥27.1 trillion · about $169 billion",
+    "note_tone": "amber"
+   },
+   "src": "Sources: Japan's Ministry of Finance data via MacroSetup, The Edge, Lazard"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The market",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE YEN FUND FXY:\n[−4.6% FROM SEPTEMBER'S HIGH]",
+   "sub": "FXY tracks the yen against the dollar. Thursday's close of $56.97 is less than 2% above its July low.",
+   "map": {
+    "bbox": [
+     118,
+     22,
+     158,
+     52
+    ],
+    "bbox_to": [
+     122,
+     24,
+     154,
+     50
+    ],
+    "tint": {
+     "JPN": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "h": 600,
+    "t": 0.7,
+    "title": "FXY (yen fund) · close: 9 Sep $59.70, 3 Dec $56.97",
+    "chart": {
+     "series": [
+      [
+       "2026-07-01",
+       56.43
+      ],
+      [
+       "2026-07-02",
+       56.95
+      ],
+      [
+       "2026-07-06",
+       56.59
+      ],
+      [
+       "2026-07-07",
+       56.63
+      ],
+      [
+       "2026-07-08",
+       56.46
+      ],
+      [
+       "2026-07-09",
+       56.48
+      ],
+      [
+       "2026-07-10",
+       56.74
+      ],
+      [
+       "2026-07-13",
+       56.46
+      ],
+      [
+       "2026-07-14",
+       56.57
+      ],
+      [
+       "2026-07-15",
+       56.53
+      ],
+      [
+       "2026-07-16",
+       56.45
+      ],
+      [
+       "2026-07-17",
+       56.51
+      ],
+      [
+       "2026-07-20",
+       56.46
+      ],
+      [
+       "2026-07-21",
+       56.22
+      ],
+      [
+       "2026-07-22",
+       56.23
+      ],
+      [
+       "2026-07-23",
+       56.01
+      ],
+      [
+       "2026-07-24",
+       56.04
+      ],
+      [
+       "2026-07-27",
+       56.01
+      ],
+      [
+       "2026-07-28",
+       56.0
+      ],
+      [
+       "2026-07-29",
+       56.13
+      ],
+      [
+       "2026-07-30",
+       57.58
+      ],
+      [
+       "2026-07-31",
+       57.66
+      ],
+      [
+       "2026-08-03",
+       58.5
+      ],
+      [
+       "2026-08-04",
+       58.15
+      ],
+      [
+       "2026-08-05",
+       58.15
+      ],
+      [
+       "2026-08-06",
+       57.89
+      ],
+      [
+       "2026-08-07",
+       58.24
+      ],
+      [
+       "2026-08-10",
+       57.62
+      ],
+      [
+       "2026-08-11",
+       57.63
+      ],
+      [
+       "2026-08-12",
+       57.52
+      ],
+      [
+       "2026-08-13",
+       57.53
+      ],
+      [
+       "2026-08-14",
+       57.58
+      ],
+      [
+       "2026-08-17",
+       57.53
+      ],
+      [
+       "2026-08-18",
+       57.48
+      ],
+      [
+       "2026-08-19",
+       58.02
+      ],
+      [
+       "2026-08-20",
+       57.66
+      ],
+      [
+       "2026-08-21",
+       57.7
+      ],
+      [
+       "2026-08-24",
+       57.64
+      ],
+      [
+       "2026-08-25",
+       57.63
+      ],
+      [
+       "2026-08-26",
+       57.55
+      ],
+      [
+       "2026-08-27",
+       57.5
+      ],
+      [
+       "2026-08-28",
+       57.25
+      ],
+      [
+       "2026-08-31",
+       57.39
+      ],
+      [
+       "2026-09-01",
+       57.2
+      ],
+      [
+       "2026-09-02",
+       57.73
+      ],
+      [
+       "2026-09-03",
+       58.87
+      ],
+      [
+       "2026-09-04",
+       58.67
+      ],
+      [
+       "2026-09-08",
+       59.56
+      ],
+      [
+       "2026-09-09",
+       59.7
+      ],
+      [
+       "2026-09-10",
+       59.4
+      ],
+      [
+       "2026-09-11",
+       59.68
+      ],
+      [
+       "2026-09-14",
+       59.43
+      ],
+      [
+       "2026-09-15",
+       59.13
+      ],
+      [
+       "2026-09-16",
+       58.72
+      ],
+      [
+       "2026-09-17",
+       58.76
+      ],
+      [
+       "2026-09-18",
+       58.48
+      ],
+      [
+       "2026-09-21",
+       58.2
+      ],
+      [
+       "2026-09-22",
+       58.21
+      ],
+      [
+       "2026-09-23",
+       57.88
+      ],
+      [
+       "2026-09-24",
+       57.68
+      ],
+      [
+       "2026-09-25",
+       58.3
+      ],
+      [
+       "2026-09-28",
+       58.22
+      ],
+      [
+       "2026-09-29",
+       58.27
+      ],
+      [
+       "2026-09-30",
+       58.24
+      ],
+      [
+       "2026-10-01",
+       57.97
+      ],
+      [
+       "2026-10-02",
+       58.07
+      ],
+      [
+       "2026-10-05",
+       58.02
+      ],
+      [
+       "2026-10-06",
+       57.93
+      ],
+      [
+       "2026-10-07",
+       57.99
+      ],
+      [
+       "2026-10-08",
+       58.05
+      ],
+      [
+       "2026-10-09",
+       57.9
+      ],
+      [
+       "2026-10-12",
+       57.78
+      ],
+      [
+       "2026-10-13",
+       57.89
+      ],
+      [
+       "2026-10-14",
+       57.88
+      ],
+      [
+       "2026-10-15",
+       57.93
+      ],
+      [
+       "2026-10-16",
+       58.0
+      ],
+      [
+       "2026-10-19",
+       57.79
+      ],
+      [
+       "2026-10-20",
+       57.91
+      ],
+      [
+       "2026-10-21",
+       57.9
+      ],
+      [
+       "2026-10-22",
+       58.44
+      ],
+      [
+       "2026-10-23",
+       58.42
+      ],
+      [
+       "2026-10-26",
+       58.24
+      ],
+      [
+       "2026-10-27",
+       58.1
+      ],
+      [
+       "2026-10-28",
+       58.08
+      ],
+      [
+       "2026-10-29",
+       58.02
+      ],
+      [
+       "2026-10-30",
+       58.19
+      ],
+      [
+       "2026-11-02",
+       58.05
+      ],
+      [
+       "2026-11-03",
+       57.69
+      ],
+      [
+       "2026-11-04",
+       57.82
+      ],
+      [
+       "2026-11-05",
+       58.05
+      ],
+      [
+       "2026-11-06",
+       57.79
+      ],
+      [
+       "2026-11-09",
+       58.04
+      ],
+      [
+       "2026-11-10",
+       57.72
+      ],
+      [
+       "2026-11-11",
+       57.29
+      ],
+      [
+       "2026-11-12",
+       57.26
+      ],
+      [
+       "2026-11-13",
+       57.38
+      ],
+      [
+       "2026-11-16",
+       57.46
+      ],
+      [
+       "2026-11-17",
+       57.5
+      ],
+      [
+       "2026-11-18",
+       57.51
+      ],
+      [
+       "2026-11-19",
+       57.38
+      ],
+      [
+       "2026-11-20",
+       57.84
+      ],
+      [
+       "2026-11-23",
+       57.67
+      ],
+      [
+       "2026-11-24",
+       57.55
+      ],
+      [
+       "2026-11-25",
+       57.55
+      ],
+      [
+       "2026-11-27",
+       57.44
+      ],
+      [
+       "2026-11-30",
+       57.44
+      ],
+      [
+       "2026-12-01",
+       56.98
+      ],
+      [
+       "2026-12-02",
+       56.98
+      ],
+      [
+       "2026-12-03",
+       56.97
+      ]
+     ],
+     "tone": "amber",
+     "t0": 0.5,
+     "dur": 2.4,
+     "marks": [
+      {
+       "date": "2026-07-28",
+       "text": "$56.00 28 JUL",
+       "tone": "white",
+       "dy": -6,
+       "dx": 185
+      },
+      {
+       "date": "2026-09-09",
+       "text": "$59.70 9 SEP",
+       "tone": "white",
+       "dy": -56,
+       "dx": 0
+      },
+      {
+       "date": "2026-12-03",
+       "text": "$56.97 3 DEC",
+       "tone": "amber",
+       "dy": 58,
+       "dx": -110
+      }
+     ]
+    }
+   },
+   "src": "Sources: Robinhood (FXY closes, 1 Jul to 3 Dec)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "Thursday night",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "A 25-MINUTE VIDEO CALL:\n[TOKYO AND WASHINGTON]",
+   "sub": "Finance minister Katayama said afterwards that Japan would not hesitate to take firm and decisive action.",
+   "map": {
+    "bbox": [
+     120,
+     22,
+     156,
+     50
+    ],
+    "bbox_to": [
+     -128,
+     -14,
+     152,
+     68
+    ],
+    "tint": {
+     "JPN": "gold",
+     "USA": "gold"
+    }
+   },
+   "cam_span": [
+    1.6,
+    4.0
+   ],
+   "pins": [
+    {
+     "lon": 139.69,
+     "lat": 35.68,
+     "text": "Tokyo",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": -30,
+     "dy": -40,
+     "anchor": "mm"
+    },
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 3.4,
+     "dx": 0,
+     "dy": 44,
+     "anchor": "mm"
+    }
+   ],
+   "routes": [
+    {
+     "points": [
+      [
+       139.69,
+       35.68
+      ],
+      [
+       -77.04,
+       38.9
+      ]
+     ],
+     "arc": 0.16,
+     "tone": "gold",
+     "t0": 2.2,
+     "dur": 1.6,
+     "dash": true,
+     "width": 5
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 3.0,
+    "text": "Katayama: both countries' leaders agree that\nan undervalued yen is undesirable (Reuters)"
+   },
+   "src": "Sources: Reuters (Katayama to reporters, 3 Dec)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "Washington's version",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE US TREASURY'S READOUT:\n[“SOUND ECONOMIC FUNDAMENTALS”]",
+   "sub": "It says the two discussed the yen's outlook and currency markets. It does not mention intervention.",
+   "map": {
+    "bbox": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "bbox_to": [
+     -116,
+     24,
+     -66,
+     50
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 0.4,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "The readout also covers the alliance, supply\nchains and critical minerals"
+   },
+   "src": "Sources: US Treasury readout of 3 Dec, Reuters"
+  },
+  {
+   "dur": 5.5,
+   "tag": "Why it keeps sliding",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "THE RATE GAP:\n[US 3.75-4% · JAPAN 1.25%]",
+   "sub": "Markets expect the Fed to raise rates again on 9 December. Bank of Japan governor Ueda has flagged a rise on 18 December.",
+   "map": {
+    "bbox": [
+     -128,
+     -14,
+     152,
+     68
+    ],
+    "tint": {
+     "JPN": "gold",
+     "USA": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.6,
+    "title": "Central bank policy rates",
+    "bars": [
+     {
+      "label": "US Federal Reserve",
+      "value": "3.75-4.00%",
+      "frac": 1.0,
+      "tone": "amber"
+     },
+     {
+      "label": "Bank of Japan",
+      "value": "1.25%",
+      "frac": 0.32,
+      "tone": "grey"
+     }
+    ],
+    "note": "Fed decides 9 Dec · Bank of Japan 18 Dec",
+    "note_tone": "amber"
+   },
+   "src": "Sources: Reuters, FXStreet, Admirals"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The catch",
+   "tag_tone": "red",
+   "hl": "red",
+   "headline": "MIZUHO'S ANALYSTS:\n[NO MOVE BEFORE NEW HIGHS]",
+   "sub": "They expect no intervention, even by Japan alone, until the dollar passes this year's high near 164 yen, Reuters reports.",
+   "map": {
+    "bbox": [
+     116,
+     20,
+     160,
+     54
+    ],
+    "bbox_to": [
+     122,
+     24,
+     154,
+     50
+    ],
+    "tint": {
+     "JPN": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": 139.69,
+     "lat": 35.68,
+     "text": "Tokyo",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": -30,
+     "dy": -40,
+     "anchor": "mm"
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "A Lazard strategist wrote in July that intervention\nwould buy time, not direction"
+   },
+   "src": "Sources: Reuters (Mizuho Securities note), Lazard (1 July)"
+  },
+  {
+   "dur": 5.0,
+   "tag": "Your call",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "[FIX] OR\n[DELAY]?",
+   "sub": "Tokyo says its buying counters disorderly moves. Does it fix the slide or only delay it? Comment one word.",
+   "map": {
+    "bbox": [
+     116,
+     20,
+     160,
+     54
+    ],
+    "bbox_to": [
+     120,
+     23,
+     156,
+     51
+    ],
+    "tint": {
+     "JPN": "gold"
+    }
+   },
+   "rings": [
+    {
+     "lon": 139.69,
+     "lat": 35.68,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "end": {
+    "t": 1.6,
+    "y": 1330,
+    "handle": "@thegildedticker",
+    "note": "Follow for the next chapter"
+   },
+   "src": "News, not financial advice · prices up to 3 Dec 2026"
+  }
+ ]
+}
