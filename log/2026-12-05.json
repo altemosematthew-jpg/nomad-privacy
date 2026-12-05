@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-05",
+ "built": "2026-12-05 05:35-06:05 CT (scheduled run, started 05:35 CT; Saturday; the last session was Friday 4 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 8,
+  "published": 8,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [],
+   "default": "geo",
+   "remaining": 12,
+   "weekdays_left": 18,
+   "why": "no spare posts (12 left for 18 trading days): rest day"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:36 CT returned eight posts, all PUBLISHED with Instagram links: the Reels of 1, 2 and 3 Dec and yesterday's two (id 454007636, https://www.instagram.com/reel/DgiDGXMT1wr/, and id 454008055, https://www.instagram.com/reel/DgiQ1DoBB1k/). No ERROR, no draft. getScheduledPosts for 5 Dec returned an empty list at about 05:36 CT and again at about 06:01 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 5 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's answer (a rest day) is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "8 of 20 published in December; today's two will be the 9th and 10th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 4 Dec log."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-04",
+  "title": "Ten on the Tape | Freedom Holding stock (FRHC) fell 25% after the SEC charged it with fraud",
+  "hook": "$FRHC -25.4% · THE SEC CHARGED IT WITH [FRAUD]",
+  "hook_sub": "The Kazakhstan-based broker calls the claims false.",
+  "tickers": [
+   ["FRHC", -25.4],
+   ["NVDA", -7.81],
+   ["ORCL", -9.44],
+   ["S", 19.98],
+   ["DOCU", 15.07]
+  ],
+  "headlines": {
+   "FRHC": "SEC charged it with fraud",
+   "NVDA": "Semafor: 10-Q expected late",
+   "ORCL": "WSJ: OpenAI sales lag goals",
+   "S": "Raised outlook, $300M buyback",
+   "DOCU": "Raised its sales forecast"
+  },
+  "closes": {
+   "FRHC": "175.62 -> 131.01",
+   "NVDA": "150.57 -> 138.81",
+   "ORCL": "107.69 -> 97.52",
+   "S": "26.58 -> 31.89",
+   "DOCU": "76.72 -> 88.28"
+  },
+  "facts_on_screen": {
+   "FRHC": "6.6x normal volume, -31% from 52-week high",
+   "NVDA": "0.9x normal volume, -43% from 52-week high",
+   "ORCL": "1.8x normal volume, hit a 52-week low",
+   "S": "3.3x normal volume, hit a 52-week high",
+   "DOCU": "3.5x normal volume, hit a 52-week high"
+  },
+  "weekend_closes": "Saturday: get_equity_quotes still returned close.date 2026-12-03 for all 20 symbols asked, so Friday's closes are the daily bars from get_equity_historicals after the three checks of RUNBOOK step 3. All five Friday bars are real and have volume; all 20 Thursday bars checked equal the official close.price to the cent; each of the five moves matches a published closing figure (StockTitan for FRHC, S and DOCU; Yahoo Finance's 'At close' box and Motley Fool's ticker for NVDA; Motley Fool's 4:00 PM quote box for ORCL). Details in the spec's data_notes.",
+  "indices": "Friday: S&P 500 -1.47% (7,405.98 -> 7,297.07, Robinhood SPX; Motley Fool and Yahoo Finance print the same) · Nasdaq -2.37% (Composite 24,773.02 -> 24,186.78, Motley Fool and Yahoo Finance) · Dow -0.77% (51,156.87 -> 50,760.79, Motley Fool and Yahoo Finance; Robinhood DJX 511.57 -> 507.61). Nasdaq 100 -2.59% (Robinhood NDX) is not shown. Newsquawk prints the Dow at 50,560; not used.",
+  "caption_day_line": "AI stocks sank on Friday after the Wall Street Journal reported that OpenAI's revenue is almost 20% below its own target. The US lost 6,000 jobs in November. (Yahoo Finance's live blog and Motley Fool: about $50 billion of annualized revenue, almost 20% below its internal fourth-quarter target; StockTitan: 'Chip and AI cloud stocks led the market lower'; payrolls -6,000 against about +90,000 expected, unemployment 4.0%: Newsquawk, StockTitan citing the BLS, Yahoo Finance, Motley Fool.)",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 455323694,
+  "uuid": "8118703756909825421",
+  "scheduled_for": "2026-12-05T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=8118703756909825421",
+  "media": "gilded-ticker-media-2026-12/2026-12-05/finance/reel-99f6e2af77.mp4 (12.1 MB), cover-12e29a06af.jpg (media commit cc460e6)",
+  "spec": "specs/2026-12-05-tape.json",
+  "caption": "specs/2026-12-05-finance-caption.txt",
+  "nvidia": "Nvidia fell 7.81% on 346 million shares. Earlier runs left it alone because its story turned on a personal allegation about a named person. Friday's fall has a reason that four outlets give in market terms (Investing.com, Motley Fool, Yahoo Finance and Newsquawk all cite Semafor's report that the 10-Q was expected to miss Friday's deadline), so it has a card that says only that, in the past tense, with Semafor named. The personal matter is not on screen or in the caption. The report tells the owner, who can delete the Reel.",
+  "left_out": "Alvotech (ALVO +19.26%, 3.53 -> 4.21, three FDA biosimilar approvals in one day, StockTitan): the third biggest move, a $1.5 billion company few people know. Cerebras (CBRS -17.71%): on the 2 Dec Reel, and it fell with the AI names. TeraWulf (WULF -14.50%, a reported $5 billion bond sale for a data centre), Mara (-12.80%), CoreWeave (-12.23%), Nebius (-11.49%), IREN (-11.17%), Celestica (-10.90%), Arm (-10.15%), AMD (-8.01%), Broadcom (-7.82%), Intel (-7.22%), Lam (-6.85%), Marvell (-5.91%), Micron (-4.47%), Microsoft (-3.66%): the AI sell-off, which Oracle and Nvidia stand for. Strategy (-9.24%; on the 4 Dec Reel), the bitcoin fund IBIT (-7.15%), Coinbase (-6.22%), Robinhood (-5.66%): bitcoin fell below $50,000 for the first time in two years (Yahoo Finance). UiPath (-8.50%, results and a fourth-quarter forecast below expectations), Guidewire (-7.95%, lower full-year revenue guidance on services), ChargePoint (+11.37%), Farmland Partners (+11.86%, a strategic review), Avenzo (+14.24%), BrightView (+9.50%), ServiceTitan (+8.08%), Wealthfront (+7.85%), Ulta (+5.88%, a beat and a raised forecast), PagerDuty (+5.79%), Hormel (+4.05%): smaller moves or smaller names. Anthropic (ANT +4.1% in Motley Fool's ticker; joins the Nasdaq 100 on 21 Dec): not featured just because it exists.",
+  "next_session_candidates": "Sunday is the Week edition (week to Friday 4 Dec, five sessions). From this week's tapes: Summit Therapeutics (+92% on Monday), C3.ai (-34% on Thursday), Freedom Holding (-25% on Friday), Vaxcyte, MongoDB, Macy's, Strategy, Palo Alto, Biogen, Dexcom, SentinelOne, Docusign, Oracle, Nvidia. One get_equity_historicals call gives the Friday-to-Friday moves. Index closes for the week (Robinhood): SPX 7,297.49 on 27 Nov -> 7,297.07 on 4 Dec, NDX 26,726.39 -> 26,895.39, DJX 507.75 -> 507.61; take the Nasdaq Composite and the Dow from a published wrap. Monday is the Watch edition: Oracle reports on 14 Dec (Motley Fool), so it belongs to the week after; the Fed decides on Wednesday 9 Dec and US CPI is on Thursday (Newsquawk)."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "600+ sanctioned ships still carry Russia's oil. A Paris pledge to board more | Pressure or piracy?",
+  "hook": "600+ SANCTIONED SHIPS STILL [CARRY RUSSIA'S OIL]",
+  "topic": "The Paris conference of Friday 4 Dec 2026 on Russia's shadow fleet of oil tankers. AP (Sam McNeil and Catherine Gaschka, 4 Dec, via WSLS): officials from around 40 nations took part in a meeting hosted by France and Britain; 'After the meeting, France and the UK issued a joint statement laying out a \"general consensus\" to disrupt the shadow fleet signed by Germany, Australia, Austria, Belgium, Canada, Croatia, Spain, Estonia, Iceland, Latvia, New Zealand, the Netherlands, Poland, Portugal, the Czech Republic, Romania, Ukraine and the EU' (17 countries and the EU); the signatories would 'strengthen coordination to increase boarding, control and inspection operations, in strict compliance with international law'; a team from the United States attended; Britain's foreign secretary Ed Miliband: 'We will sanction more vessels. We will stop the false flagging of vessels. We will interdict those vessels', and 'at least 600' vessels identified and sanctioned; France's defence minister Catherine Vautrin: the fleet carries 80% of Russia's oil exports, and 'They are sometimes escorted' (AP names no escort); France's foreign minister Jean-Noel Barrot: France boarded six ships in the past year; Ukraine's foreign minister Andrii Sybiha: Russia earned $162 billion from oil from January to October; 'On Wednesday, an EU naval force mission boarded a suspected shadow fleet vessel in the Arabian Sea', 'the first of its kind in the Middle East by the EU', after several in the Mediterranean; partners have also boarded ships in the Atlantic, Baltic and North seas. Al Jazeera (staff, with AFP, AP and Reuters, 4 Dec): 'Forty nations attended a summit in Paris'; the same list of signatories; 'The UK has sanctioned 655 such vessels and the European Union 677, but experts believe there are hundreds more worldwide'; Kremlin spokesman Dmitry Peskov called restricting Russia's petrol imports banditry and said Moscow would protect its commercial imports in line with international law; some EU member states oppose the proposed 22nd sanctions package. Euronews (Valerie Gauriat, 4 Dec, via Yahoo News Canada): some 20 ministers; 18 boarding or detention operations in total, six by France; the Kyiv School of Economics and CREA put the shadow fleet's share of Russia's seaborne oil exports at around two-thirds in October, with nearly 60% of seaborne exports on already-sanctioned vessels; KSE projects Russia's oil export revenue at 167 billion euros in 2026, up from 136 billion in 2025, and says higher oil prices linked to the Middle East conflict offset the disruption to the fleet; Moscow has repeatedly accused European countries of piracy over interceptions; Russian military escorts for some tankers; no timetable and no extra naval resources were named; Barrot hopes the EU's 22nd package is adopted before the year ends. LB.ua (4 Dec, citing Radio Liberty): Sybiha said 58% of Russian crude in October was carried by tankers already under sanctions; Barrot spoke of nearly 600 sanctioned ships; Peskov's 'international banditry' on the eve of the conference. The National (Sunniva Rose, 4 Dec): senior officials from 40 countries; six French boardings since mid-2025 and 'In total, 18 inspections have taken place, Mr Barrot said'; 'A Spanish ship from the Atalanta mission boarded a suspected Russian shadow-fleet tanker in the Arabian Sea for the first time this week'; Peskov 'described such attempts as banditry'; after Britain and France summoned Russian envoys on Friday over a transcript they call fake, the Kremlin said European participation in Russia-Ukraine peace talks was off the table (not used).",
+  "market_scene": "BNO (United States Brent Oil Fund, 'the Brent oil fund' in the headline and 'Brent futures fund (BNO)' in the panel), Robinhood daily closes for 2026: $28.25 on 2 Jan (the chart's first point; $28.32 on 31 Dec 2025), highest close $71.39 on 30 Oct, $60.03 on Fri 4 Dec = +112% this year from either starting close (112.5% and 112.0%). Friday's close is the daily bar (weekend rule): the bar is real, Thursday's bar equals the official close of 60.72 (get_equity_quotes, close.date 2026-12-03), and get_equity_fundamentals (market_date 2026-12-04) gives the same high and low; no published closing figure for BNO was found. BNO fell 1.1% on Friday (60.72 -> 60.03) while Brent settled $1.31 lower at $91.63 (Newsquawk); neither is on screen. The headline's only number is the fund's.",
+  "question": "PRESSURE or PIRACY?",
+  "first_comment": "PRESSURE or PIRACY? One word.",
+  "seconds": 48.0,
+  "scenes": 9,
+  "metricool_id": 455323977,
+  "uuid": "-8586414022245200464",
+  "scheduled_for": "2026-12-05T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-8586414022245200464",
+  "media": "gilded-ticker-media-2026-12/2026-12-05/reel/reel-aa25451d31.mp4 (46.0 MB on disk, 43.9 MiB; the checker's limit is 45 MiB), cover-9c139cf908.jpg (media commit cc460e6)",
+  "spec": "specs/2026-12-05-reel.json",
+  "caption": "specs/2026-12-05-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the tankers in Hormuz (1 Dec), China's export licences for robots (2 Dec), the MATCH Act and ASML (3 Dec) and the yen (4 Dec); none went out from 26 to 30 Nov. Before that: the US tariff reports (25 Nov, never published), the warship sunk at Benghazi (24 Nov), Taiwan's short-sale ban (23 Nov) and the Russian missiles in Poland (22 Nov). Russia's shadow fleet and the sanctions on its tankers were none of them. The map, the numbers and the question are new. The market scene uses BNO again, as on 1 Dec, but over the whole year and for a different point (price against volume).",
+  "why_it_could_run_today": "The meeting ended on Friday and its statement is published, so nothing between the run and 11:40 can overturn the Reel. A new boarding or a Russian response over the weekend would be a new chapter.",
+  "other_topics_seen": "Hormuz: Pakistan's prime minister invited Iran and the US to Islamabad, the US vice-president met Qatari and Emirati officials on channels to Iran (Axios), and Iran's Guard repeated that the strait is closed (Newsquawk). Same topic as 1 Dec; a candidate from 9 December, sooner if talks are announced. Russia and Ukraine: the Kremlin said European participation in peace talks is off the table after a dispute over a transcript that Paris and London call fabricated (The National, Euronews); contested, and not needed for today's Reel. The New York Times reports that China hacked several US agencies with the help of AI (headline only, via Newsquawk). SK Hynix's Solidigm is reported to have dropped a $45 billion memory plant in New York. The Fed decides on Wednesday 9 Dec with a rate rise priced in; US CPI on Thursday. The shipping carbon price and the US tariff reports of 4 Dec's log were not looked at again."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and 1, 2, 3 and 4 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "Nvidia's card rests on a report: Semafor, citing sources, said the 10-Q was expected to miss Friday's deadline. Nvidia had not confirmed it by midday (Motley Fool). Robinhood's filing index showed no 10-Q and no late-filing notice dated up to 4 Dec, but a filing accepted late on Friday would carry Monday's date. The card is in the past tense and names Semafor. Semafor's own post could not be read.",
+  "The SEC's own press release and complaint were not read. The charge, the court, the $4 billion figure and the company's answer come from bne IntelliNews, StockAnalysis and Investing.com, which agree. The three outlets print three intraday falls (40%, 32%, 27%); the Reel uses the close (-25.4%).",
+  "'600+' sanctioned ships is a round figure: Al Jazeera gives 677 for the EU and 655 for Britain, AP 'at least 600' (Miliband), Euronews 'more than 600', LB.ua 'nearly 600' (Barrot). The two lists overlap, so there is no single total.",
+  "'18 boardings' follows Barrot as reported: Euronews and LB.ua say 18 boarding or detention operations, The National '18 inspections'. Whether the Arabian Sea boarding of 2 December is among them is not stated.",
+  "The pins for earlier boardings mark seas, not positions (AP: Atlantic, Baltic, North Sea, Mediterranean). The Arabian Sea pin is marked approximate. The Baltic route on the hook is the sea lane from Russia's Baltic ports through the Danish straits and the Channel, drawn by hand.",
+  "BNO's +112% this year is the fund's return. Brent crude itself was not compared with its level at the start of the year, and a futures fund can move more than the oil price. The headline and the caption say 'fund'.",
+  "The 80% (France's defence minister), the two-thirds (KSE and CREA, seaborne, October) and the 58% (Ukraine's foreign minister, crude on sanctioned tankers, October) measure different things. Each is on screen with its source.",
+  "Peskov's words reached this run through English-language outlets, so 'banditry' and 'piracy' are on screen without quotation marks. Miliband's sentence is quoted from the English original.",
+  "CNBC's movers list, Benzinga, The Weekend Spread and three smaller sites could not be opened by the session's fetch helper. Yahoo Finance's and StockTitan's long pages came back partly as summaries; only their verbatim parts were used for numbers."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (close.date 2026-12-03 for 20 symbols and for BNO), get_equity_historicals (74 symbols, daily bars 1 Apr to 4 Dec; BNO from 1 Dec 2025), get_equity_fundamentals (market_date 2026-12-04, 11 symbols), get_index_quotes and get_index_historicals (SPX, NDX, DJX, 27 Nov to 4 Dec), get_sec_filing_index (NVDA since 10 Nov).",
+  "Market wraps for Friday 4 Dec 2026: Motley Fool, 'Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion' (Will Healy, 4:57 PM EST) and 'Stock Market Midday, Dec. 4' (RJ Fulton, 12:20 PM EST); Yahoo Finance's live blog of 4 Dec; StockTitan's live blog (updated 4:12 PM EST); Newsquawk's US Market Wrap of 4 Dec as carried by StockNow.",
+  "Stocks: bne IntelliNews via Yahoo Finance, StockAnalysis (Kyle Vallans) and Investing.com via Yahoo Finance (Louis Juricic) on Freedom Holding; Investing.com via Yahoo Finance and Motley Fool (Johnny Rice, 'Why Nvidia Stock Just Dropped Again') on Nvidia; Motley Fool via Yahoo Finance (Johnny Rice, 'Why Oracle Stock Is Falling Today') on Oracle; SentinelOne's press release of 3 Dec (SEC, exhibit 99.1) and InvestorsHub via Yahoo Finance (Fiona Craig); Docusign's press release of 3 Dec (SEC, exhibit 99.1) and Stocktwits via Yahoo Finance (Harshita Tyagi).",
+  "The shadow fleet: AP via WSLS, 'European diplomats vow a tougher clampdown on Russia's shadow fleet' (4 Dec 2026); Al Jazeera, 'Ukraine's Western allies vow tougher clampdown on Russia's shadow fleet' (4 Dec); Euronews via Yahoo News Canada, 'Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow' (4 Dec); LB.ua, '40 Countries Agree to Step Up Crackdown on Shadow Fleet and Curb Petrol Exports to Russia' (4 Dec); The National, 'Paris summit puts Russian ships on notice of boardings as far as the Arabian Sea' (4 Dec).",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 5 Dec four times), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:35 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. One code change: pipeline/reel.py centres a chart's first month label when the second is under 96 px away, because on a year-long chart 'JAN' and 'FEB' ran together. Charts of a few months draw as before (checked against the 1 and 4 Dec storyboards: 423 and 161 px). RUNBOOK.md: four bullets under 'Things learned the hard way'.",
+  "Each Reel was rendered once in full. Fixes after the previews: a one-word last line under the finance hook; in the map Reel four subs that ended on a lone word, a country name under the route, a panel title wider than its panel, and the wording of who pledged what (about 40 nations attended; France and Britain issued the statement and 17 other countries and the EU signed it).",
+  "In the map Reel the headline fades in during the first third of a second, as always: the number is on screen from about 0.3 s, and the cover carries the full hook.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Sunday 6 December. Step 0 first: the status of today's two Reels (PUBLISHED means N = 10). The Week edition: see finance.next_session_candidates. Geopolitics candidates: see reel.other_topics_seen.",
+  "Report pushed to the owner's phone at about 06:03 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, the Nvidia card and the round figures as the uncertain points, and that he can delete or edit either Reel in Metricool."
+ ]
+}

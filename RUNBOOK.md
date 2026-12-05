@@ -422,3 +422,14 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
   means a weaker yen"). Japan's intervention amounts come from its finance ministry's releases; when its pages and
   the Japan Times cannot be opened, macrosetup.com/yen-intervention lists them by day (check a total against a
   second outlet).
+- Attending is not agreeing. On 4 Dec about 40 nations met in Paris on Russia's shadow fleet and headlines said "40
+  countries vow". AP's text says France and Britain issued the statement and 17 other countries and the EU signed
+  it. Before writing "N nations vowed", ask the fetch helper for the sentence that introduces the signatories.
+- A big name whose story involves a personal matter can still get a card when outlets give a market reason for the
+  move (5 Dec: Nvidia −7.8%, "Semafor: 10-Q expected late"). Past tense, the outlet named, the personal matter left
+  out, and a line in the report so the owner can delete the Reel if he would rather not carry it.
+- A year-long chart: start it on the year's first close and say so in the panel title. `reel.py` now centres the
+  first month label when the second is under 96 px away ("JAN" and "FEB" ran together on 5 Dec). A futures fund can
+  move far more than the commodity (BNO +112% in 2026): the headline and the caption say "fund".
+- A tool answer that is too small to be saved under `tool-results/` is still in the session's record, the `.jsonl`
+  file beside that folder. On 5 Dec a year of BNO bars came back inline and was read from there, not asked for twice.

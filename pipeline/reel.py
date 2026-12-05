@@ -432,7 +432,10 @@ class Scene:
                 d.line([cx0, Y(v), cx1, Y(v)], fill=rgba((34, 44, 62), a), width=2)
                 d.text((cx0 - 16, Y(v)), f"${v:,.0f}", font=font("Mono-Medium", 24), fill=rgba(DIM, a), anchor="rm")
             last_m = dates[0][:7]
-            d.text((X(0), cy1 + 34), MONTHS[int(dates[0][5:7]) - 1], font=font("Mono-Medium", 24), fill=rgba(DIM, a), anchor="lm")
+            # A year of closes leaves about 68 px a month: centre the first label then, or it touches the second.
+            nxt = next((i for i, ds in enumerate(dates) if ds[:7] != last_m), None)
+            near = nxt is not None and X(nxt) - X(0) < 96
+            d.text((X(0), cy1 + 34), MONTHS[int(dates[0][5:7]) - 1], font=font("Mono-Medium", 24), fill=rgba(DIM, a), anchor="mm" if near else "lm")
             for i, ds in enumerate(dates):
                 if ds[:7] != last_m:
                     last_m = ds[:7]
