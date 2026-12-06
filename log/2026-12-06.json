@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-06",
+ "built": "2026-12-06 05:35-06:10 CT (scheduled run, started 05:35 CT; Sunday; the last session was Friday 4 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 10,
+  "published": 10,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [],
+   "default": "geo",
+   "remaining": 10,
+   "weekdays_left": 18,
+   "why": "no spare posts (10 left for 18 trading days): rest day"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:37 CT returned ten posts, all PUBLISHED with Instagram links: the Reels of 1, 2, 3 and 4 Dec and yesterday's two (id 455323694, https://www.instagram.com/reel/Dgkn4zoBA9b/, and id 455323977, https://www.instagram.com/reel/Dgk1n70iycH/). No ERROR, no draft. getScheduledPosts for 6 Dec returned an empty list at about 05:37 CT and again at about 06:03 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 6 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's answer (a rest day) is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "10 of 20 published in December; today's two will be the 11th and 12th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 5 Dec log."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "week",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-04",
+  "span": "Friday 27 Nov close to Friday 4 Dec close (5 sessions; move_bars 5)",
+  "title": "Ten on the Tape | Summit Therapeutics stock (SMMT) rose 173% in a week after its lung cancer drug beat Keytruda in a trial",
+  "hook": "$SMMT +173.3% · LUNG CANCER DRUG [BEAT KEYTRUDA] IN A TRIAL",
+  "hook_sub": "The S&P 500 ended the same week flat.",
+  "tickers": [
+   [
+    "SMMT",
+    173.28
+   ],
+   [
+    "MSTR",
+    -21.1
+   ],
+   [
+    "PANW",
+    27.22
+   ],
+   [
+    "AI",
+    -34.15
+   ],
+   [
+    "BE",
+    32.2
+   ]
+  ],
+  "headlines": {
+   "SMMT": "Cancer drug beat Keytruda",
+   "MSTR": "Bitcoin fell below $50,000",
+   "PANW": "An NSA encryption warning",
+   "AI": "Pulled its full-year forecast",
+   "BE": "Named in a SpaceX permit filing"
+  },
+  "closes": {
+   "SMMT": "10.63 -> 29.05",
+   "MSTR": "81.62 -> 64.40",
+   "PANW": "366.76 -> 466.61",
+   "AI": "10.22 -> 6.73",
+   "BE": "163.02 -> 215.51"
+  },
+  "facts_on_screen": {
+   "SMMT": "2.2x normal volume, -1% from 52-week high",
+   "MSTR": "1.8x normal volume, hit a 52-week low",
+   "PANW": "1.2x normal volume, hit a 52-week high",
+   "AI": "2.1x normal volume, hit a 52-week low",
+   "BE": "1.2x normal volume, -39% from 52-week high"
+  },
+  "weekend_closes": "Sunday: get_equity_quotes still returned close.date 2026-12-03 for all 49 symbols asked, so Friday's closes are the daily bars from get_equity_historicals after the three checks of RUNBOOK step 3. All five Friday bars are real and have volume; the Thursday bars equal the official close.price to the cent; each Friday close matches a published one (Motley Fool's quote page for SMMT and PANW, its 4:00 PM quote box for AI and BE, The Block for MSTR; TwelveData's daily table for SMMT). Details in the spec's data_notes.",
+  "big_move": "SMMT +173% is over the 80% limit. Checked three ways and written into the spec's big_move_checked: closes (10.63 on 27 Nov, 29.05 on 4 Dec), no split (20.41 on 30 Nov on about 63 million shares after a halt; the 52-week high is 29.23 from April), and published closes (24/7 Wall St., TwelveData, Motley Fool).",
+  "indices": "The week: S&P 500 -0.0% (7,297.49 -> 7,297.07, down 0.42 points; Robinhood SPX and AP agree) · Nasdaq +0.2% (Composite 24,129.50 -> 24,186.78, up 57.28 points, AP) · Dow -0.0% (50,774.94 -> 50,760.79, down 14.15 points, AP; Robinhood DJX 507.75 -> 507.61). Nasdaq 100 +0.63% (Robinhood NDX) is not shown.",
+  "caption_day_line": "The S&P 500 ended the week flat. A fall in AI stocks on Friday erased the week's gains, and bitcoin dropped below $50,000. (AP: sharp drops for AI stocks wiped out the week's gains; The Block and Stock Talk on bitcoin.)",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 456317874,
+  "uuid": "-4262270978595926612",
+  "scheduled_for": "2026-12-06T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-4262270978595926612",
+  "media": "gilded-ticker-media-2026-12/2026-12-06/finance/reel-3969a7e83e.mp4 (12.2 MB), cover-6c1c7a21a0.jpg (media commit f4e1fc8)",
+  "spec": "specs/2026-12-06-tape.json",
+  "caption": "specs/2026-12-06-finance-caption.txt",
+  "left_out": "Friday-to-Friday moves of the other candidates (Robinhood bars, 74 symbols): Netskope +29.5%, SentinelOne +26.1%, Zscaler +24.0%, CrowdStrike +23.1% (the encryption story, which Palo Alto stands for; INDmoney also says CrowdStrike agreed to buy Zscaler, not checked); Lindblad +24.4% (a $41 buyout, a small company); Freedom Holding -22.5% (the SEC's fraud charge; it led Saturday's Reel and Strategy is the better-known name for a similar-sized fall); argenx +19.4%, MongoDB -18.8%, the bitcoin fund IBIT -18.6%, GitLab +17.5%, UiPath -17.5%, Vaxcyte -17.3%, Macy's -16.5%, Dexcom -14.8%, Coinbase -14.7%, Biogen +14.1%; Salesforce -9.1%, Oracle -9.0%, Microsoft -8.7%, Nvidia -7.8% (the AI sell-off on the OpenAI report; smaller moves, in the caption's day line). Berkshire Hathaway B +0.2% in the week Warren Buffett's death was announced.",
+  "next_session_candidates": "Monday is the Watch edition (earnings and events for 7 to 11 Dec): the Fed decides on Wednesday 9 Dec at 13:00 CT with a quarter-point rise expected by all 93 economists in a Reuters poll (Newsquawk), US CPI is on Thursday, the US funding deadline is Friday 11 Dec, and CMC Markets' and Finviz's week-ahead pages name Broadcom's earnings. Use get_earnings_calendar(start_date='2026-12-07', days=5, filter='high_market_cap') and a published calendar."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "28,000+ US weapon parts use minerals China dominates. The Pentagon plans waivers to a ban on them | Realism or retreat?",
+  "hook": "28,000+ US WEAPON PARTS USE [MINERALS CHINA DOMINATES]",
+  "topic": "Bloomberg's report of Friday 4 Dec 2026 that the Pentagon will grant waivers to the ban on Chinese critical minerals in US weapons after it tightens on 1 January 2027. Bloomberg (Joe Deaux and Courtney McBride, via Yahoo Finance UK, 4 Dec, 7:28 am PST; the same text on Edward Conard's Macro Roundup): 'Pentagon officials have told major contractors that waivers will be granted in urgent cases', per people familiar who asked not to be identified; an executive order President Trump signed in July tells the Pentagon to stop issuing waivers from 1 January except in limited cases; a 2018 law bars the Defense Department from buying sensitive materials from China, Russia, Iran and North Korea; 'Suppliers have warned the Pentagon that they won't be able to deliver products like missiles, ammunition and engines' with only domestic and allied supplies, for the conflict in Iran among others; permanent magnets and tungsten are named as markets Beijing dominates; a Pentagon official said waivers would be case by case, based on due diligence and 'limited to the narrowest applicable scope', and that the department 'remains committed to decreasing reliance on adversarial supply chains'; the White House referred questions to the Pentagon; the Pentagon had asked for more lenient waiver language in the draft order and the White House declined; China's relief on some rare earth export rules is slated to expire in January; MP Materials and USA Rare Earth fell as much as 7% and 9%. Clash Report (Kamer Kurunc, 4 Dec, 16:33 GMT): the order is dated 20 July; the Pentagon 'has not issued a formal public directive'; a contractor needs an accepted mitigation plan with 'evidence of exhaustive efforts' and a 'strict projected timeline'. Chip Dispatch (Grace Kim, 4 Dec): MP -4.9% and USAR -4.1% just before noon ET. 24/7 Wall St. via Yahoo Finance (David Moadel, 4 Dec, 10:54 AM PST): 'The Pentagon hasn't officially announced the waivers, which stand as Bloomberg reported them.' Newsquawk (4 Dec, 15:34 UTC): 'a single-source report ahead of formal confirmation'. Stocktwits (Arnab Paul, 4 Dec, 12:47 PM EST): MP down nearly 28% and USAR more than 45% so far in 2026. Orrick (1 Oct 2026): Executive Order 14415, 'Securing America's Defense Supply Chains and Ensuring Domestic Acquisition of Critical Materials', signed 20 July 2026, directs the Secretary of War to cease issuing waivers under 10 U.S.C. 4872(c)(1) from 1 January 2027; it 'does not repeal the waiver authority, but it functionally eliminates routine access to it'. SCMP ('Friendly fire': Pentagon's tougher China mineral rules risk disrupting US weapons supply; short stored copy, no date printed): 'More than 28,000 components in nearly 1,400 US weapons systems contain four critical minerals whose supply China dominates, report says'; from 1 January the restrictions on certain rare-earth magnets and certain forms of tungsten and tantalum widen to materials mined, refined or separated in China, even if processed in third countries. The War Zone (Hope Hodge Seck, 2 Nov 2026): the study is a white paper from the Special Competitive Studies Project with analysis by Exiger, which found 'more than 28,000 unique components across 1,400 weapons systems'; the minerals discussed are antimony, gallium, germanium and tungsten. Reuters via BNN Bloomberg (Ernest Scheyder and Jarrett Renshaw, 27 July 2026): 'In 2025, U.S. demand for the most-common type of rare earth magnet, for example, was roughly 48,000 metric tons while domestic sources supplied 300 metric tons, according to data from the Arthur D. Little consultancy'; 'U.S. firms are on track to have the capacity to produce 5,000 metric tons by year-end'; China 'controls more than 80 per cent' of the minerals-refining sector; 'U.S. firms haven't produced tungsten since 2015 and tantalum since 1959'; Washington 'has routinely granted companies waivers'; Phoenix Tailings chief executive Nick Myers: 'The defense industry is never going to stop if you keep giving waivers'; Ucore chief executive Pat Ryan: 'Can the entire supply chain be propped up by 2027?'; 'China has repeatedly said it abides by World Trade Organization rules on global trade and works to ensure stable markets'. Stocktwits (Shivani Kumaresan, updated 25 Nov 2026): China said on Tuesday 24 Nov it would keep its pause on export restrictions for gallium, germanium, antimony and superhard materials to the US until 27 January 2027. AFP via The Defense Post (21 July 2026) and a commentary on RealClearDefense (Jeffery A. Green and Ryan Caldwell, 1 Dec 2026) were read for the supporters' side; S&P Global (16 Oct 2026) came back partly as a summary and was not used for numbers.",
+  "market_scene": "MP Materials (MP), Robinhood daily closes from 1 Sep to 4 Dec 2026: $55.37 on 8 Sep (the window's high), $33.74 on 5 Nov (its low), $41.82 on Thu 3 Dec (official close.price, close.date 2026-12-03) and $39.66 on Fri 4 Dec = -5.2% on the day (-5.165%). Friday's close is the daily bar (weekend rule): the bar is real (9.3 million shares), Thursday's bar equals the official close, get_equity_fundamentals (market_date 2026-12-04) gives the same high and low, and Motley Fool's quote page prints 'Last close USD 39.66 (2026-12-04)'. USA Rare Earth (USAR) 8.00 -> 7.51 = -6.1% (Robinhood: real bar, Thursday's bar equals the official close, fundamentals agree on the day's range; no published closing figure was found, only intraday ones). The headline's only number is MP's Friday move. Not on screen: MP is up 10.8% on the week and down 27.9% this year from its 2 Jan close.",
+  "question": "REALISM or RETREAT?",
+  "first_comment": "REALISM or RETREAT? One word.",
+  "seconds": 48.5,
+  "scenes": 9,
+  "metricool_id": 456318132,
+  "uuid": "-912499655160478425",
+  "scheduled_for": "2026-12-06T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-912499655160478425",
+  "media": "gilded-ticker-media-2026-12/2026-12-06/reel/reel-69f30a2e0e.mp4 (36.1 MB), cover-e29eb6ff8f.jpg (media commit f4e1fc8)",
+  "spec": "specs/2026-12-06-reel.json",
+  "caption": "specs/2026-12-06-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the tankers in Hormuz (1 Dec), China's export licences for robots (2 Dec), the MATCH Act and ASML (3 Dec), the yen (4 Dec) and Russia's shadow fleet (5 Dec); none went out from 26 to 30 Nov. Rare earths, the Pentagon's supply chain and the July order were none of them. The 2 Dec Reel was a Chinese export rule on robots; this one is a US purchasing ban and the waivers to it, with a new map, new numbers and a new question.",
+  "why_it_could_run_today": "The report is from Friday and nothing is scheduled before 11:40 on a Sunday that would overturn it. It is one outlet's report from unnamed people: scene 2's headline starts 'BLOOMBERG:', the hook's sub and the caption name Bloomberg, and scene 2 says there is no public directive. A Pentagon denial or a formal waiver policy before 11:40 would be the reason to delete it.",
+  "other_topics_seen": "Hormuz: Iran's Guard said three more tankers hit mines near Khasab on 3 and 4 Dec, US Central Command says the lanes are clear, an Indian-flagged tanker was struck at Fujairah anchorage on Saturday 5 Dec (Indian Express via Morgan Downey), Pakistan's prime minister was in Tehran, and Brent settled at $91.63 on Friday, down about 4% on the week. Same topic as 1 Dec; a candidate from 9 December, and the Fujairah strike (the bypass port outside the strait) would be a new chapter. Congo suspended all cobalt exports from 30 Nov and cobalt futures jumped in China (AP, Ahram): a candidate, with no US-listed chart yet chosen. India's central bank raised its rate by half a point to 6% on 4 Dec against a quarter expected. Kim Jong Un made the first state visit by a North Korean leader to China in 44 years (1 to 3 Dec), no agreements reported. The New York Times reported on 4 Dec that China-linked hackers used an AI tool to breach US agencies; China's embassy denied it. An attack on a camp at the Reko Diq mine in Balochistan on 5 Dec, with hostages still held (Barrick is half-owner): ongoing, not used. Papua unrest in Indonesia, 62 dead by the police's count. IMO talks ended on 4 Dec with no carbon price for shipping. The US tariff plan of 25 Nov (subsidy probes covering China, the EU and 14 other economies) had no new chapter found. The Fed decides on Wednesday 9 Dec; five central banks meet this week."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and 1, 2, 3, 4 and 5 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "The waiver story is a single Bloomberg report from unnamed people. The Pentagon has not announced it, and the White House referred questions to the Pentagon. The Reel says 'BLOOMBERG:' and 'no public directive yet'.",
+  "The 28,000 figure is from a Special Competitive Studies Project white paper as reported by SCMP and The War Zone; the paper itself was not read (Rare Earth Exchanges' page on it is paywalled). The War Zone says the count covers 'these four rare earths' in a passage about antimony, gallium, germanium and tungsten; SCMP says 'four critical minerals whose supply China dominates'. The 1 January rule covers a different list (certain rare earth magnets, tungsten, tantalum and others), so the hook says 'minerals China dominates', not 'banned minerals'.",
+  "The 48,000 and 300 tonnes are Arthur D. Little's figures for all US demand and supply of the most common rare earth magnet in 2025, as Reuters gave them in July, not the military's own need. The scene says so. The 5,000-tonne capacity was a July expectation for year-end.",
+  "The list of what the ban covers differs by outlet: SCMP (certain rare-earth magnets, tungsten, tantalum), Reuters (rare earths, magnets, tungsten, molybdenum, tantalum), Orrick (specialty metals, tungsten, rare earths, molybdenum, gallium, germanium). The panel follows SCMP's sentence about what widens on 1 January and names SCMP.",
+  "'China's export relief is due to end in January': Bloomberg says its relief on some rare earth export rules is slated to expire in January; Stocktwits says the pause on gallium, germanium and antimony curbs runs to 27 January 2027. Either could be extended again, as the second was on 24 Nov.",
+  "The Block gives Strategy's week as 'nearly 20%'; the Reel shows -21.1% from the 27 Nov close, which is what the chart shows. Outlets print different bitcoin lows for Friday ($48,900, $50,062); the card says only 'below $50,000'. A Yahoo Finance quote strip saved on Saturday showed bitcoin near $43,000, so the card understates the fall but stays true.",
+  "Palo Alto's +27.2% includes Monday's +10.1%, for which the only reason found is 'an unconfirmed online rumor that an AI lab had broken RSA-2048' (TradingKey); Trefis found no company news. The card gives the NSA's warning of Wednesday, the documented reason for Thursday's +14.2%. Several outlets tie that warning to findings shared by AI companies including Anthropic; the Reel does not name any company.",
+  "Bloom Energy: the SpaceX permit application does not confirm a supply contract and neither company commented (IBTimes, citing Reuters). The card says 'Named in a SpaceX permit filing'.",
+  "Summit: the trial result is on progression-free survival in the squamous group, with chemotherapy on both sides; overall survival showed only 'a favorable trend'. The Reel says 'beat Keytruda in a trial', as the outlets do. No source read explains Tuesday's +15%.",
+  "Greenwich Time, LPL Research, nai500, mlq.ai and one 24/7 Wall St. page could not be opened by the session's fetch helper; several search results turned out to be older articles (Summit from 2024 and from June and September 2026, a Strategy piece from February) and were not used."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (close.date 2026-12-03 for 49 symbols), get_equity_historicals (74 symbols, daily bars 1 Apr to 4 Dec; MP, USAR, REMX, UUUU, LMT and RTX from 1 Dec 2025), get_equity_fundamentals (market_date 2026-12-04, 19 symbols), get_index_quotes and get_index_historicals (SPX, NDX, DJX, 24 Nov to 4 Dec), get_earnings_calendar (30 Nov to 4 Dec).",
+  "The week in markets: AP via Yahoo Finance, 'How major US stock indexes fared Friday 12/4/2026'; Globicus (4 Dec); Stock Talk (Phil Pinelli, 5 Dec); Openbook Analytics (Jack Green, 4 Dec); Open Outcry Trade (5 Dec); Newsquawk, 'Week in Focus: December 7-11th 2026' (4 Dec).",
+  "Stocks: 24/7 Wall St. via Webull, Stocktwits, RTTNews and TIKR on Summit; The Block (two articles of 4 Dec) on bitcoin and Strategy; TradingKey via Mitrade, Stocktwits, XTB, INDmoney, StockStory and Trefis on Palo Alto and the encryption warning; Reuters via The Star, Motley Fool and Stocktwits on C3.ai; Motley Fool, IBTimes AU and investingLive on Bloom Energy; Motley Fool quote pages (SMMT, PANW, MP) and TwelveData (SMMT) for published closes.",
+  "The minerals ban: Bloomberg via Yahoo Finance UK and Edward Conard's Macro Roundup (4 Dec 2026); Clash Report, Chip Dispatch, World Today Journal, 24/7 Wall St. via Yahoo Finance, TheFly via TipRanks, Newsquawk and Stocktwits (4 and 5 Dec); Orrick (1 Oct 2026); SCMP; The War Zone (2 Nov 2026); Rare Earth Exchanges (2 Nov 2026, headline only); Reuters via BNN Bloomberg (27 July 2026); AFP via The Defense Post (21 July 2026); AP via WTOP (August 2026); RealClearDefense (1 Dec 2026); Stocktwits (25 Nov 2026) on China's export pause.",
+  "Topic search: Au79 Macro Research (5 Dec), Open Chronicle (5 Dec), Radio Romania International (5 Dec), Morgan Downey's Commodity News (5 Dec), The Library (5 Dec), The Rio Times' Asia brief (5 Dec), Drop Site News (4 Dec).",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 6 Dec four times), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:42 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed and no code changed. RUNBOOK.md: four bullets under 'Things learned the hard way'.",
+  "Each Reel was rendered once in full. Fixes after the previews of the map Reel: a list panel that hid two country names (moved below the map), 'NO MORE WAIVERS' changed to 'NO ROUTINE WAIVERS' (the order keeps limited exceptions), 'ALSO ENDS IN JANUARY' changed to 'IS DUE TO END IN JANUARY', two subs that ended on a lone word, and a world map that cut Alaska at the left edge.",
+  "In the map Reel the headline fades in during the first third of a second, as always: the number is on screen from about 0.3 s, and the cover carries the full hook.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Monday 7 December. Step 0 first: the status of today's two Reels (PUBLISHED means N = 12). The Watch edition: see finance.next_session_candidates. Geopolitics candidates: see reel.other_topics_seen.",
+  "Report pushed to the owner's phone at about 06:05 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, the single-source report and the study figure as the uncertain points, and that he can delete or edit either Reel in Metricool."
+ ]
+}

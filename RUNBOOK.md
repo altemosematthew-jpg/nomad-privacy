@@ -433,3 +433,15 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
   move far more than the commodity (BNO +112% in 2026): the headline and the caption say "fund".
 - A tool answer that is too small to be saved under `tool-results/` is still in the session's record, the `.jsonl`
   file beside that folder. On 5 Dec a year of BNO bars came back inline and was read from there, not asked for twice.
+- A week-edition move over 80% (6 Dec: Summit +173%, $10.63 to $29.05): Motley Fool's quote page (`fool.com/quote/NASDAQ/SMMT`)
+  prints "Last close USD 29.05, 2026-12-04" and a 1-week return with its base close and date, and TwelveData's
+  `historical-data` page prints the daily table. Both open once a search for "<name> <ticker> stock quote fool.com last
+  close" has returned their links. Searches for a stock's "this week" mix years (Summit's 2024 and mid-2026 jumps came
+  up): ask the fetch helper for each page's date before anything else.
+- A study's number in the hook keeps the study's own scope. The 28,000 weapon parts of 6 Dec "contain four critical
+  minerals whose supply China dominates" (SCMP); that is not the list the 1 January purchasing rule covers, so the
+  hook said "minerals China dominates" and the rule got its own scene with its own source.
+- A list panel hides the map names under it and the LAYOUT CHECK says so. Put the map above the panel:
+  `"focus": [70, 640, 1010, 1050]` with the panel at `"y": 1070` and three items.
+- A world map that tints the United States: `"bbox_to": [-152, -14, 128, 68]` keeps Alaska whole. The usual
+  `[-128, -14, 152, 68]` cuts it to a gold sliver at the left edge of the cover.

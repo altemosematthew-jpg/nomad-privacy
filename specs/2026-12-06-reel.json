@@ -1,0 +1,803 @@
+{
+ "title": "28,000+ US weapon parts use minerals China dominates. The Pentagon plans waivers to a ban on them | Realism or retreat?",
+ "seed": "2026-12-06-pentagon-waivers-china-critical-minerals-ban",
+ "publish_date": "2026-12-06",
+ "cover_scene": 0,
+ "cover_t": 3.6,
+ "scenes": [
+  {
+   "dur": 4.0,
+   "tag": "FRI 4 DEC 2026 · US-CHINA MINERALS",
+   "tag_tone": "red",
+   "hl": "red",
+   "cam": "out",
+   "headline": "28,000+ US WEAPON PARTS USE\n[MINERALS CHINA DOMINATES]",
+   "sub": "A US ban on Chinese minerals in weapons tightens on 1 January. Bloomberg: waivers are planned.",
+   "map": {
+    "bbox": [
+     -172,
+     -24,
+     148,
+     74
+    ],
+    "bbox_to": [
+     -152,
+     -14,
+     128,
+     68
+    ],
+    "tint": {
+     "USA": "gold",
+     "CHN": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -98,
+     "lat": 39,
+     "text": "United States",
+     "tone": "amber",
+     "t": 0.1,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 26
+    },
+    {
+     "lon": 104,
+     "lat": 35,
+     "text": "China",
+     "tone": "red",
+     "t": 0.1,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 26
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 104,
+     "lat": 35,
+     "tone": "red",
+     "t": 0.1
+    },
+    {
+     "lon": -98,
+     "lat": 39,
+     "tone": "amber",
+     "t": 0.6
+    }
+   ],
+   "src": "Sources: SCSP study via SCMP and The War Zone, Bloomberg"
+  },
+  {
+   "dur": 5.5,
+   "tag": "FRI 4 DEC · WASHINGTON",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "BLOOMBERG: THE PENTAGON\n[WILL GRANT WAIVERS]",
+   "sub": "Officials told big contractors they will get waivers in urgent cases after 1 January, people familiar said.",
+   "map": {
+    "bbox": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "bbox_to": [
+     -124,
+     24,
+     -66,
+     50
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "pulses": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "The Pentagon",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": -20,
+     "dy": -44,
+     "anchor": "rm",
+     "size": 30
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "No public directive yet. The White House\nreferred questions to the Pentagon."
+   },
+   "src": "Sources: Bloomberg via Yahoo Finance, Clash Report, Newsquawk"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The rule",
+   "tag_tone": "amber",
+   "hl": "red",
+   "headline": "TRUMP'S JULY ORDER:\n[NO ROUTINE WAIVERS] FROM 1 JAN",
+   "sub": "A 2018 law bars the military from buying sensitive materials from China, Russia, Iran and North Korea.",
+   "map": {
+    "bbox": [
+     28,
+     12,
+     150,
+     74
+    ],
+    "bbox_to": [
+     34,
+     14,
+     146,
+     72
+    ],
+    "tint": {
+     "CHN": "gold",
+     "RUS": "gold",
+     "IRN": "gold",
+     "PRK": "gold"
+    }
+   },
+   "focus": [
+    70,
+    640,
+    1010,
+    1050
+   ],
+   "names": [
+    {
+     "lon": 95,
+     "lat": 62,
+     "text": "Russia"
+    },
+    {
+     "lon": 103,
+     "lat": 36,
+     "text": "China"
+    },
+    {
+     "lon": 54,
+     "lat": 32.5,
+     "text": "Iran"
+    }
+   ],
+   "panel": {
+    "y": 1070,
+    "t": 0.6,
+    "title": "From 1 January the ban widens to (SCMP)",
+    "list": [
+     {
+      "text": "Certain rare earth magnets",
+      "t": 0.9
+     },
+     {
+      "text": "Some tungsten and tantalum",
+      "t": 1.7
+     },
+     {
+      "text": "Mined, refined or separated in China",
+      "t": 2.5
+     }
+    ]
+   },
+   "src": "Sources: Bloomberg, Orrick, SCMP"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The gap",
+   "tag_tone": "amber",
+   "hl": "red",
+   "headline": "US MAGNET DEMAND: 48,000 TONS\n[MADE AT HOME: 300]",
+   "sub": "That is the most common rare earth magnet in 2025, on Arthur D. Little's figures.",
+   "map": {
+    "bbox": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "bbox_to": [
+     -124,
+     24,
+     -66,
+     50
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.6,
+    "title": "Rare earth magnets, United States",
+    "bars": [
+     {
+      "label": "Demand in 2025",
+      "value": "48,000 t",
+      "frac": 1.0,
+      "tone": "amber"
+     },
+     {
+      "label": "Made in the US in 2025",
+      "value": "300 t",
+      "frac": 0.00625,
+      "tone": "red"
+     },
+     {
+      "label": "US capacity on track by end-2026",
+      "value": "5,000 t",
+      "frac": 0.104,
+      "tone": "grey"
+     }
+    ],
+    "note": "China: over 80% of minerals refining",
+    "note_tone": "amber"
+   },
+   "src": "Sources: Arthur D. Little data via Reuters (27 July 2026)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The warning",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "SUPPLIERS: NO MISSILES\n[WITHOUT THESE MATERIALS]",
+   "sub": "They say US and allied supplies alone cannot cover missiles, ammunition and engines.",
+   "map": {
+    "bbox": [
+     -160,
+     -18,
+     136,
+     70
+    ],
+    "bbox_to": [
+     -152,
+     -14,
+     128,
+     68
+    ],
+    "tint": {
+     "USA": "gold",
+     "CHN": "gold"
+    }
+   },
+   "pins": [
+    {
+     "lon": -98,
+     "lat": 39,
+     "text": "US arms makers",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 26
+    },
+    {
+     "lon": 104,
+     "lat": 35,
+     "text": "Magnets, tungsten",
+     "tone": "red",
+     "t": 1.0,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 26
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Gaps named: permanent magnets and tungsten.\nNo US firm has produced tungsten since 2015."
+   },
+   "src": "Sources: Bloomberg, Reuters"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The market",
+   "tag_tone": "amber",
+   "hl": "red",
+   "headline": "US RARE EARTH MINER MP FELL\n[5.2%] ON FRIDAY",
+   "sub": "MP Materials closed at $39.66. USA Rare Earth fell 6.1% the same day.",
+   "map": {
+    "bbox": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "bbox_to": [
+     -124,
+     24,
+     -66,
+     50
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "h": 600,
+    "t": 0.7,
+    "title": "MP Materials (MP) · 3 Dec $41.82, 4 Dec $39.66",
+    "chart": {
+     "series": [
+      [
+       "2026-09-01",
+       53.74
+      ],
+      [
+       "2026-09-02",
+       54.7
+      ],
+      [
+       "2026-09-03",
+       53.78
+      ],
+      [
+       "2026-09-04",
+       54.53
+      ],
+      [
+       "2026-09-08",
+       55.37
+      ],
+      [
+       "2026-09-09",
+       54.3
+      ],
+      [
+       "2026-09-10",
+       51.32
+      ],
+      [
+       "2026-09-11",
+       50.51
+      ],
+      [
+       "2026-09-14",
+       50.68
+      ],
+      [
+       "2026-09-15",
+       49.17
+      ],
+      [
+       "2026-09-16",
+       48.99
+      ],
+      [
+       "2026-09-17",
+       49.38
+      ],
+      [
+       "2026-09-18",
+       47.26
+      ],
+      [
+       "2026-09-21",
+       50.0
+      ],
+      [
+       "2026-09-22",
+       51.04
+      ],
+      [
+       "2026-09-23",
+       48.89
+      ],
+      [
+       "2026-09-24",
+       49.3
+      ],
+      [
+       "2026-09-25",
+       48.83
+      ],
+      [
+       "2026-09-28",
+       46.45
+      ],
+      [
+       "2026-09-29",
+       45.43
+      ],
+      [
+       "2026-09-30",
+       47.29
+      ],
+      [
+       "2026-10-01",
+       46.09
+      ],
+      [
+       "2026-10-02",
+       46.97
+      ],
+      [
+       "2026-10-05",
+       46.84
+      ],
+      [
+       "2026-10-06",
+       48.53
+      ],
+      [
+       "2026-10-07",
+       46.31
+      ],
+      [
+       "2026-10-08",
+       46.14
+      ],
+      [
+       "2026-10-09",
+       46.14
+      ],
+      [
+       "2026-10-12",
+       43.36
+      ],
+      [
+       "2026-10-13",
+       42.43
+      ],
+      [
+       "2026-10-14",
+       39.95
+      ],
+      [
+       "2026-10-15",
+       41.61
+      ],
+      [
+       "2026-10-16",
+       40.17
+      ],
+      [
+       "2026-10-19",
+       38.95
+      ],
+      [
+       "2026-10-20",
+       39.05
+      ],
+      [
+       "2026-10-21",
+       39.5
+      ],
+      [
+       "2026-10-22",
+       38.56
+      ],
+      [
+       "2026-10-23",
+       38.3
+      ],
+      [
+       "2026-10-26",
+       37.47
+      ],
+      [
+       "2026-10-27",
+       40.87
+      ],
+      [
+       "2026-10-28",
+       41.06
+      ],
+      [
+       "2026-10-29",
+       41.64
+      ],
+      [
+       "2026-10-30",
+       39.57
+      ],
+      [
+       "2026-11-02",
+       38.35
+      ],
+      [
+       "2026-11-03",
+       37.83
+      ],
+      [
+       "2026-11-04",
+       35.91
+      ],
+      [
+       "2026-11-05",
+       33.74
+      ],
+      [
+       "2026-11-06",
+       35.41
+      ],
+      [
+       "2026-11-09",
+       37.75
+      ],
+      [
+       "2026-11-10",
+       36.46
+      ],
+      [
+       "2026-11-11",
+       36.73
+      ],
+      [
+       "2026-11-12",
+       37.45
+      ],
+      [
+       "2026-11-13",
+       38.76
+      ],
+      [
+       "2026-11-16",
+       36.09
+      ],
+      [
+       "2026-11-17",
+       34.86
+      ],
+      [
+       "2026-11-18",
+       35.95
+      ],
+      [
+       "2026-11-19",
+       36.66
+      ],
+      [
+       "2026-11-20",
+       33.95
+      ],
+      [
+       "2026-11-23",
+       35.54
+      ],
+      [
+       "2026-11-24",
+       35.91
+      ],
+      [
+       "2026-11-25",
+       35.3
+      ],
+      [
+       "2026-11-27",
+       35.81
+      ],
+      [
+       "2026-11-30",
+       37.14
+      ],
+      [
+       "2026-12-01",
+       39.23
+      ],
+      [
+       "2026-12-02",
+       40.7
+      ],
+      [
+       "2026-12-03",
+       41.82
+      ],
+      [
+       "2026-12-04",
+       39.66
+      ]
+     ],
+     "tone": "red",
+     "t0": 0.5,
+     "dur": 2.4,
+     "marks": [
+      {
+       "date": "2026-09-08",
+       "text": "$55.37 8 SEP",
+       "tone": "white",
+       "dy": 70,
+       "dx": 150
+      },
+      {
+       "date": "2026-11-05",
+       "text": "$33.74 5 NOV",
+       "tone": "white",
+       "dy": 60,
+       "dx": -40
+      },
+      {
+       "date": "2026-12-04",
+       "text": "$39.66 4 DEC",
+       "tone": "amber",
+       "dy": -150,
+       "dx": -120
+      }
+     ]
+    }
+   },
+   "src": "Sources: Robinhood (MP and USAR closes to 4 Dec), Bloomberg"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The Pentagon's answer",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "PENTAGON: WAIVERS ONLY\n[CASE BY CASE]",
+   "sub": "An official says they will be kept narrow, and that relying less on adversaries stays the aim.",
+   "map": {
+    "bbox": [
+     -100,
+     30,
+     -62,
+     48
+    ],
+    "bbox_to": [
+     -96,
+     31,
+     -64,
+     47
+    ],
+    "tint": {
+     "USA": "gold"
+    }
+   },
+   "pulses": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "The Pentagon",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": -20,
+     "dy": -44,
+     "anchor": "rm",
+     "size": 30
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "A US producer's CEO, in July: the industry is “never\ngoing to stop if you keep giving waivers”"
+   },
+   "src": "Sources: Bloomberg, Phoenix Tailings' CEO via Reuters (27 July)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The catch",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "CHINA'S EXPORT RELIEF IS\n[DUE TO END IN JANUARY]",
+   "sub": "Beijing paused some of its own curbs on mineral exports to the US. That pause is due to run out weeks after the ban starts.",
+   "map": {
+    "bbox": [
+     72,
+     14,
+     138,
+     54
+    ],
+    "bbox_to": [
+     76,
+     16,
+     134,
+     52
+    ],
+    "tint": {
+     "CHN": "gold"
+    }
+   },
+   "pulses": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "pins": [
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Beijing",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 30
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "China says it follows WTO rules and works\nto keep markets stable (Reuters, July)"
+   },
+   "src": "Sources: Bloomberg, Clash Report, Stocktwits, Reuters"
+  },
+  {
+   "dur": 5.0,
+   "tag": "Your call",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "[REALISM] OR\n[RETREAT]?",
+   "sub": "Contractors say weapons output depends on waivers. Backers of the ban say waivers keep the dependence going. Comment one word.",
+   "map": {
+    "bbox": [
+     -172,
+     -24,
+     148,
+     74
+    ],
+    "bbox_to": [
+     -152,
+     -14,
+     128,
+     68
+    ],
+    "tint": {
+     "USA": "gold",
+     "CHN": "gold"
+    }
+   },
+   "rings": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "end": {
+    "t": 1.6,
+    "y": 1330,
+    "handle": "@thegildedticker",
+    "note": "Follow for the next chapter"
+   },
+   "src": "News, not financial advice · prices up to 4 Dec 2026"
+  }
+ ]
+}
