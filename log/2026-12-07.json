@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-07",
+ "built": "2026-12-07 05:35-06:05 CT (scheduled run, started 05:35 CT; Monday; the last session was Friday 4 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 12,
+  "published": 12,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "geo"
+   ],
+   "default": "geo",
+   "remaining": 8,
+   "weekdays_left": 18,
+   "why": "8 left for 18 trading days: one Reel (geo by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:36 CT returned twelve posts, all PUBLISHED with Instagram links: the Reels of 1 to 5 Dec and yesterday's two (id 456317874, https://www.instagram.com/reel/DgnMtGZMpCv/, and id 456318132, https://www.instagram.com/reel/DgnaavKiv-q/). No ERROR, no draft. getScheduledPosts for 7 Dec returned an empty list at about 05:36 CT and again at about 06:01 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 7 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's answer (one Reel, geopolitics) is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "12 of 20 published in December; today's two will be the 13th and 14th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 6 Dec log."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "watch",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-04",
+  "span": "Friday 27 Nov close to Friday 4 Dec close (5 sessions; move_bars 5; move_label 'Last week')",
+  "title": "Ten on the Tape | Adobe stock (ADBE) fell 6.9% before Wednesday's earnings. 5 stocks to watch this week",
+  "hook": "$ADBE −6.9% · AI FEARS HIT SOFTWARE. [EARNINGS ON WEDNESDAY]",
+  "hook_sub": "Its new CEO took over on 1 December.",
+  "tickers": [
+   [
+    "ADBE",
+    -6.9
+   ],
+   [
+    "AVGO",
+    1.55
+   ],
+   [
+    "LULU",
+    -5.05
+   ],
+   [
+    "COST",
+    0.66
+   ],
+   [
+    "TOL",
+    -5.82
+   ]
+  ],
+  "headlines": {
+   "ADBE": "Reports Wednesday after close",
+   "AVGO": "Reports Wednesday after close",
+   "LULU": "Reports Tuesday after the close",
+   "COST": "Reports Thursday after the close",
+   "TOL": "Reports Monday after the close"
+  },
+  "closes": {
+   "ADBE": "234.79 -> 218.60",
+   "AVGO": "312.34 -> 317.18",
+   "LULU": "108.01 -> 102.56",
+   "COST": "1097.81 -> 1105.04",
+   "TOL": "154.56 -> 145.56"
+  },
+  "facts_on_screen": {
+   "ADBE": "1.1x normal volume, -40% from 52-week high",
+   "AVGO": "0.8x normal volume, -36% from 52-week high",
+   "LULU": "1.1x normal volume, -55% from 52-week high",
+   "COST": "1.0x normal volume, -2% from 52-week high",
+   "TOL": "1.1x normal volume, -14% from 52-week high"
+  },
+  "closes_checked": "Monday morning: get_equity_quotes returned close.date 2026-12-04 for all 27 symbols asked, so the closes are official closes; each of the five equals the close of its 4 Dec daily bar. Published checks on the bars: 24/7 Wall St. prints Adobe's 30 Nov close ($226.43, -3.56%), Blockonomi prints Broadcom's 3 Dec close ($344.08), 24/7 Wall St. prints Nvidia's 4 Dec close ($138.81, -7.81%).",
+  "report_days": "Robinhood get_earnings_calendar (7 to 11 Dec, high_market_cap, all verified), StockTitan's calendar for the week (4 Dec) and Tickeron's preview (7 Dec) agree for all five: TOL Mon 7 Dec after the close, LULU Tue 8 Dec after the close, ADBE and AVGO Wed 9 Dec after the close, COST Thu 10 Dec after the close.",
+  "indices": "Last week: S&P 500 -0.0% (7,297.49 -> 7,297.07) · Nasdaq 100 +0.6% (26,726.39 -> 26,895.39) · Dow -0.0% (DJX 507.75 -> 507.61). Robinhood get_index_historicals.",
+  "caption_day_line": "Adobe lost 6.9% last week after its worst November since 2008 (24/7 Wall St.). TradingKey says investors have been selling software that charges by the seat on fears of AI. Wednesday's report is Adobe's first since a new CEO took over on 1 December (TradingKey, StockTitan), and it lands on the day of the Fed's rate decision (StockTitan, Newsquawk).",
+  "question": "Which one are you watching this week? Comment the ticker.",
+  "first_comment": "Which one are you watching this week? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 457617155,
+  "uuid": "-1497799629872872733",
+  "scheduled_for": "2026-12-07T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-1497799629872872733",
+  "media": "gilded-ticker-media-2026-12/2026-12-07/finance/reel-6f63ca1500.mp4 (12.0 MB), cover-6f71279155.jpg (media commit 3a54d09)",
+  "spec": "specs/2026-12-07-tape.json",
+  "caption": "specs/2026-12-07-finance-caption.txt",
+  "left_out": "Last week's moves of the other candidates (Robinhood bars, Friday 27 Nov to Friday 4 Dec): RH -11.9% (Robinhood: Thu after the close; not in StockTitan's calendar as read, so only one calendar had it), Academy Sports -10.1%, Birkenstock -8.3%, AutoZone -7.4% (reports Tue before the open; no source read gives a reason for the fall, and it would have opened the Reel), Vail Resorts -6.2%, GameStop -4.3% (Robinhood: 8 Dec before the open; StockTitan: date expected, not confirmed; Tickeron: after the close), Synopsys -3.2% (Tue after the close), Campbell's -3.2%, Chewy -0.8%, Planet Labs +1.0%, Casey's +1.0%, Ollie's +1.6%, Uranium Energy +1.7%, Ciena +8.4% (Thu before the open), AeroVironment +8.6%. Oracle -9.0% reports on 14 Dec.",
+  "next_session_candidates": "Tuesday is a daily edition (Monday 7 Dec's session). Before the open on Monday: Nvidia about -3.6% and TSMC's US shares about -2.4% in early trading (Robinhood quotes at 05:44 CT, not closes) after Taiwan's 5.07% fall; Toll Brothers reports after Monday's close (its move belongs to Tuesday's session and Wednesday's Reel); Kioxia up as much as 12% in Tokyo on a $13.7 billion buyback (Saxo). Tuesday before the open: AutoZone. Tuesday after the close: Lululemon, Synopsys. The Fed decides on Wednesday at 13:00 CT."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "Taiwan stocks sank 5.07% in a day amid AI smuggling probes | Panic or warning?",
+  "hook": "TAIWAN STOCKS SANK 5.07% [AMID AI SMUGGLING PROBES]",
+  "topic": "Taiwan's stock market fell 5.07% on Monday 7 Dec 2026, the first session after Nvidia's filing and Taipei's statement on AI servers reaching China. CNA via Focus Taiwan (Y.F. Low, 7 Dec, 1:47 PM Taipei): 'Taiwan shares ended down 2,077.18 points, or 5.07 percent, at 38,886.28 Monday on turnover of NT$660.64 billion (US$20.02 billion)'; CNA's morning report (11:49 AM): 'Taiex plunges more than 2,000 points amid Nvidia probe, new trading rules'. AFP via Malay Mail (7 Dec): the Taiex 'fell 5.1 per cent to end at 38,886.28', TSMC 'tanked 5.3 per cent', MediaTek shed 3.3 per cent, 'after the island's government said it was reviewing an expansion of export controls on advanced semiconductors'. Bloomberg via Taipei Times (Sohee Kim and Debby Wu, 6 Dec): Nvidia said in a regulatory filing it is 're-evaluating certain shipments of controlled products in Taiwan for compliance with US rules and regulations'; it reported US$30.3 billion in revenue from customers headquartered in Taiwan in the three months ending 25 Oct, 'more than one-quarter of its US$115.8 billion in total sales'. 24/7 Wall St. via Yahoo Finance (Omor Ibne Ehsan, 5 Dec): Form NT 10-Q filed at 4:45 p.m. ET on Friday 4 Dec; the extension runs 'to about Wednesday, December 9'; 'So far, no violation has been found'; Taiwan $30.295 billion of $115.84 billion; NVDA closed Friday at $138.81, down 7.81%. Reuters via Yahoo (Ben Blanchard, Taipei, dated 7 Dec): the economy ministry said late Sunday it is 'highly concerned about the illegal transshipment of high-end AI servers through third countries to mainland China'; 'Several cases have already entered the judicial investigation process, the ministry added, without giving details'; Taiwan is cooperating with US authorities; it is 'studying the expansion of export control measures and communicating with industry'; Taiwan is 'where most of the chips used in AI applications are made'; in August Taiwan prosecutors indicted nine people over the illegal export of AI servers to China. Taipei Times (Liao Chia-ning, Fang Wei-chieh and William Hetherington, 7 Dec): the controls under study would 'cover advanced chips and other high-tech goods'; Quanta and Wistron said their operations 'would not be affected', Inventec and Compal see limited impact; unnamed institutional investors expect the short-term effect in delivery schedules and revenue timing rather than lower AI demand. Chip Dispatch (Tom Whitfield, 7 Dec): the ministry 'did not identify covered product families, destinations, licensing thresholds, implementation dates or geographic exceptions'. ABC News (Quinn Scanlan, 6 Dec): the US attorney general said on 'This Week' that the Justice Department has 'absolutely' no evidence that a crime was committed by Nvidia, and that it has 'multiple investigations going' into 'all kinds of companies that might be violating our export laws'. BigGo Finance, citing Beijing Daily (7 Dec): China's foreign ministry spokesperson said at the regular briefing on 7 Dec that China's position on US export control measures has been consistent. Investing.com via Yahoo Finance (7 Dec): technology stocks are 'more than 70%' of the index (not used on screen).",
+  "market_scene": "iShares MSCI Taiwan ETF (EWT), Robinhood daily closes from 1 Sep to 4 Dec 2026: $118.00 on 5 Oct (the highest close of the year in the bars read, from 1 Dec 2025), $74.77 on 20 Nov (the window's low) and $89.84 on Fri 4 Dec (official close.price, close.date 2026-12-04; the 4 Dec bar is real and equals it) = -23.9% from the high (-23.86%). The headline's only number is the fund's own distance from its high, and the sub says it is Friday's close, before Monday's fall in Taipei. Not on screen: EWT fell 4.2% on Friday and was up 3.6% on the week; TSM closed at $358.41 (-4.7% on Friday); in early trading on Monday EWT was quoted about 4.5% lower (not a close).",
+  "question": "PANIC or WARNING?",
+  "first_comment": "PANIC or WARNING? One word.",
+  "seconds": 53.6,
+  "scenes": 10,
+  "metricool_id": 457617531,
+  "uuid": "-3207130661955026389",
+  "scheduled_for": "2026-12-07T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-3207130661955026389",
+  "media": "gilded-ticker-media-2026-12/2026-12-07/reel/reel-506b467e3f.mp4 (28.4 MB), cover-58f0a653da.jpg (media commit 3a54d09)",
+  "spec": "specs/2026-12-07-reel.json",
+  "caption": "specs/2026-12-07-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the tankers in Hormuz (1 Dec), China's export licences for robots (2 Dec), the MATCH Act and ASML (3 Dec), the yen (4 Dec), Russia's shadow fleet (5 Dec) and the Pentagon's mineral waivers (6 Dec). The 3 Dec Reel was a US bill on chipmaking machines and the Dutch answer; this one is Taiwan's market fall, Nvidia's shipment review and Taipei's probe into AI servers reaching China, with new maps, new numbers and a new question. Taiwan was last a topic on 23 Nov (its short-selling curbs), outside the 7 days.",
+  "why_it_could_run_today": "Every number in it is already history: Monday's close in Taipei (the session ended at 23:30 CT on Sunday), Friday's filing, Sunday's statements and Friday's US closes. Each statement carries its day. The question still works whatever US trading does on Monday. A new statement from Nvidia or from Taipei before 11:40 (the review finished, a product list for the controls, a named company) would be the reason to delete it.",
+  "people": "The story sits next to a board investigation at Nvidia that involves its chief executive, a Senate hearing and a referral request by a senator. None of that is in the Reel or the caption: no person is named or shown, and Nvidia appears only through its own filing, its revenue figure and the attorney general's statement about the company. The owner may still prefer not to carry it; the report says so.",
+  "other_topics_seen": "Iran: US Central Command said on 6 Dec that it disabled a commercial tanker trying to break the blockade on Iran in the Gulf of Oman (headlines of CENTCOM's release, UPI and Stars and Stripes; the pages were not read); Qatar's prime minister said he is still hopeful about mediation; Saudi Arabia cut its January oil prices to Asia; Brent about $93 on Monday morning (Saxo, Tickmill). Same topic as 1 Dec, inside the 7 days; a candidate from 9 December. Turkey: the central bank stopped its one-week repo auctions on 26 Nov so banks borrow at the 39% overnight rate, reserves fell to $50.4 billion from $59.3 billion in a week (Newsquawk), inflation above 30% in November (a Gulf Today headline, not read); it decides on Thursday 10 Dec. A candidate for Friday, with TUR as the chart. Trump stepped up pressure on the Fed to cut while markets price a quarter-point rise on Wednesday (Saxo). Spain: the People's Party and Vox have 184 seats, no coalition agreed. A US draft rule from November on supercomputing chips names China, Indonesia, Malaysia, Singapore, Thailand and Brazil (Taipei Times). Canadian by-elections on Monday; the French Senate votes on the 2027 budget on Wednesday; the US funding deadline is Friday."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and every day from 1 to 6 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "The Taiwan story is still moving and is tied to Nvidia's internal investigation. US trading opens at 08:30 CT, before the Reel goes out; the Reel shows no Monday price from the US.",
+  "Two aggregators (Investing.com via Yahoo, Unbiased Headlines) print the Taiex at 39,037.46, down 4.7%, and TSMC down 4.4%. CNA's closing report, AFP and Chip Dispatch give 38,886.28, down 5.07% (5.1%), and TSMC down 5.3%; the earlier figures look like a snapshot before the close. The Reel uses CNA and AFP.",
+  "'Several cases under investigation' is the economy ministry's own wording as Reuters and the Taipei Times report it; it gave no number and named no company or country. The list panel shows the route it describes and says so.",
+  "'Nvidia has not said any rule was broken': 24/7 Wall St. reads the filing as 'So far, no violation has been found'; Reuters says the company is 'examining possible export control violations'. The filing itself was not read (sec.gov was not fetched).",
+  "The $30.3 billion is Nvidia's revenue from customers headquartered in Taiwan, as Bloomberg and 24/7 Wall St. give it; it is not a count of what was shipped through Taiwan, and Bloomberg notes the basis changed a year earlier. The scene says 'customers based in Taiwan'.",
+  "China's line ('its position on US export controls is consistent') comes from one outlet, BigGo Finance, citing Beijing Daily's report of the 7 Dec briefing; it is a paraphrase, so it is on screen without quotation marks. No Chinese statement on Taiwan's export-control review was found.",
+  "'Due around Wednesday' for Nvidia's late quarterly report is 24/7 Wall St.'s estimate of the extension; the filing gives no date.",
+  "'The highest close' for EWT is the highest in the Robinhood bars read (1 Dec 2025 to 4 Dec 2026); Robinhood's fundamentals give the 52-week intraday high as $118.47 on 6 Oct. The Reel says 'off its high' for the closing figure and the caption says 'its October high'.",
+  "Adobe: no source read gives a company event behind last week's 6.9% fall. 'AI fears hit software' is TradingKey's headline and its account of Thursday's selling of per-seat software after Salesforce's outlook; 24/7 Wall St. gives no cause for Monday's 3.6% drop.",
+  "Lululemon's new chief executive: StockTitan says this is the first report under her, Tickeron says she took over on 8 September, Earnings Whispers called her 'incoming' on 1 Dec. The Reel only gives the report day; the start date is not on screen or in the caption.",
+  "Analyst estimates differ between outlets (Adobe EPS $5.11 on Nasdaq's count against $6.33 adjusted on Yahoo's; Broadcom $3.45 against $3.81), so none is on screen. Company guidance is in the spec's notes only.",
+  "investingLive's Asia wrap, Investing.com's and NST's copies of the Reuters report and one newsy-today page could not be opened by the session's fetch helper; the Reuters text was read on Yahoo."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (close.date 2026-12-04 for 27 symbols), get_equity_historicals (21 earnings candidates, daily bars 1 Apr to 4 Dec; EWT, TSM, NVDA and SMH from 1 Dec 2025), get_equity_fundamentals (market_date 2026-12-04: ADBE, AVGO, LULU, COST, TOL, EWT, TSM), get_index_quotes and get_index_historicals (SPX, NDX, DJX, 24 Nov to 4 Dec), get_earnings_calendar (7 to 11 Dec).",
+  "The week ahead: StockTitan, 'Earnings Calendar for the Week of December 7, 2026' (4 Dec); Tickeron (Arthur Evans, 7 Dec); Newsquawk, 'Week in Focus: December 7-11th 2026' (4 Dec); Saxo, 'Market Quick Take: Markets begin week on the defensive' (7 Dec); Tickmill, 'Daily Market Outlook, December 7, 2026' (Patrick Munnelly).",
+  "Stocks: TradingKey (6 Dec) and 24/7 Wall St. (1 Dec) on Adobe; TIKR (3 Dec), Blockonomi (4 Dec) and Morningstar on Broadcom; Earnings Whispers via Finviz (1 Dec) on Lululemon; Stocktwits (4 Dec) on Costco.",
+  "Taiwan: CNA via Focus Taiwan (two reports of 7 Dec); AFP via Malay Mail (7 Dec); Reuters via Yahoo (dated 7 Dec); Bloomberg via Taipei Times (6 Dec); Taipei Times (7 Dec); 24/7 Wall St. via Yahoo Finance (5 Dec); ABC News (6 Dec); Chip Dispatch (7 Dec); BigGo Finance citing Beijing Daily (7 Dec); Kotak Neo, Free Press Journal, MadRobot, Unbiased Headlines and Investing.com via Yahoo Finance (7 Dec) for comparison.",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 7 Dec four times), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:45 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed and no code changed. RUNBOOK.md: five bullets under 'Things learned the hard way'.",
+  "The finance Reel was rendered once in full. The map Reel was rendered once in full and came out at 45.5 MB at the default CRF 20, over the 45 MB limit, so the finished file was re-encoded once at CRF 23 (28.4 MB; same size, frame rate, audio, faststart, no edit list). Frames from both final files were looked at before scheduling.",
+  "Fixes after the previews: 'Reports Wednesday after the close' wrapped and became 'Reports Wednesday after close'; the stat panel of scene 2 touched the source line and was moved up; scene 5's three lines were drawn over Southeast Asia and became a list panel under the map, because the ministry named no country; two chart labels overlapped and were moved; a 'Japan' label at the map's edge was dropped.",
+  "No country is tinted in the map Reel. Pins use the standard coordinates of Taipei, Beijing and Washington.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Tuesday 8 December. Step 0 first: the status of today's two Reels (PUBLISHED means N = 14). Daily edition: see finance.next_session_candidates. Geopolitics candidates: see reel.other_topics_seen; Hormuz is free again from 9 December.",
+  "Report pushed to the owner's phone at about 06:05 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, the Taiwan story's ties and uncertain points, and that he can delete or edit either Reel in Metricool."
+ ]
+}

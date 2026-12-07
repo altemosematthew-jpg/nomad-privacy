@@ -445,3 +445,20 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
   `"focus": [70, 640, 1010, 1050]` with the panel at `"y": 1070` and three items.
 - A world map that tints the United States: `"bbox_to": [-152, -14, 128, 68]` keeps Alaska whole. The usual
   `[-128, -14, 152, 68]` cuts it to a gold sliver at the left edge of the cover.
+- A Monday story from Asia (7 Dec: Taiwan fell 5.07% while the US was still closed). Robinhood's newest official
+  close is Friday's, so the chart shows a US-listed fund (EWT) up to Friday, its headline number is the fund's own
+  (distance from its high), and the sub says "before Monday's fall". The foreign index goes in a stat panel with its
+  source. Take a foreign close from the agency's closing report (CNA's "Taiwan shares close down 5.07%"): two
+  aggregators printed an earlier snapshot (−4.7%) as if it were the close.
+- A route nobody has named: a list panel under the map ("Built in Taiwan / Shipped to a third country / Sent on
+  to China", title "no company or country named"), not lines or a chain of text drawn across countries the source
+  did not name.
+- A map Reel over the size limit (7 Dec: 53.5 s and four maps gave 45.5 MB at CRF 20). Do not render again. Move the
+  file to `work/` and re-encode it once: `ffmpeg -i work/x/reel_crf20.mp4 -c:v libx264 -preset medium -crf 23
+  -pix_fmt yuv420p -profile:v high -g 60 -c:a copy -movflags +faststart -use_editlist 0 out/D/reel/reel.mp4`
+  (28 MB), then run `check.py` and look at frames from the new file.
+- Watch edition headlines: "Reports Wednesday after the close" wraps and leaves one word alone; "Reports Wednesday
+  after close" fits. When the calendars disagree on a company's day or session (7 Dec: GameStop), leave it out.
+- A story next to a personal matter at a company (7 Dec: Nvidia's board investigation) can run on the company's
+  filing, a government's statement and the market's numbers alone. Name no person, quote the "no evidence"
+  statement about the company only, and tell the owner in the report that he may prefer to delete it.

@@ -1,0 +1,857 @@
+{
+ "title": "Taiwan stocks sank 5.07% in a day amid AI smuggling probes | Panic or warning?",
+ "seed": "2026-12-07-taiwan-taiex-ai-server-transshipment-nvidia-review",
+ "publish_date": "2026-12-07",
+ "cover_scene": 0,
+ "cover_t": 3.6,
+ "scenes": [
+  {
+   "dur": 4.0,
+   "tag": "MON 7 DEC 2026 · TAIWAN",
+   "tag_tone": "red",
+   "hl": "red",
+   "cam": "out",
+   "headline": "TAIWAN STOCKS SANK 5.07%\n[AMID AI SMUGGLING PROBES]",
+   "sub": "Taipei says it is working with the US on AI servers sent to China through third countries.",
+   "map": {
+    "bbox": [
+     96,
+     2,
+     148,
+     46
+    ],
+    "bbox_to": [
+     105,
+     11,
+     138,
+     39
+    ]
+   },
+   "names": [
+    {
+     "lon": 109,
+     "lat": 32,
+     "text": "China"
+    },
+    {
+     "lon": 122,
+     "lat": 15.5,
+     "text": "Philippines"
+    }
+   ],
+   "pins": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taipei",
+     "tone": "red",
+     "t": 0.1,
+     "dx": 22,
+     "dy": 0,
+     "anchor": "lm",
+     "size": 30
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "tone": "red",
+     "t": 0.1
+    }
+   ],
+   "src": "Sources: CNA, Reuters, AFP"
+  },
+  {
+   "dur": 5.5,
+   "tag": "MON 7 DEC · TAIPEI",
+   "tag_tone": "red",
+   "hl": "red",
+   "headline": "THE TAIEX FELL\n[2,077 POINTS]",
+   "sub": "It closed at 38,886.28. Chipmaker TSMC fell 5.3%, AFP reports.",
+   "map": {
+    "bbox": [
+     113,
+     19,
+     129,
+     29
+    ],
+    "bbox_to": [
+     115,
+     20,
+     127,
+     28
+    ]
+   },
+   "focus": [
+    70,
+    620,
+    1010,
+    960
+   ],
+   "pins": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taipei",
+     "tone": "red",
+     "t": 0.3,
+     "dx": 22,
+     "dy": 0,
+     "anchor": "lm",
+     "size": 30
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "tone": "red",
+     "t": 0.3
+    }
+   ],
+   "panel": {
+    "y": 985,
+    "t": 0.6,
+    "title": "Taiwan's main index, Monday 7 December",
+    "stat": {
+     "text": "−5.07%",
+     "label": "in one session",
+     "tone": "red",
+     "size": 170,
+     "notes": [
+      "Turnover NT$660.64 billion, about US$20 billion (CNA)"
+     ],
+     "notes_t": 2.0
+    }
+   },
+   "src": "Sources: CNA (Focus Taiwan), AFP"
+  },
+  {
+   "dur": 5.5,
+   "tag": "FRI 4 DEC · US FILING",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "NVIDIA IS RE-CHECKING\n[SHIPMENTS IN TAIWAN]",
+   "sub": "It told US regulators it is re-evaluating certain shipments of controlled products there for export compliance.",
+   "map": {
+    "bbox": [
+     100,
+     8,
+     142,
+     42
+    ],
+    "bbox_to": [
+     105,
+     11,
+     138,
+     39
+    ]
+   },
+   "names": [
+    {
+     "lon": 109,
+     "lat": 32,
+     "text": "China"
+    }
+   ],
+   "pins": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taiwan",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 22,
+     "dy": 0,
+     "anchor": "lm",
+     "size": 30
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1330,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Most chips used in AI are made in Taiwan (Reuters).\nNvidia has not said any rule was broken."
+   },
+   "src": "Sources: Nvidia's SEC filing via Bloomberg and Reuters, 24/7 Wall St."
+  },
+  {
+   "dur": 6.0,
+   "tag": "The exposure",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "[$30.3 BILLION]\nIN ONE QUARTER",
+   "sub": "That is Nvidia's revenue from customers based in Taiwan in the three months to 25 October.",
+   "map": {
+    "bbox": [
+     100,
+     8,
+     142,
+     42
+    ],
+    "bbox_to": [
+     105,
+     11,
+     138,
+     39
+    ]
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 850,
+    "t": 0.6,
+    "title": "Nvidia revenue, quarter to 25 Oct 2026",
+    "bars": [
+     {
+      "label": "All customers",
+      "value": "$115.8 bn",
+      "frac": 1.0,
+      "tone": "grey"
+     },
+     {
+      "label": "Customers based in Taiwan",
+      "value": "$30.3 bn",
+      "frac": 0.2617,
+      "tone": "amber"
+     }
+    ],
+    "note": "More than a quarter of its sales",
+    "note_tone": "amber"
+   },
+   "src": "Sources: Bloomberg via Taipei Times, 24/7 Wall St."
+  },
+  {
+   "dur": 5.5,
+   "tag": "SUN 6 DEC · TAIPEI",
+   "tag_tone": "red",
+   "hl": "red",
+   "headline": "TAIPEI: [SEVERAL CASES]\nUNDER INVESTIGATION",
+   "sub": "The economy ministry says it is highly concerned about AI servers reaching China through third countries.",
+   "map": {
+    "bbox": [
+     104,
+     17,
+     134,
+     31
+    ],
+    "bbox_to": [
+     106,
+     18,
+     132,
+     30
+    ]
+   },
+   "focus": [
+    70,
+    640,
+    1010,
+    1050
+   ],
+   "names": [
+    {
+     "lon": 113.5,
+     "lat": 27,
+     "text": "China"
+    }
+   ],
+   "pins": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taiwan",
+     "tone": "red",
+     "t": 0.3,
+     "dx": 22,
+     "dy": 0,
+     "anchor": "lm",
+     "size": 30
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "tone": "red",
+     "t": 0.3
+    }
+   ],
+   "panel": {
+    "y": 1070,
+    "t": 0.7,
+    "title": "Suspected route · no company or country named",
+    "list": [
+     {
+      "text": "Built in Taiwan",
+      "t": 1.0,
+      "tone": "white"
+     },
+     {
+      "text": "Shipped to a third country",
+      "t": 1.8,
+      "tone": "amber"
+     },
+     {
+      "text": "Sent on to China",
+      "t": 2.6,
+      "tone": "red"
+     }
+    ]
+   },
+   "src": "Sources: Taiwan's economy ministry via Reuters and Taipei Times"
+  },
+  {
+   "dur": 6.0,
+   "tag": "The market",
+   "tag_tone": "amber",
+   "hl": "red",
+   "headline": "A US-LISTED TAIWAN FUND WAS\n[ALREADY 23.9% OFF ITS HIGH]",
+   "sub": "EWT at Friday's close, before Monday's fall in Taipei.",
+   "map": {
+    "bbox": [
+     113,
+     19,
+     129,
+     29
+    ],
+    "bbox_to": [
+     115,
+     20,
+     127,
+     28
+    ]
+   },
+   "focus": [
+    70,
+    560,
+    1010,
+    1480
+   ],
+   "panel": {
+    "y": 800,
+    "h": 600,
+    "t": 0.7,
+    "title": "iShares MSCI Taiwan ETF (EWT) · closes to Fri 4 Dec",
+    "chart": {
+     "series": [
+      [
+       "2026-09-01",
+       109.74
+      ],
+      [
+       "2026-09-02",
+       109.43
+      ],
+      [
+       "2026-09-03",
+       110.13
+      ],
+      [
+       "2026-09-04",
+       112.18
+      ],
+      [
+       "2026-09-08",
+       111.54
+      ],
+      [
+       "2026-09-09",
+       111.76
+      ],
+      [
+       "2026-09-10",
+       108.92
+      ],
+      [
+       "2026-09-11",
+       110.91
+      ],
+      [
+       "2026-09-14",
+       107.21
+      ],
+      [
+       "2026-09-15",
+       106.67
+      ],
+      [
+       "2026-09-16",
+       108.4
+      ],
+      [
+       "2026-09-17",
+       110.64
+      ],
+      [
+       "2026-09-18",
+       111.64
+      ],
+      [
+       "2026-09-21",
+       115.64
+      ],
+      [
+       "2026-09-22",
+       115.11
+      ],
+      [
+       "2026-09-23",
+       112.5
+      ],
+      [
+       "2026-09-24",
+       113.08
+      ],
+      [
+       "2026-09-25",
+       114.78
+      ],
+      [
+       "2026-09-28",
+       114.17
+      ],
+      [
+       "2026-09-29",
+       114.11
+      ],
+      [
+       "2026-09-30",
+       112.9
+      ],
+      [
+       "2026-10-01",
+       112.78
+      ],
+      [
+       "2026-10-02",
+       116.33
+      ],
+      [
+       "2026-10-05",
+       118.0
+      ],
+      [
+       "2026-10-06",
+       117.61
+      ],
+      [
+       "2026-10-07",
+       116.24
+      ],
+      [
+       "2026-10-08",
+       113.34
+      ],
+      [
+       "2026-10-09",
+       114.31
+      ],
+      [
+       "2026-10-12",
+       114.27
+      ],
+      [
+       "2026-10-13",
+       113.46
+      ],
+      [
+       "2026-10-14",
+       110.94
+      ],
+      [
+       "2026-10-15",
+       109.14
+      ],
+      [
+       "2026-10-16",
+       106.26
+      ],
+      [
+       "2026-10-19",
+       107.26
+      ],
+      [
+       "2026-10-20",
+       107.33
+      ],
+      [
+       "2026-10-21",
+       108.99
+      ],
+      [
+       "2026-10-22",
+       103.99
+      ],
+      [
+       "2026-10-23",
+       104.9
+      ],
+      [
+       "2026-10-26",
+       105.61
+      ],
+      [
+       "2026-10-27",
+       107.25
+      ],
+      [
+       "2026-10-28",
+       108.94
+      ],
+      [
+       "2026-10-29",
+       105.99
+      ],
+      [
+       "2026-10-30",
+       101.11
+      ],
+      [
+       "2026-11-02",
+       100.66
+      ],
+      [
+       "2026-11-03",
+       98.27
+      ],
+      [
+       "2026-11-04",
+       97.08
+      ],
+      [
+       "2026-11-05",
+       85.88
+      ],
+      [
+       "2026-11-06",
+       89.24
+      ],
+      [
+       "2026-11-09",
+       95.65
+      ],
+      [
+       "2026-11-10",
+       94.68
+      ],
+      [
+       "2026-11-11",
+       100.19
+      ],
+      [
+       "2026-11-12",
+       97.25
+      ],
+      [
+       "2026-11-13",
+       97.38
+      ],
+      [
+       "2026-11-16",
+       90.8
+      ],
+      [
+       "2026-11-17",
+       88.69
+      ],
+      [
+       "2026-11-18",
+       88.73
+      ],
+      [
+       "2026-11-19",
+       83.96
+      ],
+      [
+       "2026-11-20",
+       74.77
+      ],
+      [
+       "2026-11-23",
+       88.21
+      ],
+      [
+       "2026-11-24",
+       84.55
+      ],
+      [
+       "2026-11-25",
+       83.48
+      ],
+      [
+       "2026-11-27",
+       86.69
+      ],
+      [
+       "2026-11-30",
+       90.91
+      ],
+      [
+       "2026-12-01",
+       94.06
+      ],
+      [
+       "2026-12-02",
+       91.22
+      ],
+      [
+       "2026-12-03",
+       93.79
+      ],
+      [
+       "2026-12-04",
+       89.84
+      ]
+     ],
+     "tone": "red",
+     "t0": 0.5,
+     "dur": 2.4,
+     "marks": [
+      {
+       "date": "2026-10-05",
+       "text": "$118.00 5 OCT",
+       "tone": "white",
+       "dy": 122,
+       "dx": -150
+      },
+      {
+       "date": "2026-11-20",
+       "text": "$74.77 20 NOV",
+       "tone": "white",
+       "dy": 62,
+       "dx": -150
+      },
+      {
+       "date": "2026-12-04",
+       "text": "$89.84 4 DEC",
+       "tone": "amber",
+       "dy": -110,
+       "dx": -110
+      }
+     ]
+    }
+   },
+   "src": "Sources: Robinhood (EWT daily closes, 1 Sep to 4 Dec 2026)"
+  },
+  {
+   "dur": 5.5,
+   "tag": "SUN 6 DEC · WASHINGTON",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "US ATTORNEY GENERAL:\n[NO EVIDENCE] OF A CRIME BY NVIDIA",
+   "sub": "He told ABC the department has multiple investigations into possible export violations.",
+   "map": {
+    "bbox": [
+     -172,
+     -24,
+     148,
+     74
+    ],
+    "bbox_to": [
+     -152,
+     -14,
+     128,
+     68
+    ]
+   },
+   "pins": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "text": "Washington",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 26
+    },
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "text": "Beijing",
+     "tone": "red",
+     "t": 1.2,
+     "dx": 0,
+     "dy": -40,
+     "anchor": "mm",
+     "size": 26
+    },
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taipei",
+     "tone": "gold",
+     "t": 0.8,
+     "dx": 0,
+     "dy": 42,
+     "anchor": "mm",
+     "size": 26
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "China's foreign ministry, Monday: its position on\nUS export controls is consistent (Beijing Daily)."
+   },
+   "src": "Sources: ABC News, Beijing Daily via BigGo Finance"
+  },
+  {
+   "dur": 5.5,
+   "tag": "The catch",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "TAIPEI IS WEIGHING\n[WIDER EXPORT CONTROLS]",
+   "sub": "It names advanced chips and other high-tech goods, with no product list and no date so far.",
+   "map": {
+    "bbox": [
+     113,
+     19,
+     129,
+     29
+    ],
+    "bbox_to": [
+     115,
+     20,
+     127,
+     28
+    ]
+   },
+   "pins": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taipei",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 22,
+     "dy": 0,
+     "anchor": "lm",
+     "size": 30
+    }
+   ],
+   "pulses": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "callout": {
+    "x": 60,
+    "y": 1340,
+    "tone": "amber",
+    "t": 2.6,
+    "text": "Server makers Quanta and Wistron say their\noperations are not affected (Taipei Times)."
+   },
+   "src": "Sources: Taipei Times, Reuters, AFP, Chip Dispatch"
+  },
+  {
+   "dur": 5.0,
+   "tag": "What's next",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "NEXT: NVIDIA'S LATE REPORT,\n[DUE AROUND WEDNESDAY]",
+   "sub": "24/7 Wall St. puts the filing deadline at about 9 December, the day of the Fed's rate decision.",
+   "map": {
+    "bbox": [
+     100,
+     8,
+     142,
+     42
+    ],
+    "bbox_to": [
+     105,
+     11,
+     138,
+     39
+    ]
+   },
+   "names": [
+    {
+     "lon": 109,
+     "lat": 32,
+     "text": "China"
+    }
+   ],
+   "pins": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "text": "Taiwan",
+     "tone": "amber",
+     "t": 0.3,
+     "dx": 22,
+     "dy": 0,
+     "anchor": "lm",
+     "size": 30
+    }
+   ],
+   "rings": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "r": 60,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "src": "Sources: 24/7 Wall St., Newsquawk"
+  },
+  {
+   "dur": 5.0,
+   "tag": "Your call",
+   "tag_tone": "amber",
+   "hl": "amber",
+   "headline": "[PANIC] OR\n[WARNING]?",
+   "sub": "Investors quoted by the Taipei Times expect delays, not weaker AI demand. Taipei is still weighing new controls. Comment one word.",
+   "map": {
+    "bbox": [
+     96,
+     2,
+     148,
+     46
+    ],
+    "bbox_to": [
+     105,
+     11,
+     138,
+     39
+    ]
+   },
+   "rings": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "r": 44,
+     "tone": "amber",
+     "t": 0.3
+    }
+   ],
+   "end": {
+    "t": 1.6,
+    "y": 1330,
+    "handle": "@thegildedticker",
+    "note": "Follow for the next chapter"
+   },
+   "src": "News, not financial advice · prices up to 4 Dec 2026"
+  }
+ ]
+}
