@@ -81,6 +81,9 @@ both Reels every day ("create exactly these two Reels") and does not mention the
 - **2 Dec: the allowance did reset.** Both 1 Dec Reels show PUBLISHED with Instagram links, so December started
   at 0 of 20 as the help centre says. Keep counting N every morning (step 0): at two a day the 20th post goes out
   on 10 December.
+- **8 Dec: 14 used.** Thirteen posts show PUBLISHED. The 7 Dec finance Reel shows ERROR with "The Instagram post
+  was published with some warnings: Could not post the first comment.": it went out, without its first comment
+  and with no Instagram link in the answer, so it counts. The 8 Dec Reels are the 15th and 16th.
 - **The owner's choice** (put to him in the 26 Nov report; when he answers, write his answer here, delete the
   bullets above and act on it):
   1. Upgrade Metricool. Its pricing page (26 Nov) lists the Starter plan with unlimited scheduling, "From
@@ -148,7 +151,9 @@ with `close.date` on SPY.
   on). The answer is large and the harness saves it to a file: read each post's `providers[0].status`,
   `providers[0].detailedStatus` and `draft` with a few lines of Python. **N** = the posts with status PUBLISHED
   plus the posts that are PENDING and not drafts (they use the allowance when they go out). Drafts and posts with
-  status ERROR do not count: Metricool counts only what it publishes. Then `python3 pipeline/budget.py D --used N`
+  status ERROR do not count: Metricool counts only what it publishes. One ERROR does count (seen 8 Dec): a
+  `detailedStatus` of "The Instagram post was published with some warnings: Could not post the first comment."
+  means the Reel went out without its first comment, so read the words, not only the status. Then `python3 pipeline/budget.py D --used N`
   → `remaining` and `weekdays_left` for the report (see "Posting budget" at the top for what its `post` list means
   now). **If a post shows ERROR, report its `detailedStatus` word for word.** If N is 20 or more on the Free plan,
   the month's posts are used: build nothing, report and stop, as "Posting budget" at the top says.
@@ -462,3 +467,21 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
 - A story next to a personal matter at a company (7 Dec: Nvidia's board investigation) can run on the company's
   filing, a government's statement and the market's numbers alone. Name no person, quote the "no evidence"
   statement about the company only, and tell the owner in the report that he may prefer to delete it.
+- A year-to-date chart starts on the last close of the year before (31 Dec), so the headline is the year-to-date
+  figure a viewer finds anywhere (8 Dec: FXI $38.29 to $31.32, −18.2%; from the year's first close it would have
+  read −21.3%). Put both prices in the panel title. `reel.py` leaves out the first month label when the second is
+  under 40 px away, so "DEC" and "JAN" do not print on top of each other.
+- Pages the fetch helper could not open on 8 Dec: CNBC, NPR, Bloomberg, Benzinga, the Washington Times, AOL. What
+  worked: AP's closing table on a local station's site (search "How major US stock indexes fared Monday
+  12/7/2026": the S&P 500, the Dow, the Nasdaq and the Russell with points and percent), CNBC's movers list as
+  WhistleBuzz and WOL reprint it (analyst, old and new rating, old and new target), and filings on sec.gov once a
+  search has returned their link.
+- A reprinted analyst call can be checked against Robinhood: "34% upside from Friday's close" for an $80 target
+  puts Roblox's Friday close near $59.70, and Robinhood's was $59.74. If the sum does not fit, the page is about
+  another day.
+- A buyout report after Friday's close (8 Dec: Bloomberg on Samsung and Modexus): Monday's move is the session
+  move. The hook names the outlet ("BLOOMBERG: SAMSUNG NEARS…"), the sub gives the buyer's answer ("no final
+  decision"), and the card says "Report:". Outlets print the jump before the open and during the day (+53%, +36%);
+  the close was +32.6%.
+- A map Reel can open on official data that is already history (8 Dec: China's customs figures) and give a plan
+  that is only reported its own scene, tagged as a reported draft with its day ("MON 7 DEC · REPORTED DRAFT").

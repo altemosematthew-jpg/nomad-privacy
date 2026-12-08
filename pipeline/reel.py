@@ -435,7 +435,10 @@ class Scene:
             # A year of closes leaves about 68 px a month: centre the first label then, or it touches the second.
             nxt = next((i for i, ds in enumerate(dates) if ds[:7] != last_m), None)
             near = nxt is not None and X(nxt) - X(0) < 96
-            d.text((X(0), cy1 + 34), MONTHS[int(dates[0][5:7]) - 1], font=font("Mono-Medium", 24), fill=rgba(DIM, a), anchor="mm" if near else "lm")
+            # A series that starts on the last close of a month (31 Dec, for a year-to-date move) has its second
+            # label a few pixels away: leave the first one out, or "DEC" and "JAN" print on top of each other.
+            if not (nxt is not None and X(nxt) - X(0) < 40):
+                d.text((X(0), cy1 + 34), MONTHS[int(dates[0][5:7]) - 1], font=font("Mono-Medium", 24), fill=rgba(DIM, a), anchor="mm" if near else "lm")
             for i, ds in enumerate(dates):
                 if ds[:7] != last_m:
                     last_m = ds[:7]

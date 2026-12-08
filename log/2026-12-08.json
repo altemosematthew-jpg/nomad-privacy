@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-08",
+ "built": "2026-12-08 05:35-06:05 CT (scheduled run, started 05:35 CT; Tuesday; the last session was Monday 7 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 14,
+  "published": 14,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "finance"
+   ],
+   "default": "finance",
+   "remaining": 6,
+   "weekdays_left": 17,
+   "why": "6 left for 17 trading days: one Reel (finance by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:36 CT returned fourteen posts. Thirteen are PUBLISHED with Instagram links, including yesterday's geopolitics Reel (id 457617531, https://www.instagram.com/reel/DgqP4gwPcu6/). Yesterday's finance Reel (id 457617155) shows status ERROR with detailedStatus 'The Instagram post was published with some warnings: Could not post the first comment.' and no Instagram link: by Metricool's own words it went out without its first comment, so it is counted as published. No draft. getScheduledPosts for 8 Dec returned an empty list at about 05:36 CT and again at about 06:02 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 8 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "yesterday_error": "id 457617155 (7 Dec, 09:40, finance Reel): 'The Instagram post was published with some warnings: Could not post the first comment.' Not looked at on Instagram. The first comment was 'Which one are you watching this week? Comment the ticker.' Today's Reels still carry a first comment, as RUNBOOK.md says; yesterday's geopolitics Reel got its first comment without a warning.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's answer (one Reel, finance) is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "14 of 20 published in December; today's two will be the 15th and 16th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 7 Dec log."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-07",
+  "title": "Ten on the Tape | Modexus stock (MOD) jumped 33% on a report that Samsung is near a $15 billion buyout. Tesla (TSLA) fell 10%",
+  "hook": "$MOD +32.6% · BLOOMBERG: SAMSUNG NEARS [A $15 BILLION BUYOUT]",
+  "hook_sub": "Samsung says no final decision has been made.",
+  "tickers": [
+   [
+    "MOD",
+    32.59
+   ],
+   [
+    "TSLA",
+    -10.36
+   ],
+   [
+    "BHF",
+    -18.32
+   ],
+   [
+    "RBLX",
+    7.97
+   ],
+   [
+    "MU",
+    -6.73
+   ]
+  ],
+  "headlines": {
+   "MOD": "Report: $15B Samsung buyout",
+   "TSLA": "SpaceX merger talks ended",
+   "BHF": "Ended its $4.1B buyout deal",
+   "RBLX": "BofA upgrade, $80 target",
+   "MU": "Bernstein cut target to $760"
+  },
+  "closes": {
+   "MOD": "142.59 -> 189.06",
+   "TSLA": "410.65 -> 368.12",
+   "BHF": "43.78 -> 35.76",
+   "RBLX": "59.74 -> 64.50",
+   "MU": "727.08 -> 678.12"
+  },
+  "facts_on_screen": {
+   "MOD": "3.5x normal volume, -42% from 52-week high",
+   "TSLA": "2.2x normal volume, -26% from 52-week high",
+   "BHF": "6.8x normal volume, hit a 52-week low",
+   "RBLX": "2.5x normal volume, -35% from 52-week high",
+   "MU": "0.9x normal volume, -46% from 52-week high"
+  },
+  "closes_checked": "Tuesday morning: get_equity_quotes returned close.date 2026-12-07 for SPY, QQQ, DIA and all five stocks, so the closes are official closes; each equals the close of its 7 Dec daily bar. Published checks are in the spec's data_notes (Motley Fool's ticker for MOD and TSLA, MarketChameleon for BHF, StockTitan and JKN for MU; RBLX through CNBC's '34% upside from Friday's close').",
+  "indices": "S&P 500 -1.0% (7,297.07 -> 7,222.54) · Nasdaq Composite -1.5% (24,186.78 -> 23,826.04) · Dow -0.7% (50,760.79 -> 50,420.61). AP's closing table via KRMG; Robinhood's SPX and DJX quotes agree.",
+  "caption_day_line": "Stocks fell on Monday. Tesla and Nvidia weighed on the market, AP reports. Nvidia lost 5.7% after it delayed its quarterly report.",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 459209471,
+  "uuid": "-5612261455484730080",
+  "scheduled_for": "2026-12-08T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-5612261455484730080",
+  "media": "gilded-ticker-media-2026-12/2026-12-08/finance/reel-789785ef64.mp4 (11.5 MB), cover-8769365fc8.jpg (media commit 524a3ff)",
+  "spec": "specs/2026-12-08-tape.json",
+  "caption": "specs/2026-12-08-finance-caption.txt",
+  "left_out": "See data_notes.left_out in the spec. In short: Eupraxia -59% and Lucid -14% closed under $3; BKV -35.8% is a small gas producer; Sandisk -11.4% fell with memory chips and sits in Micron's story; Coinbase +7.9% and Meta +4.0% had no reason two outlets agree on; Nvidia -5.72% has one attributed sentence in the caption and no card (it was on the 5 Dec tape and in the 7 Dec map Reel, and its story sits next to a personal matter); Anthropic (ANT) -8.2% was left out under RUNBOOK step 2.",
+  "next_session_candidates": "Wednesday is a daily edition (Tuesday 8 Dec's session). After Monday's close (StockTitan, readings at 7:59 PM ET): Toll Brothers about -9.8% (signed contracts $2.11 billion against $2.53 billion a year earlier; it guides to 8,500-9,500 deliveries in fiscal 2027 against 10,484), Cogent Biosciences about -31% (the FDA will require a safety programme for its drug), USANA about +25%. Before the open on Tuesday: Nvidia about +2.5% after Semafor reported its finance team expects to file the 10-Q by Wednesday's deadline (Newsquawk); Modexus quoted near $198.8 (Robinhood quote at 05:35 CT, not a close); AutoZone reports. After Tuesday's close: Lululemon, Synopsys, Casey's, SailPoint, GameStop (their moves belong to Wednesday's session). The Fed decides on Wednesday at 13:00 CT (a quarter-point rise is priced in, Saxo and Newsquawk); Broadcom and Adobe report after Wednesday's close; US CPI on Thursday."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "China's trade surplus hits $1.16 trillion. Europe plans tariffs | Shield or wall?",
+  "hook": "CHINA'S TRADE SURPLUS: $1.16 TRILLION. [EUROPE PLANS TARIFFS]",
+  "topic": "China's November trade data, released on Tuesday 8 Dec 2026, and the European Union's draft plan to cut its dependence on Chinese goods. Reuters (Beijing, 8 Dec; read on Yahoo Finance, WKZO, Club of Mozambique and MarketScreener): exports rose 30.2% year on year in November (Reuters poll 30.5%; October 35.2%); imports rose 41.8% (poll 40%); the November surplus was $117.54 billion (October $105.28 billion); the surplus for January to November was $1.16 trillion, 'a record' for the period, against a full-year record of $1.19 trillion in 2025 that 2026 is 'on track to surpass'; semiconductor exports rose 112.1% in value in January to November but 3.1% in volume, with a global memory chip shortage driven by AI data-centre building lifting prices; the surplus with the US was $33 billion in November and with the EU $34.84 billion (those two are in the Club of Mozambique copy; MarketScreener's summary agrees on the US); the US-China truce expires on 10 January and its extension is expected to feature in talks between Xi and Trump 'at an anticipated summit in Miami later this month'; EU 'temporary limits' on hybrid-vehicle imports took effect on 1 December; Capital Economics expects export growth to slow next year as trade barriers rise and the yuan strengthens; the CSI 300 was up 0.5% and the Shanghai Composite 0.9% at the midday break. AFP via 24NewsHD (8 Dec): Germany's foreign minister Johann Wadephul, in Beijing, put the EU's trade deficit with China at around 'one billion euros ($1.1 billion) daily' and called it 'not sustainable'; China's foreign minister Wang Yi, in a ministry statement late on Monday, said he was willing 'to properly resolve differences through dialogue' and that interdependence 'does not bring risks, but rather complementary strengths'; Poland's prime minister and France's foreign minister are also visiting China this week. Bloomberg's report of 7 Dec on the draft ('EU to Launch Tariff, Export Curb Plan to Break China Dependence'; its pages could not be opened), as relayed by Clash Report (Ahmet Kocak, 7 Dec, 14:39 GMT), BigGo Finance (7 Dec), etnet via Longbridge (8 Dec), Journalarta (7 Dec) and Le Private Banker (7 Dec): a package called DiversifyEU with tariffs, tariff-rate quotas, minimum prices, export restrictions and procurement preferences against 'high-risk' suppliers, mainly China; 835 products (Journalarta: 'more than 800') making up about 16% of EU imports, nearly half of the sources linked to China; permanent magnets and power inverters first; a rapid-reaction tool (ReadyEU) the Commission could trigger without a prior vote of member states; the names and measures may still change; the Commission is to present it 'this week' (Clash Report, citing Agence Europe: Wednesday 9 Dec); it would need the approval of the European Parliament and member states. Euronews (Peggy Corlin, 5 Nov 2026) and SCMP (Finbarr Bermingham): China's ambassador to the EU, Cai Run, said on 5 Nov 'If the EU side insists on adopting restrictive and discriminatory measures against China, China will have to take countermeasures to firmly safeguard its interests'; Euronews calls the deficit 'record-high', at 1 billion euros a day. Epoch Times (17 Oct 2026): the Commission president said on 16 Oct the plan for the new instrument would come in December.",
+  "market_scene": "iShares China Large-Cap ETF (FXI), Robinhood daily closes from 31 Dec 2025 ($38.29) to Mon 7 Dec 2026 ($31.32, official close.price, close.date 2026-12-07; the 7 Dec bar is real and equals it) = -18.2% this year (-18.20%). The series starts on the last close of 2025 so the number is the usual year-to-date move; the panel title prints both prices. Not on screen: the highest close of the year was $40.78 on 29 Jan and the lowest $31.06 on 4 Dec; the fund's 52-week low is $30.45 (25 Nov). It is a price move without dividends, and FXI holds Hong Kong-listed shares, not mainland ones.",
+  "question": "SHIELD or WALL?",
+  "first_comment": "SHIELD or WALL? One word.",
+  "seconds": 54.0,
+  "scenes": 10,
+  "metricool_id": 459209747,
+  "uuid": "-4361614939516484065",
+  "scheduled_for": "2026-12-08T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-4361614939516484065",
+  "media": "gilded-ticker-media-2026-12/2026-12-08/reel/reel-165655e783.mp4 (43.7 MB), cover-e6ca614f8d.jpg (media commit 524a3ff)",
+  "spec": "specs/2026-12-08-reel.json",
+  "caption": "specs/2026-12-08-reel-caption.txt",
+  "different_from_last_7": "The last Reels were the tankers in Hormuz (1 Dec), China's export licences for robots (2 Dec), the MATCH Act and ASML (3 Dec), the yen (4 Dec), Russia's shadow fleet (5 Dec), the Pentagon's mineral waivers (6 Dec) and Taiwan's market fall (7 Dec). This one is China's trade surplus and the EU's draft trade plan: new numbers, new maps (Europe and China), a new question. Three of the last seven touched China (robots, minerals, Taiwan), none on its trade balance or on the EU.",
+  "why_it_could_run_today": "The hook's number is official data that is already history (customs figures released on Tuesday morning in Beijing). The EU plan has its own scene, tagged 'MON 7 DEC · REPORTED DRAFT' and attributed to Bloomberg, and the list says 'Due in Brussels this week', which stays true if the Commission presents it on Wednesday. A presentation with different contents before 11:40 on Tuesday, or a formal Chinese answer to it, would be the reason to delete or edit it.",
+  "people": "Named on screen: China's foreign minister Wang Yi (his ministry's statement, via AFP). Germany's foreign minister and China's EU ambassador appear by title only. No pictures of people.",
+  "other_topics_seen": "Hormuz and Qatar: UKMTO said an LNG tanker was hit by an unknown projectile about 9 nautical miles north-east of Khasab at 16:32 UTC on Monday; Qatar said Iran's targeting of a Qatari tanker 'undermines de-escalation efforts' (Al Arabiya via Newsquawk); Iran's navy said on Tuesday that a tanker hit a mine east of the strait; the US Treasury secretary holds a press conference on Iran at 08:30 CT on Tuesday, before the Reel's time; Brent near $89.6 (Saxo). Same topic as 1 Dec, inside the 7 days; free again from 9 December, and the LNG tanker with European gas prices (Dutch TTF) would be a new chapter. Saudi Arabia and Yemen: the Saudi-led coalition said it destroyed a Houthi ballistic missile aimed at the Riyadh region; reports of explosions at Jeddah and Qassim airports come from Iranian state media only (Newsquawk). The US funding deadline is Friday 11 Dec: the president posted that a shutdown could lead to US troops being moved from Asia and Europe, and the Wall Street Journal reported a draft order to halt Ukraine aid in a shutdown (Newsquawk; not read). France: the social security budget returns to the National Assembly on Tuesday (the decisive event falls during the day). The Kremlin ruled out new Ukraine peace talks before 2027 (a Tickmill headline, not read). Australia's central bank held at 4.85%; Japan's third-quarter GDP was revised to -0.2%; the Bank of Japan is expected to raise its rate to 1.5% next week (Newsquawk). China reportedly approved the first gallium shipment to the US since its 2023 controls (SquawkNews headline). The Financial Times reports the US is in talks with Glencore and First Quantum on a copper smelter. Turkey's central bank decides on Thursday 10 Dec: still a candidate for Friday, with TUR as the chart. Vestas fell 18.5% in Copenhagen after a turbine blade broke offshore (Saxo)."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21, 26, 27, 28, 29 and 30 Nov and every day from 1 to 7 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "Yesterday's finance Reel: Metricool says it was published with a warning (no first comment) and gives no Instagram link. It was not looked at on Instagram. It is counted as the 13th or 14th post of the month.",
+  "Samsung and Modexus: a Bloomberg report, not an announcement. Samsung says no final decision has been made; Blockonomi says a deal could be announced this week and that talks could still fall apart. TradingKey says the $15 billion includes debt, three other outlets say cash; the Reel gives only the $15 billion. Bloomberg's page was not read.",
+  "Roblox: the upgrade and the $80 target come from one outlet (CNBC's movers list, read in two reprints). The Fly's headline on TipRanks points the same way but its article was not read; AOL's page could not be opened.",
+  "Brighthouse: '$4.1 billion' is Seeking Alpha's figure for the deal; the price per share and any break fee were not on the pages read. No statement from Aquarian was found.",
+  "Tesla: no statement from SpaceX was found, and neither company said whether talks could resume (Investing.com). The Reel gives only what Tesla's filing says.",
+  "The EU plan: every detail comes from relays of one Bloomberg report on a draft (Clash Report, BigGo Finance, etnet, Journalarta, Le Private Banker). '835 products' is in two of them; a third says 'more than 800'. The presentation day (Wednesday 9 Dec) comes from Agence Europe through Clash Report; the Reel says 'this week'. The draft's names and measures may change.",
+  "China's surplus by partner in November ($34.84 billion with the EU, $33 billion with the US) is in one copy of the Reuters story; a second copy's summary agrees on the US figure.",
+  "AFP's report does not give the day of the German foreign minister's remark; the scene's tag says 'This week'. '1 billion euros a day' is his figure for the EU's deficit, and Euronews printed the same in November.",
+  "No Chinese statement answering the Bloomberg report of 7 Dec was found. China's side is Wang Yi's statement of 7 Dec (dialogue; interdependence is not a risk) and its EU ambassador's warning of 5 Nov (countermeasures against restrictive and discriminatory measures).",
+  "FXI's -18.2% is the fund's price move from the last close of 2025, without dividends. Chinese mainland shares rose on Tuesday (CSI 300 +0.5% at midday, Reuters); that is not on screen.",
+  "Pages the session's fetch helper could not open: CNBC (live blog, movers list, the Tesla story), NPR, Bloomberg, Benzinga, the Washington Times, The Weekend Spread, The Edge Singapore, Free Malaysia Today, MLex, GuruFocus (one page), AOL, FourWeekMBA."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (close.date 2026-12-07 for SPY, QQQ, DIA and 25 other symbols), get_equity_historicals (75 large names and 12 more candidates, 3 to 7 Dec; MOD, TSLA, BHF, RBLX and MU from 1 Apr; FXI from 1 Dec 2025), get_equity_fundamentals (market_date 2026-12-07), get_index_quotes (SPX, NDX, DJX).",
+  "Monday's session: AP via KRMG ('How major US stock indexes fared Monday 12/7/2026'); Motley Fool ('Stock Market Today, Dec. 7', midday); StockTitan's live blog (updated 8:08 PM EST); CNBC's movers list via WhistleBuzz and WOL; JKN (8 Dec, Seoul); Saxo's Market Quick Take and Asia Market Quick Take (8 Dec); Tickmill's Daily Market Outlook (8 Dec); Newsquawk's US, Asia-Pacific and European opening notes via StockNow (7 and 8 Dec); HDFC Sky; SquawkNews.",
+  "Stocks: Yahoo Finance, TipRanks, Blockonomi, TradingKey and GuruFocus on Modexus; Tesla's Form 8-K (sec.gov), Electrek and Investing.com via Yahoo Finance on Tesla; Brighthouse's press release (sec.gov), Seeking Alpha, MarketChameleon and Traders Agency on Brighthouse.",
+  "China and the EU: Reuters via Yahoo Finance, WKZO, Club of Mozambique and MarketScreener (8 Dec); AFP via 24NewsHD (8 Dec); Clash Report, BigGo Finance, etnet via Longbridge, Journalarta and Le Private Banker (7 and 8 Dec) for Bloomberg's report; Euronews (5 Nov); SCMP (November); Epoch Times (17 Oct); Business Upturn (8 Dec, not used).",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 8 Dec four times), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:39 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. One code change: pipeline/reel.py leaves out a chart's first month label when the second is under 40 px away (a series that starts on 31 Dec printed 'DEC' and 'JAN' on top of each other). RUNBOOK.md: a line in step 0 and a bullet under 'Posting budget' on the ERROR that still counts, and five bullets under 'Things learned the hard way'.",
+  "Each Reel was rendered once in full: the finance Reel is 11.5 MB and the map Reel 43.7 MB (41.7 MiB, under the checker's limit), so no re-encode was needed. Frames from both final files were looked at before scheduling.",
+  "Fixes after the previews: the third list item of the EU scene wrapped into the source line and became 'Due in Brussels this week'; the two price labels on the FXI chart sat on the line and were moved above it; 'GERMANY: A GAP OF' became 'GERMANY: THE EU'S GAP IS' because the figure is the EU's deficit; the ambassador's line was read on Euronews itself and now carries its date.",
+  "No country is tinted in the map Reel. Pins use the standard coordinates of Beijing, Brussels, Berlin and Washington.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Wednesday 9 December. Step 0 first: the status of today's two Reels (PUBLISHED, or the first-comment warning, means N = 16). Daily edition: see finance.next_session_candidates. Geopolitics candidates: see reel.other_topics_seen; Hormuz is free again from 9 December. The Fed decides at 13:00 CT on Wednesday, after both Reels' times.",
+  "Report pushed to the owner's phone at about 06:04 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, yesterday's first-comment warning word for word, the uncertain points, what was left out, and that he can delete or edit either Reel in Metricool."
+ ]
+}
