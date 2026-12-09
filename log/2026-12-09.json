@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-09",
+ "built": "2026-12-09 05:35-06:08 CT (scheduled run, started 05:35 CT; Wednesday; the last session was Tuesday 8 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 16,
+  "published": 16,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "geo"
+   ],
+   "default": "geo",
+   "remaining": 4,
+   "weekdays_left": 16,
+   "why": "4 left for 16 trading days: one Reel (geo by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:37 CT returned sixteen posts. Fifteen are PUBLISHED with Instagram links, including both 8 Dec Reels (finance id 459209471, https://www.instagram.com/reel/DgsWRKiSsJC/; geopolitics id 459209747, https://www.instagram.com/reel/DgskAIdRltf/). The 7 Dec finance Reel (id 457617155) still shows ERROR with 'The Instagram post was published with some warnings: Could not post the first comment.' and is counted as published, as on 8 Dec. No draft. getScheduledPosts for 9 Dec returned an empty list at about 06:03 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 9 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's answer (one Reel, geo) is what rationing (option 2) would do; it was not followed.",
+  "line_for_the_report": "16 of 20 published in December; today's two will be the 17th and 18th. At two a day the 20th goes out on 10 December and nothing can go out from 11 to 31 December on the Free plan.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 8 Dec log."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-08",
+  "title": "Ten on the Tape | Cogent Biosciences stock (COGT) fell 32% after the FDA flagged a liver risk in its drug. Microsoft (MSFT) rose 4%",
+  "hook": "$COGT -31.9% · FDA WANTS A SAFETY PROGRAM [OVER LIVER RISK]",
+  "hook_sub": "Cogent expects the FDA's 30 December decision on its drug to be delayed.",
+  "tickers": [
+   [
+    "COGT",
+    -31.89
+   ],
+   [
+    "MSFT",
+    3.99
+   ],
+   [
+    "CHTR",
+    11.48
+   ],
+   [
+    "AZO",
+    -6.74
+   ],
+   [
+    "FRHC",
+    20.68
+   ]
+  ],
+  "headlines": {
+   "COGT": "FDA wants a safety program",
+   "MSFT": "Led the rebound in tech",
+   "CHTR": "AT&T sees fewer new signups",
+   "AZO": "Beat estimates, fell anyway",
+   "FRHC": "Bounced back from SEC suit"
+  },
+  "closes": {
+   "COGT": "38.47 -> 26.20",
+   "MSFT": "458.57 -> 476.88",
+   "CHTR": "160.02 -> 178.39",
+   "AZO": "3237.06 -> 3018.95",
+   "FRHC": "143.02 -> 172.60"
+  },
+  "facts_on_screen": {
+   "COGT": "5.5x normal volume, hit a 52-week low",
+   "MSFT": "1.0x normal volume, -15% from 52-week high",
+   "CHTR": "1.7x normal volume, -30% from 52-week high",
+   "AZO": "2.3x normal volume, -22% from 52-week high",
+   "FRHC": "2.3x normal volume, -9% from 52-week high"
+  },
+  "closes_checked": "Wednesday morning: get_equity_quotes returned close.date 2026-12-08 for SPY, QQQ, DIA and all five stocks, so the closes are official closes; each equals the close of its 8 Dec daily bar. Every stock also has a published closing check (Motley Fool's quote boxes for CHTR and MSFT and its text for AZO, Investing.com's box for COGT, Kursiv and Unusual Whales for FRHC); they are in the spec's data_notes.",
+  "indices": "S&P 500 +0.5% (7,222.54 -> 7,257.08) · Nasdaq Composite +0.8% (23,826.04 -> 24,026.10) · Dow +0.6% (50,420.61 -> 50,738.80). AP's closing table via KRMG; Robinhood's SPX and DJX quotes agree. Russell 2000 -0.3% (not shown).",
+  "caption_day_line": "Stocks rose on Tuesday as tech shares rebounded from a two-day sell-off, AP reports. The Fed's interest rate decision is due on Wednesday afternoon. A quarter-point rise is widely expected, Reuters reports.",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 460727506,
+  "uuid": "8527655783701234703",
+  "scheduled_for": "2026-12-09T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=8527655783701234703",
+  "media": "gilded-ticker-media-2026-12/2026-12-09/finance/reel-e02ba9958b.mp4 (12.2 MB), cover-7036878887.jpg (media commit 89b4661)",
+  "spec": "specs/2026-12-09-tape.json",
+  "caption": "specs/2026-12-09-finance-caption.txt",
+  "left_out": "See data_notes.left_out in the spec. In short: USANA +13.7% is a small company; AppLovin +11.4% had no reason in any outlet read; SailPoint +11.1% looks like a move before its results (it reported after the close and was down about 6% before Wednesday's open), so it is left for Thursday; Summit -10.4%, Jack Henry -6.5% and Otis -5.4% had no reason read; Fortinet +9.6%, Rubrik, Okta and CrowdStrike rose with a cybersecurity rebound that no two outlets explain the same way; Comcast +8.55% is in Charter's story; Modexus +8.2% was on the 8 Dec tape; Toll Brothers -5.5% (lower profit, orders down 15%, a lower 2027 delivery forecast) was the sixth choice; Tesla -0.9% and Nvidia -0.8% were small; Anthropic (ANT) was left out under RUNBOOK step 2.",
+  "next_session_candidates": "Thursday is a daily edition (Wednesday 9 Dec's session). Before Wednesday's open (Robinhood quotes at about 05:45 CT, not closes): Modexus near $253.30 against a $204.57 close (look for a Samsung announcement: genuinely new news would allow it back on the tape); SailPoint near $24.50 (-6.5%) after its results; AppLovin near $426. After Tuesday's close: Synopsys about +6.5% on its results; Lululemon, AeroVironment, GameStop and Casey's reported; Unusual Whales also lists Arthur J. Gallagher -23.2%, Steris -17.9%, State Street -8.9%, TransDigm -7.1% and IQVIA -5.7% 'after the bell' with no reasons (check before believing them). Wednesday: the Fed decides at 13:00 CT (a quarter-point rise to 4.00-4.25% is expected); Nvidia's delayed 10-Q is due at 16:30 CT; Broadcom and Adobe report after the close (their moves belong to Thursday's session). Thursday: US CPI. Europe on Wednesday morning: TUI +10 to +13%, Melrose +22% on a Bain-led bid, Nexans -20% (Newsquawk, Reuters)."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "Houthi strike hits Riyadh's Kingdom Tower, 13 wounded | Shock or shrug?",
+  "hook": "HOUTHI STRIKE HITS RIYADH'S KINGDOM TOWER. [13 WOUNDED]",
+  "topic": "A Houthi strike on the Kingdom Tower (Kingdom Centre) in Riyadh early on Wednesday 9 Dec 2026, Riyadh time. AP (Schreck and Magdy, via KETV, updated 4:14 AM CST on 9 Dec, and via NPR on St. Louis Public Radio): 'An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner'; the Saudi Press Agency quoted civil defense saying a Riyadh tower was struck by a projectile it said was fired by the Houthis; the tower is 302 meters (991 feet) tall and houses Kingdom Holding's offices, financial and legal firms, the IMF's regional headquarters and a Four Seasons hotel; it is the 'second skyscraper to be hit in Riyadh in less than a week': on Sunday a Houthi drone struck the Faisaliah Tower, with limited damage and no injuries (Saudi Civil Defense); Houthi military spokesman Yahya Saree warned residents to evacuate the skyscraper and the area hours before; the owner, Prince Alwaleed bin Talal, wrote that repair work 'begins tomorrow'; a Houthi health ministry spokesperson said an airstrike on an electrical substation in Sanaa killed at least eight people and wounded 51 and blamed Saudi Arabia 'without providing evidence'; 'The Associated Press could not independently verify the claims. Saudi authorities didn't immediately comment' (an earlier AP version had five killed and 15 injured); 'The Houthis have hit crucial facilities in Saudi Arabia in recent weeks, including two skyscrapers, oil and gas installations and a military base'; fighting 'escalated sharply this summer'. AFP (via CBS News, 8 Dec 9:59 PM EST, and the Times of Israel, 9 Dec): a projectile 'appeared to strike the lower part of the building at around 1:20 a.m. Wednesday'; Saudi Civil Defense said 13 people were wounded, including six foreign nationals, and that authorities were still determining the type of projectile, which caused 'material damage'; Saree said the tower 'has become a legitimate target for our forces'; Hezam Al-Assad of the Houthi political bureau wrote that the group had targeted the tower after a warning; coalition spokesman Turki al-Malki said air defenses destroyed two cruise missiles launched toward Riyadh, and the coalition said it shot down at least two ballistic missiles and that 'a tower was damaged'; Western diplomats called the targeting of major towers a 'next level' escalation; the two sides 'have exchanged near-daily fire since a truce in their long-running war unravelled in July'; a four-year truce collapsed earlier this year and the Houthis took territory along the Red Sea coast in September; Riyadh airport 'was closed for weeks'; the Houthi health ministry said on Wednesday that a Saudi strike on the Al-Hafa power station in Sanaa killed eight and wounded 51. Arab News (9 Dec): 13 injured, seven Saudi citizens and six residents. The National (9 Dec): Civil Defence gave the time as 1.27am; the Houthis issued the evacuation warning on Tuesday; the coalition intercepted two ballistic and two cruise missiles; 'The rebels had also threatened to target Aramco's headquarters in the capital.' Al Jazeera (9 Dec, citing AFP and Reuters): the same count; it also mentions 'Houthi threats against a skyscraper and state oil giant Aramco'. Gulf News (9 Dec): the Houthi ministry's claims 'were not independently verified'. Oil: Newsquawk's US opening note (9 Dec, 10:35 GMT, via StockNow): Brent February futures near $90.70 after a high of $91.33, against Tuesday's settlement of $90.75; Reuters via Arab News (8 Dec): an analyst at KCM Trade said supply is 'not only meeting demand but, in some regions, starting to exceed it'.",
+  "market_scene": "iShares MSCI Saudi Arabia ETF (KSA; Robinhood's name for it), Robinhood daily closes from Tue 30 Jun ($37.31) to Tue 8 Dec 2026 ($35.52, official close.price, close.date 2026-12-08; the 8 Dec bar is real and equals it) = -4.8% (-4.80%). The series starts on the last close before July, the month AFP says the truce unravelled. Highest close in the window $39.48 on 26 Aug, lowest $33.69 on 23 Oct. Robinhood lists the fund's next ex-dividend date as 15 Dec and the last payment in June, so no dividend falls inside the window. Tuesday's close came before the strike (about 1:20 a.m. Wednesday in Riyadh is 5:20 PM ET on Tuesday); the sub says so. No outlet read reported a market reaction in Saudi shares on Wednesday. The oil scene gives Brent from Newsquawk: $90.75 at Tuesday's settlement, about $90.70 at 10:35 GMT on Wednesday.",
+  "question": "SHOCK or SHRUG?",
+  "first_comment": "SHOCK or SHRUG? One word.",
+  "seconds": 51.0,
+  "scenes": 10,
+  "metricool_id": 460727819,
+  "uuid": "-6999325080074238221",
+  "scheduled_for": "2026-12-09T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-6999325080074238221",
+  "media": "gilded-ticker-media-2026-12/2026-12-09/reel/reel-7b34093ea7.mp4 (36.1 MB), cover-29a2045990.jpg (media commit 89b4661)",
+  "spec": "specs/2026-12-09-reel.json",
+  "caption": "specs/2026-12-09-reel-caption.txt",
+  "different_from_last_7": "The last seven Reels were China's export licences for robots (2 Dec), the MATCH Act and ASML (3 Dec), the yen (4 Dec), Russia's shadow fleet (5 Dec), the Pentagon's mineral waivers (6 Dec), Taiwan's market fall (7 Dec) and China's trade surplus and the EU plan (8 Dec). None is about Saudi Arabia or Yemen. An earlier Reel on Houthi missiles at Riyadh ran on 21 Nov ('3 missiles at Riyadh', RISK or NOISE?), 18 days ago; this is a new chapter (a landmark tower hit, 13 wounded, the second in a week), with a new chart (the Saudi stock fund) and a new question.",
+  "why_it_could_run_today": "The strike, the warning, the coalition's count and both sides' casualty figures are already history and each carries its source and day on screen. The chart ends at Tuesday's close and says 'before the strike'; the Brent reading is dated 'WED 9 DEC · 10:35 GMT'. What would make the owner delete or edit it before 11:40: a change in the casualty count (a death), a correction of what hit the tower, or a large move in oil that makes 'OIL BARELY MOVED' read oddly.",
+  "people": "Nobody is named on screen or in the caption. The Houthi military spokesman, the coalition and the tower's owner appear by role only. No pictures of people.",
+  "other_topics_seen": "Iran sanctions: on Tuesday the US Treasury secretary said Treasury estimates Iran's GDP will fall 25% from March to March and called it a depression; Treasury sanctioned 11 individuals, 21 companies and two tankers in a shipping network (Iran International); the campaign, 'Operation Economic Outcast', began on 24 Aug; 'the next hundred will be a reckoning' (ANI, TNND). No Iranian answer to it was on the pages read (Iran's foreign minister said in Baghdad that there is no military solution, Newsquawk). A candidate for Thursday with BNO if Tehran answers. Hormuz: Iran's Guard said two more tankers caught fire after hitting mines (Press TV via Newsquawk), after three on Monday (Reuters); an LNG tanker was hit north-east of Khasab on Monday (UKMTO via Reuters). Japan formally objected to US demands that it finance small nuclear reactors and mineral projects under its $550 billion pledge (FT via Reuters and Newsquawk): a new topic, one report so far. France: the prime minister used Article 49.3 for the 2027 social security bill and no-confidence motions were filed; the National Rally says it will not topple the government (Newsquawk). A US House defence bill would block Nvidia Blackwell sales to China for 18 months (Newsquawk). US funding runs out on Friday 11 Dec; House Republicans propose a stopgap to 19 March. North Korea fired two possible ballistic missiles (Kyodo). New Zealand raised its rate to 3.00%. Turkey's central bank decides on Thursday 10 Dec: still a candidate for Friday, with TUR as the chart. The Fed decides at 13:00 CT on Wednesday, after both Reels' times."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21 and 26 to 30 Nov and every day from 1 to 8 Dec). With no answer the runs post two Reels a day, which uses December's 20 posts on 10 December.",
+  "The Riyadh story is still developing. '13 wounded' is Saudi Civil Defense's count (AP says 'at least 13'). The type of projectile had not been identified when AFP and Arab News reported; AFP's and The National's headlines say 'missile', the Reel says 'strike' and 'projectile'. The time is about 1:20 a.m. (AFP) or 1.27am (Civil Defence, per The National).",
+  "The Sanaa figures (8 killed, 51 wounded) are the Houthi health ministry's; AP could not verify them and an earlier AP version had 5 killed and 15 injured. The Reel says who gives the figure and that AP could not verify it.",
+  "The earlier strike on Al Faisaliah Tower: AP, The National and Al Jazeera say Sunday; AFP says 'two days' before. The Reel says Sunday and 'the second Riyadh tower in less than a week' (AP's words).",
+  "The Aramco threat: The National says the rebels 'had also threatened to target Aramco's headquarters in the capital' and Al Jazeera mentions 'Houthi threats against a skyscraper and state oil giant Aramco'. Neither gives the day or the speaker. The Reel attributes it to The National.",
+  "Brent 'near $90.70' is one source's reading at 10:35 GMT (Newsquawk, read on StockNow); CNBC, Bloomberg and Quartz could not be opened. It is dated on screen and may look stale if oil moves before 11:40.",
+  "KSA's -4.8% is a price move from 30 June to Tuesday's close, before the strike. No outlet read reported how Saudi shares traded on Wednesday.",
+  "Charter: TIKR (via Yahoo Finance), Unusual Whales and The Library tie the jump to AT&T's CEO saying fourth-quarter broadband additions would be 'lighter'; Quantisnow, written earlier in the day, said nothing on record explained it; Motley Fool says telecom stocks rallied. Bloomberg's page on AT&T was not read.",
+  "Microsoft: only Motley Fool gives a company reason (a proposed AI safety framework for Congress). The card says 'Led the rebound in tech', which Reuters, AP and Motley Fool support.",
+  "AutoZone: the pages read agree that results beat estimates and the shares fell; none gives an agreed cause. The estimates ($35.24 a share, $4.94 billion) come from one outlet citing Proactive.",
+  "Freedom Holding: the rise had no company announcement behind it. The reasons given are the CEO's own (clients and executives bought; a settlement is possible). The SEC's case is open; the card says only that the stock bounced back.",
+  "Cogent: the length of the FDA's delay is not known; the company says only that it expects the date to be extended. OncLive and the release differ on one trial figure that is not used.",
+  "Pages the session's fetch helper could not open: Benzinga (two), CNBC (two), Bloomberg, US News and BusinessWorld (the Reuters report on Iran sanctions), Quartz, mlq.ai, Business Upturn, IOL, TalkMarkets, StockMarketWatch, Investing.com (one of two), Ada Derana (article withdrawn)."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (close.date 2026-12-08 for SPY, QQQ, DIA and 20 other symbols), get_equity_historicals (150 large names and 30 more candidates, 3 to 8 Dec; COGT, FRHC, CHTR, AZO, MSFT, TOL, APP, KSA and BNO from 1 Apr), get_equity_fundamentals (market_date 2026-12-08), get_index_quotes (SPX, NDX, DJX), search (KSA's name).",
+  "Tuesday's session: AP via KRMG ('How major US stock indexes fared Tuesday 12/8/2026'); Reuters via Business Times on Longbridge and via the Straits Times on Head Topics; Reuters (pre-market) via Yahoo Finance; Motley Fool ('Stock Market Today, Dec. 8'); Unusual Whales' closing report; Vista Partners' daily summary; The Company Chronicle ('Before the bell'); TipRanks (pre-market); Investing.com's movers list; Seeking Alpha via Beloud; Newsquawk's European, US and Asia-Pacific opening notes via StockNow (8 and 9 Dec); Reuters via 93.3 The Drive (European open).",
+  "Stocks: Cogent's press release (GlobeNewswire) and OncLive; TIKR via Yahoo Finance, Quantisnow and The Library on Charter and Comcast; AutoZone's release (sec.gov), Quiver Quantitative and Unusual Whales on AutoZone; Kursiv, Oninvest and GuruFocus on Freedom Holding.",
+  "Riyadh: AP via KETV and NPR (St. Louis Public Radio); AFP via CBS News and the Times of Israel; Arab News; The National; Gulf News; Al Jazeera. Oil: Reuters via Arab News (8 Dec); Newsquawk via StockNow (9 Dec). Iran sanctions (not used): TNND via Local 12, ANI via Webindia123, Iran International, Inquisitr.",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 9 Dec three times), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:49 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code change today. RUNBOOK.md: one bullet under 'Posting budget' (16 used; the 10 Dec Reels are the 19th and 20th) and seven bullets under 'Things learned the hard way'.",
+  "Each Reel was rendered once in full: the finance Reel is 34.0 s and 12.2 MB, the map Reel 51.0 s and 36.1 MB, so no re-encode was needed. check.py passed. Frames from both final files and both covers were looked at before scheduling.",
+  "Fixes after the previews (map Reel): two callouts sat on the 'Sanaa' label, so those maps now end above the callout; the list panel ran into the source line and its first item was shortened; the chart title with the fund's full name was cut at the panel edge and went back to 'Saudi stock fund (KSA)'; 'SAUDI ARABIA' sat under Riyadh's pulse ring and then ran into 'RED SEA', so both names were moved; 'about $90.70' became '$90.70' with 'about 10:35 GMT' in its label.",
+  "No country is tinted in the map Reel and no route is drawn: no outlet read says where the projectile was launched from. Pins use the standard coordinates of Riyadh and Sanaa.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Thursday 10 December. Step 0 first: if today's two show PUBLISHED, N = 18 and Thursday's Reels are the 19th and 20th, the last of December on the Free plan. From Friday 11 December build nothing unless the owner has upgraded or answered. Daily edition: see finance.next_session_candidates. Geopolitics candidates: see reel.other_topics_seen.",
+  "Report pushed to the owner's phone at about 06:05 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count and the 10 December date, the uncertain points, and that he can delete or edit either Reel in Metricool."
+ ]
+}

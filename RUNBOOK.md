@@ -84,6 +84,9 @@ both Reels every day ("create exactly these two Reels") and does not mention the
 - **8 Dec: 14 used.** Thirteen posts show PUBLISHED. The 7 Dec finance Reel shows ERROR with "The Instagram post
   was published with some warnings: Could not post the first comment.": it went out, without its first comment
   and with no Instagram link in the answer, so it counts. The 8 Dec Reels are the 15th and 16th.
+- **9 Dec: 16 used.** Both 8 Dec Reels show PUBLISHED. The 9 Dec Reels are the 17th and 18th, so the 10 Dec Reels
+  are the 19th and 20th. From 11 Dec step 0 will find 20 published: build nothing, send the two-line report, and do
+  not create a post to test the limit (see "Rest of November" above; the same rule holds for December).
 - **The owner's choice** (put to him in the 26 Nov report; when he answers, write his answer here, delete the
   bullets above and act on it):
   1. Upgrade Metricool. Its pricing page (26 Nov) lists the Starter plan with unlimited scheduling, "From
@@ -485,3 +488,26 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
   the close was +32.6%.
 - A map Reel can open on official data that is already history (8 Dec: China's customs figures) and give a plan
   that is only reported its own scene, tagged as a reported draft with its day ("MON 7 DEC · REPORTED DRAFT").
+- A wrap can tie a move to results that came out after the close (8 Dec session: SailPoint +11.1%; two wraps said
+  "after results", but the 8 Dec log had its report after Tuesday's close and the stock was down about 6% before
+  Wednesday's open). When a reason's timing does not fit, leave the stock for the next tape and say so in `left_out`.
+- A big name that rises with the market (9 Dec: Microsoft +4.0%): when only one outlet gives a company reason, the
+  card says what two outlets agree on ("Led the rebound in tech") and the one outlet's reason stays in the body.
+- A rebound with no hard news can get a card when it follows up one of our own leads (9 Dec: Freedom Holding
+  +20.7%, "Bounced back from SEC suit"). The headline states only what the price did; the company's and the CEO's
+  statements go in the body with their outlets, and nobody is named on screen.
+- An attack after the US close (9 Dec: Riyadh's Kingdom Tower was hit at about 1:20 a.m. local time, after
+  Tuesday's 4 PM ET close). The chart is a country fund up to the last close and the sub says "before the strike".
+  Start the series on the last close before the month the fighting resumed (KSA from 30 June, because the truce
+  broke in July) and check that no ex-dividend date falls inside the window. Casualty figures carry their source
+  on screen; the other side's figures get their own scene with "could not verify".
+- Two map names on the same latitude run together ("RED SEASAUDI ARABIA"), a name can sit under a pin's pulse
+  ring, and a long chart title is cut at the panel's right edge. The LAYOUT CHECK reports none of these: run
+  `frames.py` for every scene with names or a chart.
+- A fetch helper that has already read a page can be asked a follow-up with `SendMessage` and its agent id. It
+  answers from the text it holds (9 Dec: the exact sentence behind "threatened Aramco") without a new fetch.
+- Pages the fetch helper could not open on 9 Dec: Benzinga, CNBC, Bloomberg, US News, BusinessWorld, Quartz, mlq.ai,
+  Business Upturn, IOL, TalkMarkets, StockMarketWatch. What worked: AP's closing table on KRMG, Motley Fool's "Stock
+  Market Today" (its quote box prints the 4:00 PM close), Unusual Whales' closing report, Vista Partners' daily
+  summary, Newsquawk's three daily notes on StockNow, GlobeNewswire, sec.gov exhibits, AP on KETV and NPR
+  stations, AFP on CBS and the Times of Israel.
