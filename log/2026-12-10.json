@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-10",
+ "built": "2026-12-10 05:35-06:06 CT (scheduled run, started 05:35 CT; Thursday; the last session was Wednesday 9 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Both were built, checked, hosted and scheduled.",
+ "budget": {
+  "returned_by_getScheduledPosts_before": 18,
+  "published": 18,
+  "pending_after_this_run": 2,
+  "cap": 20,
+  "budget_py": {
+   "post": [
+    "finance"
+   ],
+   "default": "finance",
+   "remaining": 2,
+   "weekdays_left": 15,
+   "why": "2 left for 15 trading days: one Reel (finance by default)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec at about 05:37 CT returned eighteen posts. Seventeen are PUBLISHED with Instagram links, including both 9 Dec Reels (finance id 460727506, https://www.instagram.com/reel/Dgu7GTTvlxU/; geopolitics id 460727819, https://www.instagram.com/reel/DgvIzqGR6_N/). The 7 Dec finance Reel (id 457617155) still shows ERROR with 'The Instagram post was published with some warnings: Could not post the first comment.' and is counted as published, as on 8 and 9 Dec. No draft. getScheduledPosts for 10 Dec returned an empty list at 05:36 CT and again at about 06:00 CT, just before the first createScheduledPost, and exactly the finance Reel before the second. After the run 10 Dec has two posts, both PENDING, at 09:40 and 11:40.",
+  "decision": "Both Reels, as RUNBOOK.md 'From 1 December, until the owner answers' says: the task prompt is the newer instruction and asks for both every day. budget.py's answer (one Reel, finance) is what rationing (option 2) would do; it was not followed. Metricool accepted both posts with no warning.",
+  "line_for_the_report": "18 of 20 published in December before today; today's two are the 19th and 20th. Nothing can go out from 11 to 31 December on the Free plan: from 11 Dec the runs build nothing unless the owner upgrades or says otherwise.",
+  "owner_answer": "None found: RUNBOOK.md has no answer under 'Posting budget', the task prompt is the 20 Nov text, and the gilded-ticker branch's newest commit was the 9 Dec log."
+ },
+ "finance": {
+  "type": "finance",
+  "edition": "daily",
+  "format": "short (5 stocks)",
+  "session_date": "2026-12-09",
+  "title": "Ten on the Tape | MBX Biosciences stock (MBX) jumped 64% after its once-monthly obesity shot cut weight by up to 10.6% in an early trial. Chewy (CHWY) rose 28%",
+  "hook": "$MBX +64.1% · MONTHLY OBESITY SHOT: [UP TO 10.6% WEIGHT LOSS]",
+  "hook_sub": "In a 12-week early trial of 54 people, against 0.3% on placebo.",
+  "tickers": [
+   [
+    "MBX",
+    64.07
+   ],
+   [
+    "CHWY",
+    28.25
+   ],
+   [
+    "AVAV",
+    33.84
+   ],
+   [
+    "MU",
+    11.11
+   ],
+   [
+    "PLAB",
+    -22.92
+   ]
+  ],
+  "headlines": {
+   "MBX": "Shot cut weight up to 10.6%",
+   "CHWY": "Sales beat, $1.25B buyback",
+   "AVAV": "Record sales, forecast raised",
+   "MU": "A $35B buyback is unlocked",
+   "PLAB": "Forecast a weaker quarter"
+  },
+  "closes": {
+   "MBX": "48.99 -> 80.38",
+   "CHWY": "20.57 -> 26.38",
+   "AVAV": "104.64 -> 140.05",
+   "MU": "665.15 -> 739.08",
+   "PLAB": "25.30 -> 19.50"
+  },
+  "facts_on_screen": {
+   "MBX": "8.5x normal volume, hit a 52-week high",
+   "CHWY": "5.3x normal volume, -29% from 52-week high",
+   "AVAV": "5.5x normal volume, -66% from 52-week high",
+   "MU": "1.4x normal volume, -41% from 52-week high",
+   "PLAB": "5.8x normal volume, hit a 52-week low"
+  },
+  "on_screen_rounding": "Chewy's move is 28.245%: the Reel, the checker and the caption print +28.2%; StockTitan prints 28.25%.",
+  "closes_checked": "Thursday morning: get_equity_quotes returned close.date 2026-12-09 for SPY, QQQ, DIA, IWM and all five stocks, so the closes are official closes; each equals the close of its 9 Dec daily bar. Every stock also has a published closing check (StockTitan's table for MBX, AVAV, CHWY and PLAB; Motley Fool's quote box 'As of 4:00 PM ET 12/09/26' for MU); they are in the spec's data_notes.",
+  "indices": "S&P 500 +0.0% (7,257.08 -> 7,258.07) · Nasdaq Composite +0.2% (24,026.10 -> 24,063.38) · Dow -0.0% (50,738.80 -> 50,735.17). AP's closing table via Beloud; Vista Partners and Motley Fool agree; Robinhood's SPX and DJX quotes agree. Russell 2000 +0.7% (not shown).",
+  "caption_day_line": "Stocks swung on Wednesday after the Fed raised interest rates to 4%-4.25% and signaled more increases in 2027. The S&P 500 fell as much as 1.4%, then ended flat.",
+  "question": "Which one are you watching? Comment the ticker.",
+  "first_comment": "Which one are you watching? Comment the ticker.",
+  "seconds": 34.0,
+  "metricool_id": 462289200,
+  "uuid": "-7126529016991888333",
+  "scheduled_for": "2026-12-10T09:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=-7126529016991888333",
+  "media": "gilded-ticker-media-2026-12/2026-12-10/finance/reel-8513205965.mp4 (12.3 MB), cover-50196cea14.jpg (media commit 7e55e53)",
+  "spec": "specs/2026-12-10-tape.json",
+  "caption": "specs/2026-12-10-finance-caption.txt",
+  "left_out": "See data_notes.left_out in the spec. In short: Modexus +22.7% (Samsung agreed to buy it for $267.35 a share in cash, about $14.5 billion) led the 8 Dec Reel on the report of the same deal, so it gave way to a new name and is mentioned in the report; Petco -24.3% closed at $1.795, under the $3 floor; Synopsys +8.9% was the sixth choice; crypto stocks rose with bitcoin (Coinbase +8.8%, Strategy +8.9%) but two outlets describe the reason differently; SailPoint -8.6%, Rivian -8.7%, Tesla -4.3% and the software group (Cloudflare -7.0%, Okta -6.7%, Adobe -5.7%, Microsoft -4.0%) had no reason two outlets agree on; XChange TEC, Mama's Creations, Dianthus and Navan are small or little known; Anthropic (ANT) was left out under RUNBOOK step 2.",
+  "next_session_candidates": "No Reel can go out on 11 Dec on the Free plan (20 of 20 used). If the owner upgrades: Friday would be a daily edition (Thursday 10 Dec's session). Before Thursday's open (Newsquawk's US note, 10:40 GMT, and Robinhood quotes at about 05:40 CT, not closes): Adobe about -5.3% to -5.9% (near $195.80 against a $208.10 close) after its full-year revenue forecast fell short of expectations; Broadcom about +1.5% to +2.1% (near $323 against $316.37) after better results, a raised AI revenue outlook, a $20 billion buyback and an 11% dividend rise; Nvidia about +0.5% after filing its delayed 10-Q (possible material export-control penalties over Taiwan deliveries; material weaknesses in financial controls); S&P 500 futures -0.7%, Nasdaq 100 futures -1%. Thursday: US CPI for November and jobless claims before the open; Costco after the close. Friday: US government funding runs out; the House passed a stopgap to mid-March 2027 and the Senate has not. Micron reports on 17 Dec. Europe on Thursday morning: Ubisoft +19% on a 448 million euro investment from Tencent."
+ },
+ "reel": {
+  "type": "geo",
+  "title": "US House votes to ban Chinese cars until 2042 | Ban or compete?",
+  "hook": "HOUSE VOTES TO BAN CHINESE CARS [UNTIL 2042]",
+  "topic": "The US House of Representatives passed the Connected Vehicle Security Act of 2026 (H.R. 8730) on Wednesday 9 Dec 2026. Reuters (WASHINGTON, via Business Recorder, 10 Dec): the House 'on Wednesday' 'unanimously passed legislation by voice vote' that 'would ban Chinese cars until at least 2042 in the US'; 'the most significant auto legislation in decades'; it 'faces an uncertain future in the Senate'; it 'could effectively keep Chinese vehicles out of the US market, the world's most profitable place to sell cars, for at least a generation' and 'would allow the Commerce Department to extend the ban indefinitely on national security grounds'; a regulation 'imposed by former President Joe Biden's administration in early 2025' 'effectively banned most Chinese automakers from selling or building passenger vehicles in the US' 'because they could send sensitive driver data to China'; lawmakers cited job losses in Europe, where 'Chinese automakers have gained significant market share, including Ford's announcement last week it would close its century-old factory in Germany', and argue China 'unfairly subsidizes its carmakers, making it impossible for foreign companies to compete'; John Bozzella, who heads the Alliance for Automotive Innovation (General Motors, Toyota, Volkswagen and others): 'We said to Congress: Don't let what happened in Europe and Mexico and Australia and South America' ... 'happen here'; 'The Chinese foreign ministry said on Thursday that protectionist measures would harm the interests of American consumers', and spokesperson Mao Ning, asked about the bill: 'Politicizing and securitizing economic and trade issues does nothing to foster the development of US industries', 'it only serves to undermine the stability of global industrial chains'; Sens. Moreno of Ohio and Slotkin of Michigan 'are trying to get fast-track approval', Rand Paul of Kentucky 'remains opposed', and 'the bill may not be able to get approval before the current Congress adjourns this month'; 'Two versions of an annual defense bill also contain the Chinese car ban, but it is uncertain if that will win approval'; Dan Becker of the Center for Biological Diversity's Safe Climate Transport Campaign: 'So rather than compete, they're banning them'; critics 'say the bill will keep out low-cost, high-quality electric vehicles'. Rep. Debbie Dingell's office (9 Dec): the bill was 'unanimously passed'; it 'prohibits the importation, manufacture, and sale of vehicles linked to China and other foreign adversaries', phased in from 1 January 2027; 'This legislation blocks Chinese vehicles and automotive technology from flooding our market.' Rep. John Moolenaar's office (9 Dec, 4:57 PM ET): 'Covers China, Russia, North Korea, and Iran'; 'China-made vehicles are rolling data collection devices that would send Americans' data to China'; civil penalties of at least $1.5 million. WTOL via Yahoo (9 Dec): passed 'by voice vote with little visible opposition', with no roll-call vote; Moolenaar hoped to move it through the Senate by unanimous consent, 'a process that can be blocked by one senator'. Unusual Whales and autoevolution (9 and 10 Dec): import, sale and US manufacture barred for vehicles tied to China, Russia, Iran and North Korea; a carmaker counts as Chinese above 20% Chinese ownership, 15% from 2030. Clash Report (9 Dec): China's vehicle exports rose from 'about 960,000 in 2020 to an estimated 11.7 million this year', per Dunne Insights; autoevolution prints the same figures; Benzinga's headline: 'more than 12 times in six years'.",
+  "market_scene": "Ford (F), Robinhood daily closes from Wed 31 Dec 2025 ($13.12) to Wed 9 Dec 2026 ($11.52, official close.price, close.date 2026-12-09; the 9 Dec bar is real and equals it) = -12.2% (-12.20%). Highest close in the window $17.44 on 29 May, lowest $11.17 on 20 Nov. It is a price move: Ford's dividends are not counted. Ford was chosen because Reuters ties its German plant closure to Chinese gains in Europe; GM is up 2.2% this year (81.32 -> 83.08) and is neither shown nor mentioned; on Wednesday Ford fell 2.3% and GM 0.8%, but no page read gives the time of the vote, so no session move is tied to it. No outlet read reported a market reaction to the vote. Other closes looked at, not shown (31 Dec 2025 -> 9 Dec 2026): Tesla -22.4%, NIO -54.7% ($2.31), XPeng -60.7%, Li Auto -38.0%, BYD's US-traded ADR -43.8%.",
+  "question": "BAN or COMPETE?",
+  "first_comment": "BAN or COMPETE? One word.",
+  "seconds": 51.0,
+  "scenes": 10,
+  "metricool_id": 462289618,
+  "uuid": "4446152665504236427",
+  "scheduled_for": "2026-12-10T11:40:00 America/Chicago",
+  "status": "PENDING",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7018528&openWithPostUuid=4446152665504236427",
+  "media": "gilded-ticker-media-2026-12/2026-12-10/reel/reel-0a6f42e221.mp4 (39.9 MB), cover-435119718e.jpg (media commit 7e55e53)",
+  "spec": "specs/2026-12-10-reel.json",
+  "caption": "specs/2026-12-10-reel-caption.txt",
+  "different_from_last_7": "The last seven Reels were the MATCH Act and ASML (3 Dec), the yen (4 Dec), Russia's shadow fleet (5 Dec), the Pentagon's mineral waivers (6 Dec), Taiwan's market fall (7 Dec), China's trade surplus and the EU plan (8 Dec) and the Houthi strike on Riyadh (9 Dec). None is about cars or a US import ban. The 8 Dec Reel was also about Chinese exports, but its story was customs data and an EU draft; this one is a vote in the US Congress, with a new chart (Ford) and a new question.",
+  "why_it_could_run_today": "The vote, the bill's terms, Beijing's answer and the critics' words are already history, and each carries its source. The only forward-looking line is Reuters' ('may not pass before this Congress adjourns this month'). What would make the owner delete or edit it before 11:40: the Senate passing or blocking the bill on Thursday morning, or the ban being settled inside the defense bill.",
+  "people": "Nobody is named on screen. One quote is given to 'a Michigan Democrat backing the bill' (Rep. Debbie Dingell, via Reuters and her office) and one to the Center for Biological Diversity. The caption names two lawmakers' offices as sources only. No pictures of people.",
+  "map_notes": "Gold tint for the United States and China in the world scenes and for the four covered countries (China, Russia, Iran, North Korea) in scene 2: one colour throughout, and no route is drawn (the map cannot centre on the Pacific). Pins use the standard coordinates of Washington, Beijing and Detroit (labelled Michigan).",
+  "other_topics_seen": "Newsquawk's European and US opening notes of 10 Dec (via StockNow). Iran: President Trump repeated a threat against a site he called 'Pickaxe Mountain' and wrote that the US is winning the war; Iran's Guard said two tankers exploded east of Hormuz during a ship-to-ship transfer; Iran's army said an agreement with the US looks unlikely for now; the FT reported that the US called on traders and shipowners to move more oil through Hormuz; on 8 Dec the US Treasury sanctioned a shipping network and two tankers ('Operation Economic Outcast', an expected 25% fall in Iran's GDP from March to March; Al Jazeera, 9 Dec, with no Iranian answer on the page). Oil: Brent for February fell to $88.95 from $90.41 as Sinopec forecast a record 8% drop in Chinese oil demand in 2026 (a candidate with BNO: a new number, but the third oil Reel in ten days). The Fed raised rates to 4.00-4.25% in a unanimous vote and its projections show two more rises in 2027; President Trump said the Fed 'should lower rates'. The Swiss National Bank held at 0%. Turkey's central bank decides on Thursday. North Korea fired a ballistic missile (Kyodo). France's National Rally will not back no-confidence motions this week. The US House passed a stopgap funding bill to mid-March; the Senate failed to advance it; the deadline is Friday. The EU Council authorised signing the EU-India trade agreement (a candidate: new, with INDA as the chart). Secretary of State Rubio called for a full investigation into chip exports to China; a defense bill draft would restrict Chinese firms' remote access to US computing (The Information); Nvidia's 10-Q warns of possible penalties over Taiwan deliveries (too close to the 7 Dec Reel). Russia said two vessels with military cargo were hit in Ukraine's port of Chornomorsk. Hong Kong raised its base rate to 4.50%; the Bank of Japan is expected to raise to 1.50% next week."
+ },
+ "uncertain": [
+  "The owner's choice on the monthly limit is still open (asked on 21 and 26 to 30 Nov and every day from 1 to 9 Dec). Today's two Reels are December's 19th and 20th posts. From 11 Dec the runs will build nothing until 1 January unless he upgrades Metricool or says otherwise.",
+  "MBX: the result comes from the company's preliminary Phase 1 data (12 weeks, 54 people); '10.6%' is the highest average among the dose groups ('up to'), against 0.3% on placebo. The stock fell 15.6% on Tuesday with no reason read, so the +64.1% is from a lowered base; against Monday's close it is up 38.4%. Outlets printed 30% to 60% during the day; the close-to-close move matches StockTitan's 64.07%.",
+  "Micron: no purchase has been announced. Motley Fool and Investing.com say an existing authorization of more than $35 billion (expanded in October) became usable when the CHIPS Act limit expired on 9 Dec; Vista words it as the board raising the authorization 'effective December 9'. The card says the buyback is unlocked.",
+  "Photronics: no page read gives analysts' estimates for the guidance (Seeking Alpha's summary says the quarter beat consensus). The card says only that it forecast a weaker quarter than the one just reported ($0.26-$0.39 against $0.55 adjusted).",
+  "AeroVironment: outlets disagree on one division's growth (TIKR: space and directed energy revenue fell 12%; the transcript page: up sharply). Not used.",
+  "The index line: the S&P 500 (+0.01%) and the Dow (-0.01%) print as +0.0% and -0.0%. 'Fell as much as 1.4%, then ended flat' is from AP's closing table as Beloud reprints it; the page shows no AP byline, but the same table runs under AP's name at KRMG and the Seattle Times, which could not be opened today.",
+  "The car bill: 'unanimously' and 'by voice vote' are Reuters' words and the sponsors'; no roll-call vote was taken (WTOL). Outlets disagree on when each part would start (Clash Report and the sponsors: 1 January 2027; Unusual Whales: 2032 for sales and manufacturing), and on whether Commerce could extend the ban indefinitely (Reuters) or in five-year blocks (Clash Report): the Reel gives only 2042 and 'could extend'. '2042' is in Reuters, Yahoo Finance's headline, Unusual Whales, Clash Report and autoevolution, not in the sponsors' releases.",
+  "The export figures (about 960,000 in 2020, an estimated 11.7 million in 2026) are Dunne Insights' as Clash Report gives them; autoevolution prints the same numbers and Benzinga's headline says 'more than 12 times in six years'. Dunne's own page was not read.",
+  "Ford's -12.2% is a price move for the year to Wednesday's close and says nothing about the vote. Reuters links Ford's German plant closure to Chinese gains in Europe in a background sentence; Ford's own reason was not read.",
+  "The Senate can act at any time; Reuters says the bill may not pass before this Congress adjourns this month and that Sen. Rand Paul remains opposed. The Reel says 'at least one senator remains opposed' without a name.",
+  "Pages the session's fetch helper could not open: KRMG, the Seattle Times, CNBC, Chartmill, RTE, the Washington Examiner, Futu News (JavaScript only), investorideas.com, and Investing.com's Photronics page (rate limit)."
+ ],
+ "skipped": [],
+ "sources": [
+  "Robinhood: get_equity_quotes (close.date 2026-12-09 for SPY, QQQ, DIA, IWM and 20 other symbols), get_equity_historicals (221 large names, 9 Nov to 9 Dec; MBX, AVAV, CHWY, MU, PLAB, MOD and SNPS from 1 Apr; twelve car-maker and fund symbols from 29 Dec 2025), get_equity_fundamentals (market_date 2026-12-09), get_index_quotes (SPX, NDX, DJX).",
+  "Wednesday's session: AP's closing table via Beloud; StockTitan's daily live blog ('Stock Market Today, December 9, 2026'); Vista Partners' daily summary; Motley Fool ('Stock Market Today, Dec. 9'); CNBC's movers list as WhistleBuzz reprints it; AFP via Yahoo Finance UK (midday); Newsquawk's European and US opening notes via StockNow (10 Dec).",
+  "Stocks: Reuters via KFGO, TIKR via Yahoo Finance and TipRanks on MBX; Chewy's release (sec.gov), StockAnalysis and GuruFocus via Yahoo Finance; TIKR and Investing.com's transcript on AeroVironment; Motley Fool and Investing.com via Yahoo Finance on Micron; Photronics' release (sec.gov) and Seeking Alpha.",
+  "The car bill: Reuters via Business Recorder; Rep. Dingell's and Rep. Moolenaar's press releases (house.gov); WTOL via Yahoo; Unusual Whales; Clash Report; autoevolution. Iran sanctions (not used): Al Jazeera.",
+  "Metricool: getScheduledPosts (1 to 31 Dec before; 10 Dec four times), createScheduledPost twice."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:45 CST at the first reading), add_repo (the repository was already attached; the clone worked and the pushes to gilded-ticker-media-2026-12 and gilded-ticker went through) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code change today. RUNBOOK.md: one bullet under 'Posting budget' (20 used after today; what the 11 Dec run does) and seven bullets under 'Things learned the hard way'.",
+  "Each Reel was rendered once in full: the finance Reel is 34.1 s and 12.3 MB, the map Reel 51.1 s and 39.9 MB, so no re-encode was needed. check.py passed. Frames from both final files and both covers were looked at before scheduling.",
+  "Fixes after the previews (map Reel): the chart's first price label sat on the line and moved above it; 'car exports' became 'vehicle exports' to match the sources; 'a climate group' became 'an environmental group'; the catch scene now says the bill would write the 2025 rule into law and widen it. The finance preview needed no change.",
+  "The map Reel's first frame is empty for about a tenth of a second (reel.py fades the headline in by 0.4 s); the conflict and the number 2042 are on screen well inside the first 2 seconds. The finance Reel shows its ticker, number and reason from the first frame.",
+  "Both Reels were sent with isAiGenerated false, as in every earlier run (charts, maps and type drawn by code; no photorealistic picture and no voice). The owner can change that per post in Metricool.",
+  "Next run, Friday 11 December. Step 0 first: if today's two show PUBLISHED, N = 20 and the month's posts are used. Build nothing, schedule nothing, do not create a post to test the limit, and send the two-line report ('Nothing scheduled: Metricool's 20 posts for December are used. Posting resumes on 1 January unless you upgrade.'). If either of today's posts shows ERROR, report its detailedStatus word for word. Two things lift the rule: the owner says he has upgraded, or a post dated after the 20th published one shows PUBLISHED.",
+  "Report pushed to the owner's phone at about 06:01 CT: what is scheduled and when, the stocks and moves, the Reel's title and question, both planner links, the month's count (19th and 20th of 20; nothing from 11 Dec), the uncertain points, Modexus left out, and that he can delete or edit either Reel in Metricool."
+ ]
+}

@@ -87,6 +87,12 @@ both Reels every day ("create exactly these two Reels") and does not mention the
 - **9 Dec: 16 used.** Both 8 Dec Reels show PUBLISHED. The 9 Dec Reels are the 17th and 18th, so the 10 Dec Reels
   are the 19th and 20th. From 11 Dec step 0 will find 20 published: build nothing, send the two-line report, and do
   not create a post to test the limit (see "Rest of November" above; the same rule holds for December).
+- **10 Dec: 18 used, and today's two make 20.** Both 9 Dec Reels show PUBLISHED. The 10 Dec Reels (finance id
+  462289200, geopolitics id 462289618) went in as PENDING with no warning. On 11 Dec count first: if both show
+  PUBLISHED, N = 20. Build nothing, schedule nothing and send the two-line report ("Nothing scheduled: Metricool's
+  20 posts for December are used. Posting resumes on 1 January unless you upgrade."). If one shows ERROR, report
+  its `detailedStatus` word for word. The rule lifts only if the owner says he has upgraded (his answer will be
+  written here or in the task prompt) or a post dated after the 20th published one shows PUBLISHED.
 - **The owner's choice** (put to him in the 26 Nov report; when he answers, write his answer here, delete the
   bullets above and act on it):
   1. Upgrade Metricool. Its pricing page (26 Nov) lists the Starter plan with unlimited scheduling, "From
@@ -511,3 +517,23 @@ People scroll past anything that reads machine-written. The checker (`check.py`)
   Market Today" (its quote box prints the 4:00 PM close), Unusual Whales' closing report, Vista Partners' daily
   summary, Newsquawk's three daily notes on StockNow, GlobeNewswire, sec.gov exhibits, AP on KETV and NPR
   stations, AFP on CBS and the Times of Israel.
+- A stock that fell the day before its jump (10 Dec: MBX −15.6% on Tuesday, +64.1% on Wednesday after trial data).
+  The session move is what every outlet prints, so it stays on screen; `data_notes` and the report say what the
+  move is against the earlier close (+38.4%), and the hook keeps the trial's own words ("up to", "early trial").
+- "Unlocked" is not "announced". Micron rose 11% when a CHIPS Act limit on buybacks expired; no purchase had been
+  announced, and one outlet worded an old authorization as a new one. The card says "A $35B buyback is unlocked".
+- A forecast with no estimate to compare it with (10 Dec: Photronics): compare it only with the quarter the
+  company has just reported ("Forecast a weaker quarter") and say so in `story_sources`.
+- A bill that has passed one chamber: the hook says "HOUSE VOTES TO BAN ..." and the sub says where it goes next.
+  Give only the dates every outlet agrees on (2042); start dates differed between outlets on 10 Dec. The sponsors'
+  press releases on house.gov open through the fetch helper and settle what the bill covers in their own words.
+- A US-China scene: the map cannot centre on the Pacific, so the two countries sit at the ends of a world band
+  (`"bbox_to": [-152, -14, 128, 68]`, both tinted the same colour, a pin each) and no route is drawn between them.
+- Chart labels: before the first preview, work out where the line runs under each label box (a few lines of Python
+  with the formulas in `reel.py`'s `panel`) and put the box above the line. Ford's year: start label
+  `"dy": -132, "dx": 125`, end label `"dy": -205, "dx": -110`.
+- Pages the fetch helper could not open on 10 Dec: KRMG, the Seattle Times, CNBC, Chartmill, RTE, the Washington
+  Examiner, Futu News, investorideas.com. What worked: AP's closing table on Beloud (search the table's exact title
+  with the date in quotes), StockTitan's daily live blog (it labels each move as a close or an intraday price),
+  Vista Partners, Motley Fool, WhistleBuzz's reprint of CNBC's movers, Reuters on KFGO and Business Recorder,
+  sec.gov exhibits, StockAnalysis, TIKR, house.gov press releases, WTOL via Yahoo.
