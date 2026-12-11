@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-11",
+ "built": "2026-12-11 05:35-05:41 CT (scheduled run, started 05:35 CT; Friday; the last session was Thursday 10 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Neither was built or scheduled today: Metricool has published its 20 posts for December (Free plan) and nothing shows that the plan has changed. RUNBOOK.md 'Posting budget', bullet '10 Dec'.",
+ "budget": {
+  "returned_by_getScheduledPosts": 20,
+  "published": 20,
+  "published_with_status_PUBLISHED": 19,
+  "published_with_a_warning": 1,
+  "error_not_published": 0,
+  "pending": 0,
+  "drafts": 0,
+  "cap": 20,
+  "budget_py": {
+   "post": [],
+   "default": "geo",
+   "remaining": 0,
+   "weekdays_left": 14,
+   "why": "monthly cap of 20 reached (20 used)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec, read at about 05:37 CT: 20 posts, two for every day from 1 to 10 Dec. 19 show PUBLISHED with an Instagram link, including both 10 Dec Reels (finance id 462289200, https://www.instagram.com/reel/Dgxf8hwB5v0/; geopolitics id 462289618, https://www.instagram.com/reel/DgxtmbMBEoO/). The 7 Dec finance Reel (id 457617155) still shows ERROR with 'The Instagram post was published with some warnings: Could not post the first comment.' and is counted as published, as on 8, 9 and 10 Dec. No draft, nothing PENDING, no post dated after 10 Dec.",
+  "what_would_lift_the_rule": "The owner saying he has upgraded (in RUNBOOK.md or the task prompt), or a post dated after the 20th published one showing PUBLISHED. Neither is there: the task prompt is the 20 Nov text and does not mention the limit, RUNBOOK.md has no answer from him, the gilded-ticker branch's newest commit was the 10 Dec log (eabde90), the project reference page is unchanged, and getBrandSettings shows the brand, its timezone and its Instagram handle only (no plan). The project's memory could not be read from this session.",
+  "free_plan_read_again": "Metricool's help article 'Main differences between Free and paid plans' (page metadata: modified 24 Nov 2026), read today through the session's fetch helper: 'Up to 20 posts per month in the planner'; 'Posts are counted by calendar month, so on the 1st of each month you have 20 posts available again.'; 'The counter includes only posts that are actually published, not scheduled ones.'; 'You can schedule more than 20 posts, but only 20 will be published during that month'; 'Drafts are not counted until they are published'; 'Paid plans have no monthly post cap.' (with a fair use footnote). Its pricing page (modified 18 Nov 2026): Free '$0/month', 'Schedule up to 20 posts per month'; Starter 'From $20/month' and 'From $25/month' in its two US dollar blocks, 'Unlimited content publishing*' with a fair use footnote; Advanced 'From $53/month' and 'From $67/month'; prices do not include VAT. So the limit is the same as on 26 Nov.",
+  "decision": "Nothing built, nothing scheduled, no test post, no retry and no workaround. A post created today would be accepted as PENDING and, on the Free plan, would not be published at its time, as happened to the two Reels of 25 Nov ('You have reached your Metricool account limit.', log/2026-11-27.json). Sending posts into a limit that is known to be reached is retrying a plan error, which the task prompt forbids, and building two Reels that cannot go out would spend the owner's usage allowance for nothing (RUNBOOK rule 10).",
+  "result": "getScheduledPosts for 11 Dec 00:00 to 23:59 returned an empty list at about 05:40 CT. createScheduledPost was not called."
+ },
+ "finance": null,
+ "reel": null,
+ "uncertain": [
+  "Whether the owner has upgraded Metricool without saying so: the connector does not show the plan, and the project's memory cannot be read from this session, so an answer he gave in a chat and that was saved only there would not have been seen. If he has upgraded, posts could have gone out today; the run cannot see that and did not test it. Today's report asks him to say so.",
+  "His choice is still open (asked on 21 Nov, from 26 to 30 Nov and in every report from 1 to 10 Dec): upgrade; stay on Free and ration to about one Reel a day; or stay on Free with two a day until the 20 are used. With no answer, nothing goes out from 11 to 31 Dec and both Reels resume on 1 January, which uses January's 20 posts on 10 January.",
+  "The pricing page's two US dollar figures for Starter ($20 and $25) are not labelled in the text the fetch helper received. The page's tabs read 'Annual (save up to 24%)' and 'Monthly' in that order, and RUNBOOK.md recorded on 26 Nov that $20 is the price billed yearly and $25 the price billed monthly; the report gives them that way."
+ ],
+ "skipped": [
+  "Finance Reel (Ten on the Tape, daily edition for Thursday 10 Dec's session): not researched, not built. No stock was chosen, no market wrap was read, no Robinhood call was made.",
+  "Geopolitics Reel: not researched, not built. No topic was chosen and no news search was run."
+ ],
+ "sources": [
+  "Metricool: getScheduledPosts for 1 to 31 Dec 2026 (20 posts, about 05:37 CT) and for 11 Dec 2026 (empty, about 05:40 CT); getBrandSettings.",
+  "Metricool's help article 'Main differences between Free and paid plans' (https://help.metricool.com/en/main-differences-between-free-and-paid-plans-bl0v9) and its pricing page (https://metricool.com/en/pricing/), both read today through the session's fetch helper after two web searches.",
+  "RUNBOOK.md (read in full), log/2026-12-10.json, log/2026-11-27.json, log/2026-11-30.json and pipeline/budget.py (run with --used 20).",
+  "Project reference page claude/gilded-ticker-daily-format.md (read only)."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:35:49 CST at the first reading), add_repo (the repository was already attached to the session; the clone worked, and this file reaching the branch shows the push did) and a direct WebFetch (pages were read through the session's fetch helper). Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code changed. RUNBOOK.md: three bullets under 'Posting budget' (11 Dec; 12 to 31 Dec; 1 January 2027). Nothing was rendered and nothing was pushed to the media branch.",
+  "The project reference page still carries the wrong 25 Nov text about the limit ('the limit turned out not to stop posts'). It was read, not written: RUNBOOK.md says not to try again from a scheduled run. The corrected section is in log/2026-11-26.json ('reference_page_fix_proposed').",
+  "Next run, Saturday 12 December: step 0 only, as RUNBOOK.md '12 to 31 Dec' says. For whichever run posts next, the geopolitics Reels of 3 to 10 Dec were: the MATCH Act and ASML, the yen, Russia's shadow fleet, the Pentagon's mineral waivers, Taiwan's market fall, China's trade surplus and the EU plan, the Houthi strike on Riyadh, and the US House vote on Chinese cars.",
+  "The report, sent to the owner after this file was committed, says: nothing scheduled and why; both 10 Dec Reels published; what Metricool's pages say today; that a run cannot see his plan, so he has to say when he upgrades; and what happens in January if he does not answer."
+ ]
+}

@@ -93,6 +93,20 @@ both Reels every day ("create exactly these two Reels") and does not mention the
   20 posts for December are used. Posting resumes on 1 January unless you upgrade."). If one shows ERROR, report
   its `detailedStatus` word for word. The rule lifts only if the owner says he has upgraded (his answer will be
   written here or in the task prompt) or a post dated after the 20th published one shows PUBLISHED.
+- **11 Dec: 20 used, nothing built.** Both 10 Dec Reels show PUBLISHED with Instagram links, so December's list
+  holds 20 posts that went out (19 PUBLISHED and the 7 Dec finance Reel with its first-comment warning), no draft
+  and nothing PENDING. Metricool's help page was read again that morning (last changed 24 Nov): the Free plan's
+  20 a month, counted when published and reset on the 1st, is unchanged, and the pricing page still lists Starter
+  "From $20/month" and "From $25/month" with no monthly post cap. No answer from the owner was found. The report
+  told him once in full: nothing until 1 January, that a run cannot see his plan so he has to say when he
+  upgrades, and that January's 20 run out on the 10th at two a day unless he asks for one a day.
+- **12 to 31 Dec: step 0 only.** Count. If it is still 20 and he has not answered: build nothing, schedule
+  nothing, create no test post and send the two-line report. No market wraps, no Robinhood calls, no searches
+  (Metricool's pages were re-read on 11 Dec; that need not be repeated every day). Write the day's short log.
+- **1 January 2027** is the first day of January's allowance and a market holiday (a Friday). Count January's
+  posts (expect none). With no answer from the owner the rule "From 1 December" applies again: both Reels, the
+  finance one a daily edition for Thursday 31 Dec with its closes taken as step 3's "A market holiday morning
+  works like a weekend" says. On 2 January look at the 1 January Reels first: PUBLISHED means the allowance reset.
 - **The owner's choice** (put to him in the 26 Nov report; when he answers, write his answer here, delete the
   bullets above and act on it):
   1. Upgrade Metricool. Its pricing page (26 Nov) lists the Starter plan with unlimited scheduling, "From
