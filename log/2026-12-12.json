@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-12",
+ "built": "2026-12-12 05:35-05:44 CT (scheduled run, started 05:35 CT; Saturday; the last session was Friday 11 Dec)",
+ "plan": "Reels only (task prompt of 20 Nov 2026): finance Reel 09:40 CT, geopolitics Reel 11:40 CT. Neither was built or scheduled today: Metricool has published its 20 posts for December (Free plan) and nothing shows that the plan has changed. RUNBOOK.md 'Posting budget', bullet '12 to 31 Dec: step 0 only'.",
+ "budget": {
+  "returned_by_getScheduledPosts": 20,
+  "published": 20,
+  "published_with_status_PUBLISHED": 19,
+  "published_with_a_warning": 1,
+  "error_not_published": 0,
+  "pending": 0,
+  "drafts": 0,
+  "cap": 20,
+  "budget_py": {
+   "post": [],
+   "default": "geo",
+   "remaining": 0,
+   "weekdays_left": 13,
+   "why": "monthly cap of 20 reached (20 used)"
+  },
+  "check": "getScheduledPosts for 1 to 31 Dec, read at about 05:38 CT: the same 20 posts as on 11 Dec, two for every day from 1 to 10 Dec. 19 show PUBLISHED with an Instagram link. The 7 Dec finance Reel (id 457617155) still shows ERROR with 'The Instagram post was published with some warnings: Could not post the first comment.' and is counted as published, as on 8 to 11 Dec. No draft, nothing PENDING, no post dated after 10 Dec.",
+  "november_seen_again": "getScheduledPosts for 24 to 26 Nov, read at about 05:39 CT, because the project reference page still says the limit did not stop posts: both 24 Nov Reels show PUBLISHED with Instagram links; both 25 Nov Reels (ids 441627056 and 441627456) show ERROR with 'You have reached your Metricool account limit.'. So RUNBOOK.md is right about November and the reference page is out of date.",
+  "what_would_lift_the_rule": "The owner saying he has upgraded (in RUNBOOK.md or the task prompt), or a post dated after the 20th published one showing PUBLISHED. Neither is there: the task prompt is the 20 Nov text and does not mention the limit, RUNBOOK.md has no answer from him, the gilded-ticker branch's newest commit was the 11 Dec log (bd4aef9), the project reference page still carries its 25 Nov text, and getBrandSettings shows the brand, its timezone and its Instagram handle only (no plan). The project's memory cannot be read from this session.",
+  "decision": "Nothing built, nothing scheduled, no test post, no retry and no workaround, as on 11 Dec. A post created today would be accepted as PENDING and, on the Free plan, would not be published at its time, as happened to the two Reels of 25 Nov. Sending posts into a limit that is known to be reached is retrying a plan error, which the task prompt forbids, and building two Reels that cannot go out would spend the owner's usage allowance for nothing (RUNBOOK rule 10).",
+  "result": "getScheduledPosts for 12 Dec 00:00 to 23:59 returned an empty list at about 05:38 CT. createScheduledPost was not called."
+ },
+ "finance": null,
+ "reel": null,
+ "uncertain": [
+  "Whether the owner has upgraded Metricool without saying so: the connector does not show the plan and the project's memory cannot be read from this session, so an answer saved only there would not have been seen. If he has upgraded, posts could have gone out today; the run cannot see that and did not test it. Today's report says how to tell a run: a reply in the run's session, or a line in the task's prompt.",
+  "His choice is still open (asked on 21 Nov, from 26 to 30 Nov and in every report since 1 Dec): upgrade; stay on Free and ration to about one Reel a day; or stay on Free with two a day until the 20 are used. With no answer, nothing goes out until 31 Dec and both Reels resume on 1 January, which uses January's 20 posts on 10 January.",
+  "Metricool's help and pricing pages were not read again today (RUNBOOK.md: read on 11 Dec, not to be repeated every day), so today's report gives no price."
+ ],
+ "skipped": [
+  "Finance Reel (Ten on the Tape, daily edition for Friday 11 Dec's session): not researched, not built. No stock was chosen, no market wrap was read, no Robinhood call was made.",
+  "Geopolitics Reel: not researched, not built. No topic was chosen and no news search was run."
+ ],
+ "sources": [
+  "Metricool: getScheduledPosts for 12 Dec 2026 (empty), for 1 to 31 Dec 2026 (20 posts) and for 24 to 26 Nov 2026 (4 posts), all between 05:37 and 05:40 CT; getBrandSettings.",
+  "RUNBOOK.md (read in full), log/2026-12-11.json and pipeline/budget.py (run with --used 20).",
+  "Project reference page claude/gilded-ticker-daily-format.md (read only)."
+ ],
+ "notes": [
+  "Tools named in the prompt that are not in this session: mcp__claude_ai__current_time (used TZ=America/Chicago date: 05:36:08 CST at the first reading) and add_repo (the repository was already attached to the session; the clone worked, and this file reaching the branch shows the push did). No web search or page fetch was needed. Nothing was refused by GitHub or Metricool.",
+  "pipeline/tape_reel.py already existed. No code and no RUNBOOK.md text changed today; nothing was rendered and nothing was pushed to the media branch.",
+  "The project reference page still carries the wrong 25 Nov text about the limit ('the limit turned out not to stop posts'). It was read, not written: RUNBOOK.md says not to try again from a scheduled run. The corrected section is in log/2026-11-26.json ('reference_page_fix_proposed').",
+  "Next run, Sunday 13 December: step 0 only, as RUNBOOK.md '12 to 31 Dec' says. For whichever run posts next, December's geopolitics Reels were (Metricool's list, read today): tankers struck in the Strait of Hormuz (1 Dec), China's export rule for robot dogs (2), the MATCH Act and ASML (3), the yen (4), Russia's shadow fleet (5), the Pentagon's mineral waivers (6), Taiwan's market fall (7), China's trade surplus and the EU plan (8), the Houthi strike on Riyadh (9) and the US House vote on Chinese cars (10).",
+  "Report pushed to the owner's phone after this file was committed: nothing scheduled and why (20 of 20 published), both Reels skipped, nothing to delete or edit in Metricool, when posting resumes, and how to tell a run that he has upgraded."
+ ]
+}
