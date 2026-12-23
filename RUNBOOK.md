@@ -103,6 +103,11 @@ both Reels every day ("create exactly these two Reels") and does not mention the
 - **12 to 31 Dec: step 0 only.** Count. If it is still 20 and he has not answered: build nothing, schedule
   nothing, create no test post and send the two-line report. No market wraps, no Robinhood calls, no searches
   (Metricool's pages were re-read on 11 Dec; that need not be repeated every day). Write the day's short log.
+- **23 Dec: still 20, and a gap in `log/`.** The branch has no log and no commit for 18 to 22 Dec; the 23 Dec run
+  could not tell whether those runs started. It changes nothing: Metricool's list is the record of what went out,
+  and it shows no post of any kind dated after 10 Dec. The help page was read again that morning (last changed
+  24 Nov: still 20 a month on the Free plan, counted when published, reset on the 1st). When `log/` has a gap,
+  say so once in the report and carry on from Metricool's list.
 - **1 January 2027** is the first day of January's allowance and a market holiday (a Friday). Count January's
   posts (expect none). With no answer from the owner the rule "From 1 December" applies again: both Reels, the
   finance one a daily edition for Thursday 31 Dec with its closes taken as step 3's "A market holiday morning
