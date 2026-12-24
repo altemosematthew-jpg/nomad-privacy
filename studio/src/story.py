@@ -343,15 +343,17 @@ KIND=dict(hero=hero,price=price,count=count,quote=quote_,paper=paper_,photo=phot
 # ---------- the whole reel ----------
 class Story:
     def __init__(s,f,only=None):
-        s.J=json.load(open(f)); s.id=s.J["id"]; s.P=s.J["scenes"]; s.CK=Clock(s.id); s.T=s.CK.T; s.L=s.CK.L; s.total=s.CK.total; s.txt=s.J.get("tape","THE GILDED TICKER").strip()+"   "; s.ev=[]; s.of=[]; n=0
+        s.J=json.load(open(f)); s.id=s.J["id"]; s.P=s.J["scenes"]; s.CK=Clock(s.id); s.T=s.CK.T; s.L=s.CK.L; s.total=s.CK.total; s.txt=s.J.get("tape","").strip()+"   THE GILDED TICKER   "; s.ev=[]; s.of=[]; n=0
         for p in s.P: m=len(says(p)); s.of.append(list(range(n,n+m))); n+=m
         if n!=len(s.L): raise SystemExit(f"the plan has {n} sentences and the recording has {len(s.L)}. Record it again")
         for p in s.P:
             if p["kind"] not in KIND: raise SystemExit(f"no scene kind called {p['kind']}. Kinds: {', '.join(KIND)}")
             if p.get("bg","violet") not in PAL: raise SystemExit(f"no colour called {p['bg']}. Colours: {', '.join(PAL)}")
-        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]
+        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; g=s.J.get("sign",True); s.sign=None
+        if g is not False and os.path.exists(A+"cut/logo.png"):   # the mark, stuck on near the end
+            g=g if isinstance(g,dict) else {}; x=s.C[-1]; s.sign=(Cut("logo",g.get("w",196),edge=0,con=1.),g.get("x",884),g.get("y",x.bot+150),x.t0+min(1.1,.42*x.n)); x.ev(s.sign[3],"pop",.3)
     def draw(s,c,t):
-        k=s.CK.scene(t); x=s.C[k]; v=t-x.t0; s.D[k](c,t,v,v/x.n); x.over(c,t,v); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
+        k=s.CK.scene(t); x=s.C[k]; v=t-x.t0; s.D[k](c,t,v,v/x.n); x.over(c,t,v); s.sign and k==len(s.P)-1 and t>s.sign[3] and put(c,s.sign[0],s.sign[1],s.sign[2],.10+.02*math.sin(t*2.2),back(min(1,(t-s.sign[3])/.24),2.2),1,sh=(10,16,.40)); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
         if k+1<len(s.P): (q<.17 and x.p.get("wipe",True)) and dotwipe(c,1-q/.17,col,.9 if k%2 else -.9)
         elif q<.28: dotwipe(c,1-(q-.02)/.26,col,-.9)
         finish(c)

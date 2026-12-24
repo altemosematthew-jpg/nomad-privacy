@@ -302,6 +302,10 @@
   "head": [
    "130 MILLION PEOPLE",
    "NO COAST*"
-  ]
+  ],
+  "set": {
+   "cut": "ethiopia",
+   "w": 900
+  }
  }
 }

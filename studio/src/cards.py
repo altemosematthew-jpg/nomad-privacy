@@ -14,19 +14,19 @@ def rows(R,ink,hot,top,limit,w=950,mx=250):
         P=block([{"w":o,"width":w*f,"gap":30*f,"mx":mx*f} for o in L],w*f,top=top); b_=max(q[2] for q in P)
         if b_<=limit or f<.4: return P,b_
         f*=.95
-def pose(c,name,w,cx,cy,bg,txt,sun_=True,rot=0,i=0):
+def pose(c,name,w,cx,cy,bg,txt,sun_=True,rot=0,i=0,flat=False):
     """An object on its sun, with the tape running behind it and across it."""
-    q=Cut(name,w,edge=11,con=1.1); hh=q.h-2*q.p; a=(q.w-2*q.p)/2; sun_ and sun(c,cx,cy-10,min(430,max(2*a,hh)*.5+50),*SUNC[bg],1.); y0=cy+.12*hh; lo=name in LOWS
+    q=Cut(name,w,edge=0 if flat else 11,con=1. if flat else 1.1); hh=q.h-2*q.p; a=(q.w-2*q.p)/2; sun_ and sun(c,cx,cy-10,min(430,max(2*a,hh)*.5+50),*SUNC[bg],1.); y0=cy+.12*hh; lo=name in LOWS or flat
     if lo: tape(c,curve([(-120,TY),(120,TY+20),(420,cy+hh*.42+60),(760,cy+hh*.42+40),(1000,TY+30),(1200,TY)]),58,txt=txt,off=-60*i,t=.5)
     else: tape(c,curve([(-120,TY),(40,TY+10),(max(cx-a*1.06,90),y0+60),(max(cx-a*.96,130),y0-20),(max(cx-a*.66,210),y0-62)]),58,txt=txt,off=-60*i,t=.5)
     put(c,q,cx,cy,rot,1,sh=(24,30,.40))
     if not lo: tape(c,curve([(max(cx-a*.98,130),y0-30),(max(cx-a*.80,210),y0+50),(cx-a*.38,y0+112),(cx+a*.05,y0+126),(cx+a*.48,y0+104),(min(cx+a*.88,1000),y0+40),(1100,TY+6),(1210,TY)]),58,txt=txt,off=-60*i-420,t=.5)
 def cover_(c,J):
-    z=J["cover"]; bg=z.get("bg","red"); b_,d,ink,hot=PAL[bg]; lay(c,field(b_,d,26,40,lambda x,y: np.clip((y-420)/1300,0,1)**1.1*.62)); P,bt=rows(z["head"],ink,hot,86,560); z.get("cut") and pose(c,z["cut"],z.get("w",SIZE.get(z["cut"],700)*.86),540,z.get("y",(bt+1330)/2+20),bg,J["tape"]+"   "); slam(c,9,P,ink); z.get("foot") and label(c,z["foot"],540,1378,36,DEEP,CREAM,pad=(24,18))
+    z=J["cover"]; bg=z.get("bg","red"); b_,d,ink,hot=PAL[bg]; lay(c,field(b_,d,26,40,lambda x,y: np.clip((y-420)/1300,0,1)**1.1*.62)); P,bt=rows(z["head"],ink,hot,86,560); z.get("cut") and pose(c,z["cut"],z.get("w",SIZE.get(z["cut"],700)*.86),540,z.get("y",(bt+1330)/2+20),bg,J["tape"]+"   THE GILDED TICKER   "); slam(c,9,P,ink); z.get("foot") and label(c,z["foot"],540,1378,36,DEEP,CREAM,pad=(24,18))
 def end_(c,J):
-    z=J["end"]; bg=z.get("bg","night"); b_,d,ink,hot=PAL[bg]; lay(c,field(b_,d,26,40,lambda x,y: np.clip((y-300)/1300,0,1)*.7)); P,bt=rows(z["head"],ink,hot,86,560); z.get("cut") and pose(c,z["cut"],z.get("w",SIZE.get(z["cut"],700)*.80),540,z.get("y",(bt+1270)/2+20),bg,J["tape"]+"   ",i=8); slam(c,9,P,ink); label(c,z.get("foot","Save this for the next time it is in the news."),540,1330,36,DEEP,CREAM,pad=(24,18)); text(c,z["source"],540,1404,min(24,960/max(1e-6,width(z["source"],1000,"semi",0))*1000),"semi",ink,.85,align=.5)
+    z=J["end"]; bg=z.get("bg","night"); b_,d,ink,hot=PAL[bg]; lay(c,field(b_,d,26,40,lambda x,y: np.clip((y-300)/1300,0,1)*.7)); P,bt=rows(z["head"],ink,hot,86,560); n=z.get("cut","emblem"); pose(c,n,z.get("w",SIZE.get(n,700)*(.80 if n!="emblem" else .86)),540,z.get("y",(bt+1270)/2+20),bg,J["tape"]+"   THE GILDED TICKER   ",i=8,sun_=n!="emblem",flat=n=="emblem"); slam(c,9,P,ink); label(c,z.get("foot","Save this for the next time it is in the news."),540,1330,36,DEEP,CREAM,pad=(24,18)); text(c,z["source"],540,1404,min(24,960/max(1e-6,width(z["source"],1000,"semi",0))*1000),"semi",ink,.85,align=.5)
 def slide(c,J,z,i):
-    bg=z.get("bg",("violet","blue","green","red","sea","turq","lilac","blush")[i%8]); b_,d,ink,hot=PAL[bg]; txt=J["tape"]+"   "
+    bg=z.get("bg",("violet","blue","green","red","sea","turq","lilac","blush")[i%8]); b_,d,ink,hot=PAL[bg]; txt=J["tape"]+"   THE GILDED TICKER   "
     if "map" in z:
         m=z["map"]; sty=m.get("style",bg if bg in STY else "violet"); k=list(map(float,m["view"])); cy=m.get("cy",905); L=Land(boxof([k],cy),k[2],sty,m.get("fill",[])); cam=Cam(*k); cam.cy=cy; flat(c,L,cam); g=cairo.LinearGradient(0,0,0,640); [g.add_color_stop_rgba(o,*b_,a) for o,a in ((0,1),(.66,1),(1,0))]; c.set_source(g); c.rectangle(0,0,W,640); c.fill(); g=cairo.LinearGradient(0,1090,0,PH); [g.add_color_stop_rgba(o,*b_,a) for o,a in ((0,0),(.55,.92),(1,1))]; c.set_source(g); c.rectangle(0,1090,W,400); c.fill()
         if m.get("route"): tape(c,curve([cam.pt(*q) for q in m["route"]]),m.get("w",50),txt=txt,off=-50*i,t=.5)

@@ -78,12 +78,13 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 | `hero` | one object on a sun | `cut`, `fly` {kind:"note" or "card" or an object, how: up fall burst across, tag, say}, `hit` |
 
 Any scene can also take `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
-**Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Make a new one from a public-domain photo with `src/cutout.py` (section 9).
+**Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Any country can be one: `python3 -I src/country.py "Ethiopia"` cuts it out of the relief map (add a colour name for a flat version). Make others from public-domain photos with `src/cutout.py` (section 9).
+**The mark:** the logo sticks itself on near the end of every reel and the tape carries the page's name, both by themselves. Move the sticker with `"sign": {"x":..,"y":..}` if it covers something. Never redraw or recolour the logo; the files are in `assets/brand/`.
 **Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. Open on a picture that already moves. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"). Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
 
 Put the words of the post in the plan too: `post` {day, time, type, caption, comment, facts, recheck}. `facts` lists every claim with its source.
 
-`cover`: {"scene": index of a hero or map scene, "head": [two short rows], "set": {"cut": ..., "bg": ...}}. Six words or fewer.
+`cover`: {"scene": index of a hero or map scene, "head": [two short rows], "set": {"cut": ..., "bg": ...}}. Six words or fewer. Covers sit side by side on the page, so never use the same object or colour as the two posts before it. For a story about a place, the country cut-out is usually the best object.
 
 ## 7. Make it
 ```
