@@ -3,7 +3,7 @@
 One post a day on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
 The scheduled task's prompt wins where it differs from this file. `MANUAL.md` has the full style guide; this file has what a run needs.
 
-**Budget for a run:** one post, about 45 minutes, at most 15 web searches or page reads, 4 looks at a picture sheet, 45 tool calls. Never post twice to catch up.
+**Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads, 4 looks at a picture sheet, 45 tool calls. Never post twice to catch up.
 
 ## 1. What to make today (America/Chicago)
 | Day | Post | Series value |
@@ -17,13 +17,20 @@ The scheduled task's prompt wins where it differs from this file. `MANUAL.md` ha
 All of them go out at **6:00 PM Central**. If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
 Big news jumps the queue: swap it with the day's post. On a slow day make a Plate. Weak news is worse than an old story.
 
-## 2. Get ready (about 3 minutes)
+## 2. Look first (2 minutes)
 ```
-bash studio/setup.sh          # ends with READY
-cat studio/log/posts.json | tail -40 ; cat studio/LEARNINGS.md
+cat studio/log/posts.json | tail -60 ; cat studio/LEARNINGS.md
 ```
-Look at the last posts: no topic from the last 60 days, and not the same opening pattern, colours or object as yesterday.
-Check that yesterday's post went out (`getScheduledPosts`, status `PUBLISHED`) and write the real status in the log.
+Then read what is really scheduled and published (`getScheduledPosts` from three days ago to eight days ahead, plus Buffer if it's there) and put the real status in the log. `PUBLISHED` with a warning usually means the first comment is missing.
+
+**What this run does, one build at most:**
+1. **Today has nothing scheduled or published.** If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
+2. **Today is covered.** Work ahead: make the next Plate or Pictures post in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. Never build a Dispatch or a Tape ahead of its day.
+3. **Everything evergreen in the coming seven days exists.** Update the log and stop. That is a good day.
+
+A post that failed: if the message is about Metricool's monthly limit and Buffer is connected, schedule it in Buffer for the next free 6 PM slot. If Buffer isn't connected, tell the owner that's the one thing missing. Otherwise read the message and fix the cause once.
+
+If there is something to build: `bash studio/setup.sh` (ends with READY, about 3 minutes). No topic from the last 60 days, and not the same opening pattern, colours or object as the post before.
 
 ## 3. Choose the story
 Score 0 to 2 on each: a map is the story / a number people can feel / it sounds wrong until you see it / you can name the friend who needs it / two sources, one official / nobody has posted this angle. **Make it at 9 or more of 12.** `BANK.md` has ideas that already score well.
@@ -73,6 +80,8 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 Any scene can also take `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
 **Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Make a new one from a public-domain photo with `src/cutout.py` (section 9).
 **Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. Open on a picture that already moves. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"). Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
+
+Put the words of the post in the plan too: `post` {day, time, type, caption, comment, facts, recheck}. `facts` lists every claim with its source.
 
 `cover`: {"scene": index of a hero or map scene, "head": [two short rows], "set": {"cut": ..., "bg": ...}}. Six words or fewer.
 

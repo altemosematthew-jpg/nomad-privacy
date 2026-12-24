@@ -1,0 +1,350 @@
+{
+ "id": "2026-12-28-plate",
+ "series": "plate",
+ "tape": "ETHIOPIA   132 MILLION PEOPLE   0 MILES OF COAST   ▼",
+ "sounds": {
+  "Eritrea": "ˌɛɹɪtɹˈiə"
+ },
+ "scenes": [
+  {
+   "say": [
+    "A **hundred** and thirty *million* people… and **no** coast."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     41.5,
+     8.2,
+     31
+    ],
+    [
+     40.6,
+     8.8,
+     40
+    ]
+   ],
+   "fill": [
+    "Ethiopia"
+   ],
+   "head": [
+    "130@hundred MILLION PEOPLE",
+    "NO COAST*"
+   ],
+   "marks": [
+    {
+     "at": [
+      39.6,
+      9.0
+     ],
+     "name": "Ethiopia",
+     "say": 0,
+     "dy": 10
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ethiopia *had* one… until nineteen **ninety-three**.",
+    "Then *Eritrea* became its own country, and took the **whole** shoreline."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     40.4,
+     10.2,
+     44
+    ],
+    [
+     40.6,
+     14.6,
+     92
+    ]
+   ],
+   "go": "then",
+   "fill": [
+    "Ethiopia",
+    "Eritrea"
+   ],
+   "then": {
+    "say": "eritrea",
+    "fill": [
+     "Ethiopia",
+     [
+      "Eritrea",
+      "gold"
+     ]
+    ]
+   },
+   "heads": [
+    [
+     "IT@ethiopia HAD ONE",
+     "UNTIL 1993@ninety*"
+    ],
+    [
+     "ERITREA TOOK",
+     "THE WHOLE SHORELINE*"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      43.12,
+      12.7
+     ],
+     [
+      42.5,
+      13.25
+     ],
+     [
+      41.7,
+      14.0
+     ],
+     [
+      41.18,
+      14.66
+     ],
+     [
+      40.2,
+      15.05
+     ],
+     [
+      39.83,
+      15.35
+     ],
+     [
+      39.4,
+      15.8
+     ],
+     [
+      39.15,
+      16.7
+     ],
+     [
+      38.9,
+      17.5
+     ],
+     [
+      38.6,
+      18.0
+     ]
+    ],
+    "say": "whole",
+    "text": "715 MILES OF COAST",
+    "w": 50
+   },
+   "marks": [
+    {
+     "at": [
+      41.9,
+      15.9
+     ],
+     "name": "Red Sea",
+     "say": 0.4,
+     "dy": 10
+    }
+   ]
+  },
+  {
+   "say": [
+    "So almost **nine** in ten tons of its cargo go through *one* neighbor: **Djibouti**."
+   ],
+   "kind": "count",
+   "bg": "green",
+   "n": 10,
+   "unit": "ship",
+   "from": "so",
+   "to": "ten",
+   "leave": "one",
+   "stay": 9,
+   "head": [
+    "NINE IN TEN TONS",
+    "GO THROUGH DJIBOUTI*"
+   ],
+   "credit": "15.3 of 17.6 million tons, 2025/26"
+  },
+  {
+   "say": [
+    "At its *closest*, the sea is less than **forty** miles away."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     41.6,
+     12.6,
+     150
+    ],
+    [
+     42.2,
+     12.95,
+     330
+    ]
+   ],
+   "fill": [
+    [
+     "Ethiopia",
+     "rose"
+    ]
+   ],
+   "head": [
+    "THE SEA IS LESS",
+    "THAN 40@forty* MILES AWAY"
+   ],
+   "route": {
+    "pts": [
+     [
+      42.13,
+      12.77
+     ],
+     [
+      42.27,
+      12.99
+     ],
+     [
+      42.41,
+      13.22
+     ]
+    ],
+    "say": "less",
+    "to": "miles",
+    "text": "35 MILES",
+    "w": 70
+   },
+   "marks": [
+    {
+     "at": [
+      42.75,
+      13.55
+     ],
+     "name": "Red Sea",
+     "say": "sea",
+     "dy": 0
+    },
+    {
+     "at": [
+      41.75,
+      12.45
+     ],
+     "name": "Ethiopia",
+     "say": 0.2,
+     "dy": 0
+    },
+    {
+     "at": [
+      42.05,
+      13.22
+     ],
+     "name": "Eritrea",
+     "say": 0.4,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "say": [
+    "In *October*, its prime minister promised parliament… “an **outlet** to the **sea**.”"
+   ],
+   "kind": "quote",
+   "bg": "blush",
+   "who": "Abiy Ahmed, Oct 5",
+   "heads": [
+    [
+     "IN OCTOBER, ITS",
+     "PRIME MINISTER",
+     "PROMISED PARLIAMENT"
+    ],
+    [
+     "“AN",
+     "OUTLET TO",
+     "THE SEA”"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "And the country with no coast… is already training a **navy**."
+   ],
+   "kind": "hero",
+   "bg": "blue",
+   "cut": "ship",
+   "hit": "navy",
+   "heads": [
+    [
+     "THE COUNTRY WITH",
+     "NO COAST*"
+    ],
+    [
+     "IS TRAINING",
+     "A NAVY*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who lives five minutes from the **beach**."
+   ],
+   "kind": "hero",
+   "bg": "turq",
+   "cut": "coin",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "FIVE MINUTES",
+    "FROM THE BEACH*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 5,
+  "head": [
+   "130 MILLION PEOPLE",
+   "NO COAST*"
+  ]
+ },
+ "post": {
+  "day": "2026-12-28",
+  "time": "18:00",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "Ethiopia has 132 million people and no coast. It had one until 1993, when Eritrea became independent and took all 715 miles of it.\n\nNow 15.3 million of the 17.6 million tons Ethiopia ships in and out go through one neighbor, Djibouti. At the closest point, the Red Sea is about 35 miles from the border.\n\nOn October 5, Prime Minister Abiy Ahmed told parliament his government will work to give Ethiopia \"an outlet to the sea.\" Its neighbors say the sea is for the countries on its shores to manage. That same month, Ethiopia's navy said its first group of sailors had started training.\n\nSend this to someone who lives five minutes from the beach.\n\nSources: World Bank, Addis Standard, Al Jazeera, Durham University. Cargo is for the 2025/26 fiscal year. Distance measured on Natural Earth maps. Relief: NOAA. Ship: file photo, Wikimedia Commons. Narrated by an AI voice.\n\n#ethiopia #eritrea #redsea #geography #geopolitics",
+  "comment": "The navy's new headquarters is in Addis Ababa, about 310 miles from the nearest sea.",
+  "video": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/07b314518a47fe14c7e28442458451cca17722c3/24/2026-12-28-plate.mp4",
+  "cover": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/07b314518a47fe14c7e28442458451cca17722c3/24/2026-12-28-plate-cover.jpg",
+  "facts": [
+   [
+    "132 million people, 2024, the most of any landlocked country",
+    "World Bank, quoted by riotimesonline.com, Oct 15, 2026"
+   ],
+   [
+    "Lost its coast in 1993 when Eritrea became independent",
+    "aljazeera.com, Oct 5, 2026"
+   ],
+   [
+    "15.34 of 17.57 million tons went through Djibouti in 2025/26",
+    "Addis Standard on allafrica.com, Nov 25, 2026"
+   ],
+   [
+    "The border runs about 60 km from the coast; measured at 57 km (35 miles) at the closest",
+    "Durham University boundary bulletin; Natural Earth 1:50m"
+   ],
+   [
+    "Abiy, in parliament: 'an outlet to the sea'",
+    "aljazeera.com, Oct 5, 2026"
+   ],
+   [
+    "The navy's first group of trainees has started training",
+    "Addis Standard on allafrica.com, Oct 16, 2026"
+   ],
+   [
+    "Navy headquarters opened in Addis Ababa on Sept 6, 2025",
+    "adiss-strategies.org"
+   ],
+   [
+    "Eritrea's mainland coast is 1,151 km, 715 miles",
+    "Wikipedia, Geography of Eritrea"
+   ]
+  ],
+  "recheck": "Ethiopia and Eritrea have been fighting along this border since November 2026 (Critical Threats Project, quoted by mmegi.bw on Dec 21). Before scheduling, read two fresh reports. If war has been declared or Assab has changed hands, hold this reel and make another Plate. If the fighting continues, add one neutral sentence to the caption with both sources."
+ }
+}

@@ -69,5 +69,18 @@
   "poster": "metricool",
   "post_id": 484331192,
   "status": "PENDING"
+ },
+ {
+  "id": "2026-12-28-plate",
+  "date": "2026-12-28",
+  "time": "6:00 PM",
+  "series": "plate",
+  "title": "No coast",
+  "first_line": "A hundred and thirty million people and no coast.",
+  "bg": "blue",
+  "object": "map, ship",
+  "topic": "Ethiopia, Eritrea, Red Sea",
+  "status": "READY",
+  "plan": "stories/2026-12-28-plate.json"
  }
 ]
