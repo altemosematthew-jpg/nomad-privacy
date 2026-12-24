@@ -210,7 +210,7 @@
     "say": "less",
     "to": "miles",
     "text": "35 MILES",
-    "w": 70
+    "w": 60
    },
    "marks": [
     {
@@ -287,12 +287,14 @@
    ],
    "kind": "hero",
    "bg": "turq",
-   "cut": "coin",
+   "cut": "beachball",
    "head": [
     "SEND THIS TO SOMEONE",
     "FIVE MINUTES",
     "FROM THE BEACH*"
-   ]
+   ],
+   "w": 640,
+   "rot": -0.12
   }
  ],
  "cover": {

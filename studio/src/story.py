@@ -279,6 +279,11 @@ class Land:
 def boxof(keys,cy,m=.06):
     x0=min(k[0]-W/2/k[2] for k in keys); x1=max(k[0]+W/2/k[2] for k in keys); y0=min(merc(k[1])-(H-cy)/k[2] for k in keys); y1=max(merc(k[1])+cy/k[2] for k in keys); a,b_=(x1-x0)*m,(y1-y0)*m; return (x0-a,float(inv_merc(y0-b_)),x1+a,float(inv_merc(y1+b_)))
 def holds(tx,cam): x0=cam.x-cam.cx/cam.s; y1=cam.y+cam.cy/cam.s; return x0>=tx.x0 and x0+W/cam.s<=tx.x0+tx.w/tx.S and y1<=tx.y1 and y1-H/cam.s>=tx.y1-tx.h/tx.S
+def ruler(c,P,L,tx,w,t):
+    """A piece of tape with its own words: centred once on a short stretch, repeated along a long one."""
+    adv=lambda z: sum(width(ch,z*.60,"semi",0)+z*.60*.05 for ch in tx); w=min(w,w*(L*.80)/max(1.,adv(w))) if adv(w)>L*.80 else w; n=adv(w)
+    if L>2.6*n: tape(c,P,w,txt=tx+"   ",off=-t*30,t=t)
+    else: tape(c,P,w,txt=tx+" "*60,off=(L-n)/2,t=t)
 def gate(c,x,y,ang,L=330):
     for dx,dy,sh in ((12,20,1),(0,0,0)):
         c.save(); c.translate(x+dx,y+dy); c.rotate(ang); c.rectangle(-46,-19,L+46,38)
@@ -318,7 +323,9 @@ def map_(x):
         if Rt:
             C=curve([cam.pt(*q) for q in Rt["pts"]]); n=max(4,int(len(C)*ease(ramp(t,r0,r1))))
             if t>r0:
-                x.tape(c,C[:n],Rt.get("w",54),off=-t*150 if "text" not in Rt else -t*40,t=t,**({"txt":Rt["text"]+"   "} if "text" in Rt else {}))
+                
+                if "text" in Rt: ruler(c,C[:n],len(C)*7.,Rt["text"],Rt.get("w",54),t)
+                else: x.tape(c,C[:n],Rt.get("w",54),off=-t*150,t=t)
                 if rs:
                     s=(t*150)%205; LL=n*7.
                     while s<LL-20: i=int(s/7); e=C[min(n-1,i+4)]-C[max(0,i-4)]; k=min(1,(LL-s)/90,s/60+.2); rs.put(c,C[i][0],C[i][1],math.atan2(e[1],e[0])*(1 if abs(math.atan2(e[1],e[0]))<1.6 else 0)*.6,max(.05,k)); s+=205
