@@ -27,6 +27,7 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - The ten biggest companies on earth, and where they are. Closing values with the date.
 - Seven places the internet runs through. Undersea cable landings, TeleGeography.
 - Who owns the most of the U.S. stock market's weight: the seven biggest companies' share. S&P Dow Jones.
+- 2026 in seven prices (it was the calendar's idea for Dec 31, which went to the U.S. debt post). Needs the year's final closes, so build it on Dec 31 or later from two year-end market wrap-ups.
 ## The Tape: shapes that work
 - One vote, one speech or one filing, and the price beside it.
 - The gap between the headline and the price: bad news, and it rose anyway.
