@@ -349,7 +349,7 @@ class Story:
         for p in s.P:
             if p["kind"] not in KIND: raise SystemExit(f"no scene kind called {p['kind']}. Kinds: {', '.join(KIND)}")
             if p.get("bg","violet") not in PAL: raise SystemExit(f"no colour called {p['bg']}. Colours: {', '.join(PAL)}")
-        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; g=s.J.get("sign",True); s.sign=None
+        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; g=s.J.get("sign",False); s.sign=None
         if g is not False and os.path.exists(A+"cut/logo.png"):   # the mark, stuck on near the end
             g=g if isinstance(g,dict) else {}; x=s.C[-1]; s.sign=(Cut("logo",g.get("w",196),edge=0,con=1.),g.get("x",884),g.get("y",x.bot+150),x.t0+min(1.1,.42*x.n)); x.ev(s.sign[3],"pop",.3)
     def draw(s,c,t):
@@ -359,7 +359,7 @@ class Story:
         finish(c)
 def cover(St,out_):
     """The picture on the grid: the opening object, with a shorter headline. Everything sits inside the 3:4 crop."""
-    z=St.J["cover"]; k=z.get("scene",0); x=St.C[k]; s=cairo.ImageSurface(cairo.FORMAT_RGB24,1080,1920); c=cairo.Context(s); x.words=[(w,0) for w,_ in x.words]; x.p={**x.p,**z.get("set",{}),"kind":"hero"}; x.p.pop("heads",None); x.p.pop("strips",None); x.p.pop("labels",None); x.p.pop("hit",None); L=[]
+    z=St.J["cover"]; k=z.get("scene",0); x=St.C[k]; s=cairo.ImageSurface(cairo.FORMAT_RGB24,1080,1920); c=cairo.Context(s); x.words=[(w,0) for w,_ in x.words]; x.p={**x.p,**z.get("set",{}),"kind":"hero"}; x.bg=x.p.get("bg","violet"); x.base,x.dot,x.ink,x.hot=PAL[x.bg]; x.p.pop("heads",None); x.p.pop("strips",None); x.p.pop("labels",None); x.p.pop("hit",None); L=[]
     for r in z["head"]: L.append([(tk.rstrip("*").replace("_"," ").replace("'","’"),0)+((x.hot,) if tk.endswith("*") else ()) for tk in r.split()])
     f=1.
     while 1:

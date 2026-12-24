@@ -78,8 +78,8 @@
   "series": "plate",
   "title": "No coast",
   "first_line": "A hundred and thirty million people and no coast.",
-  "bg": "blue",
-  "object": "map, ship",
+  "bg": "blush",
+  "object": "Ethiopia cut-out",
   "topic": "Ethiopia, Eritrea, Red Sea",
   "status": "READY",
   "plan": "stories/2026-12-28-plate.json"

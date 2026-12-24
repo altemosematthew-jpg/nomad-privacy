@@ -305,7 +305,8 @@
   ],
   "set": {
    "cut": "ethiopia",
-   "w": 900
+   "w": 900,
+   "bg": "blush"
   }
  }
 }
