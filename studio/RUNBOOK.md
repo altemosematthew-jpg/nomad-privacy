@@ -120,9 +120,16 @@ The shell can't open most sites. In the cloud browser open the picture's own add
 ## 10. Finish
 1. Add an entry to `studio/log/posts.json` (id, date, series, title, first line, colours, object, sources, post id, status) and copy the plan to `studio/stories/`.
 2. Commit to `gilded-ticker` and push. Never commit `models/`, `cache/` or `work/`.
-3. Notify the owner in one or two plain sentences: what goes out and when, or what went wrong and the one thing he can do.
+3. Bring his calendar sheet up to date. Two calls to the Claude Docs connector; if they fail, skip it, a post never waits for it:
+```
+every call:  ref {"object":"node","id":"3bafdff4-0a5b"}  container {"kind":"project","id":"83f6cc0f-f25d-4b1c-98a2-6efb1e2b79aa"}  engine "workbook"
+read    payload {"kind":"readCells","sheet":"Calendar","range":"A2:N12"}      gives "revision" and the rows; pick the rows around today
+update  payload {"kind":"applyEdits","base":<revision>,"edits":[{"kind":"writeCells","sheet":"Calendar","topLeft":"E4","rows":[["Posted"]]}]}
+```
+   Find a row by the date in column A (row 4 is December 25, one row a day). Write only what changed: B the real title ("Plate 3: 130 million people, no coast"), C the series (Plates, Dispatch, The Tape, Pictures), D "With voice" or "Pictures", E "Ready to post" once scheduled and "Posted" once it's live, I the length in seconds. Never touch O to Q, they are formulas. After row 41, add a row and copy O to Q down with `{"kind":"copyCells","sheet":"Calendar","range":"O41:Q41","toSheet":"Calendar","toTopLeft":"O42"}`.
+4. Notify the owner in one or two plain sentences: what goes out and when, or what went wrong and the one thing he can do.
 
-**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves). Compare opening lines, series and hours. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
+**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, series and hours. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
 **On the 1st:** tell the owner he can delete last month's media branch on GitHub (deleting isn't possible from here).
 
 ## If something breaks
