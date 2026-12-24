@@ -25,7 +25,7 @@ Then read what is really scheduled and published (`getScheduledPosts` from three
 
 **What this run does, one build at most:**
 1. **Today has nothing scheduled or published.** If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
-2. **Today is covered.** Work ahead: make the next Plate or Pictures post in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. Never build a Dispatch or a Tape ahead of its day.
+2. **Today is covered.** Work ahead: make the next Plate or Pictures post in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. If Metricool's month is already full and that day is still in this month, put the files on the media branch and log it as `READY` instead. Never build a Dispatch or a Tape ahead of its day.
 3. **Everything evergreen in the coming seven days exists.** Update the log and stop. That is a good day.
 
 A post that failed: if the message is about Metricool's monthly limit and Buffer is connected, schedule it in Buffer for the next free 6 PM slot. If Buffer isn't connected, tell the owner that's the one thing missing. Otherwise read the message and fix the cause once.
