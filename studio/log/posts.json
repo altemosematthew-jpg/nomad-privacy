@@ -83,5 +83,27 @@
   "topic": "Ethiopia, Eritrea, Red Sea",
   "status": "READY",
   "plan": "stories/2026-12-28-plate.json"
+ },
+ {
+  "id": "2026-12-31-pictures",
+  "date": "2026-12-31",
+  "time": "6:00 PM",
+  "series": "pictures",
+  "title": "Isn't China",
+  "first_line": "America's biggest foreign lender isn't China",
+  "bg": "green",
+  "object": "pig",
+  "topic": "foreign holders of U.S. debt: Japan, UK, China",
+  "sources": [
+   "U.S. Treasury TIC Table 5 (end of October 2026)",
+   "Reuters, Dec 15, 2026",
+   "govspending.org (Treasury TIC and Debt to the Penny)",
+   "IBTimes UK, Dec 19, 2026 (national debt)"
+  ],
+  "poster": "metricool",
+  "post_id": 484858120,
+  "status": "PENDING",
+  "plan": "stories/2026-12-31-pictures.json",
+  "note": "Built ahead on Dec 24. On Dec 24 Metricool listed 22 posts published in December (20 by Dec 10, two on Dec 24), already past the free plan's 20, and both of that day's posts still went out. If a post fails with the account-limit message, Buffer is the fix."
  }
 ]

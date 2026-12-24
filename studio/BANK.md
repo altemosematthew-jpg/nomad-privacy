@@ -20,7 +20,7 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - "This country is completely inside another country." Lesotho, which sells its neighbor water.
 ## Pictures (6 to 9 slides)
 - Who holds the most gold. World Gold Council, latest quarter.
-- Who America owes money to. U.S. Treasury, latest month.
+- ~~Who America owes money to. U.S. Treasury, latest month.~~ Scheduled for Dec 31, 2026.
 - The eight busiest container ports. Lloyd's List.
 - Countries that live on one export. UN Comtrade or the World Bank.
 - Who grows the world's coffee, or cocoa. USDA.

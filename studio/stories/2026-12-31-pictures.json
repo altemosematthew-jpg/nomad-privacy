@@ -1,0 +1,316 @@
+{
+ "id": "2026-12-31-pictures",
+ "series": "pictures",
+ "tape": "U.S. DEBT HELD ABROAD ▲ $9.3 TRILLION ▲ OCTOBER 2026",
+ "cover": {
+  "bg": "green",
+  "head": [
+   "AMERICA'S BIGGEST",
+   "FOREIGN LENDER",
+   "ISN'T_CHINA*"
+  ],
+  "cut": "pig",
+  "foot": "Swipe. China isn't even second."
+ },
+ "slides": [
+  {
+   "n": 1,
+   "bg": "lilac",
+   "name": "Japan",
+   "big": "$1.09",
+   "unit": [
+    "TRILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "The biggest holder outside America.",
+    "Down $106 billion in a year."
+   ],
+   "cut": "japan",
+   "w": 640
+  },
+  {
+   "n": 2,
+   "bg": "turq",
+   "name": "United Kingdom",
+   "big": "$945",
+   "unit": [
+    "BILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "$386 billion ahead of China.",
+    "Up $69 billion in a year."
+   ],
+   "cut": "united-kingdom",
+   "w": 340
+  },
+  {
+   "n": 3,
+   "bg": "red",
+   "name": "Mainland China",
+   "big": "$559",
+   "unit": [
+    "BILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "Lower for five months in a row.",
+    "Down $129 billion in a year."
+   ],
+   "cut": "china",
+   "w": 760
+  },
+  {
+   "n": 4,
+   "bg": "sea",
+   "name": "Belgium",
+   "big": "$503",
+   "unit": [
+    "BILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "A financial hub. Owners can live elsewhere.",
+    "Up $38 billion in a year."
+   ],
+   "map": {
+    "view": [
+     4.6,
+     50.6,
+     120
+    ],
+    "fill": [
+     "Belgium"
+    ],
+    "marks": [
+     {
+      "at": [
+       5.6,
+       52.3
+      ],
+      "name": "Netherlands",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       7.9,
+       50.9
+      ],
+      "name": "Germany",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       3.0,
+       49.4
+      ],
+      "name": "France",
+      "dot": false,
+      "dy": 0
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "bg": "blue",
+   "name": "Cayman Islands",
+   "big": "$490",
+   "unit": [
+    "BILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "Just $68 billion behind China.",
+    "Up $72 billion in a year."
+   ],
+   "map": {
+    "view": [
+     -80.6,
+     20.4,
+     62
+    ],
+    "fill": [
+     "Cayman Is."
+    ],
+    "marks": [
+     {
+      "at": [
+       -81.25,
+       19.32
+      ],
+      "name": "Cayman Islands"
+     },
+     {
+      "at": [
+       -79.0,
+       21.9
+      ],
+      "name": "Cuba",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       -77.3,
+       18.15
+      ],
+      "name": "Jamaica",
+      "dot": false,
+      "dy": 58
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "bg": "violet",
+   "name": "Luxembourg",
+   "big": "$461",
+   "unit": [
+    "BILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "More than its neighbor France holds.",
+    "Up $42 billion in a year."
+   ],
+   "map": {
+    "view": [
+     6.1,
+     49.8,
+     240
+    ],
+    "fill": [
+     "Luxembourg"
+    ],
+    "marks": [
+     {
+      "at": [
+       5.2,
+       50.3
+      ],
+      "name": "Belgium",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       7.0,
+       49.95
+      ],
+      "name": "Germany",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       5.5,
+       49.2
+      ],
+      "name": "France",
+      "dot": false,
+      "dy": 0
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "bg": "mint",
+   "name": "Canada",
+   "big": "$430",
+   "unit": [
+    "BILLION",
+    "OF U.S. DEBT"
+   ],
+   "when": "End of October 2026",
+   "facts": [
+    "The only one that borders America.",
+    "Up $11 billion in a year."
+   ],
+   "cut": "canada",
+   "w": 760
+  }
+ ],
+ "end": {
+  "bg": "night",
+  "head": [
+   "MOST OF AMERICA'S",
+   "DEBT IS OWED",
+   "AT_HOME*"
+  ],
+  "foot": "Save it for the next “China owns America” debate.",
+  "source": "Source: U.S. Treasury. Holdings: end of October 2026. National debt: December 2026."
+ },
+ "post": {
+  "day": "2026-12-31",
+  "time": "18:00",
+  "type": "post",
+  "ai_label": false,
+  "caption": "Japan, not China, is the biggest foreign holder of U.S. government debt. China is third.\n\nAt the end of October 2026, holders in Japan had $1.094 trillion of U.S. Treasury securities. The United Kingdom had $944.9 billion and mainland China $558.7 billion, down $129 billion in a year. Then come Belgium ($503.4 billion), the Cayman Islands ($490.4 billion), Luxembourg ($460.7 billion) and Canada ($429.9 billion).\n\nOne caution from the Treasury itself: the list shows where the bonds are kept, not always who owns them. Bonds held in financial centers like Belgium, Luxembourg and the Caymans can belong to investors somewhere else.\n\nAll foreign holders together had $9.326 trillion. The national debt was about $40.9 trillion in mid-December, so less than a quarter of it is owed abroad. The rest is owed at home: to American investors, the Federal Reserve and the government's own trust funds.\n\nSave this for the next time someone says China owns America.\n\nSources: U.S. Treasury, Major Foreign Holders of Treasury Securities (TIC Table 5), holdings at the end of October 2026; Reuters, Dec. 15, 2026. National debt: U.S. Treasury figures for Dec. 16 and Dec. 22, 2026. Maps: Natural Earth and NOAA relief. Not financial advice.\n\n#nationaldebt #japan #china #treasurybonds #geopolitics",
+  "comment": "Mainland China's $558.7 billion works out to about 1.4% of the $40.9 trillion national debt.",
+  "facts": [
+   {
+    "claim": "Holdings of U.S. Treasury securities at the end of October 2026, billions of dollars: Japan 1,094.0 (largest foreign holder), United Kingdom 944.9 (second), China, Mainland 558.7 (third), Belgium 503.4, Cayman Islands 490.4, Luxembourg 460.7, Canada 429.9, France 363.3; all foreign holders 9,326.0",
+    "sources": [
+     "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+     "https://govspending.org/who-owns-the-debt/",
+     "https://whtc.com/2026/12/15/foreign-us-treasury-holdings-rise-in-october-china-cuts-exposure-further-data-show/ (Japan, UK, China and the total)"
+    ]
+   },
+   {
+    "claim": "Change since the end of October 2025: Japan -106.0 (from 1,200.0), UK +69.4 (875.5), China -129.0 (687.7), Belgium +37.9 (465.5), Cayman Islands +71.9 (418.5), Luxembourg +42.2 (418.5), Canada +10.9 (419.0)",
+    "sources": [
+     "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+     "https://govspending.org/who-owns-the-debt/"
+    ]
+   },
+   {
+    "claim": "China's holdings fell for a fifth month in a row in October (659.3 in May, then 633.4, 618.0, 590.7, 563.9, 558.7)",
+    "sources": [
+     "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+     "https://whtc.com/2026/12/15/foreign-us-treasury-holdings-rise-in-october-china-cuts-exposure-further-data-show/"
+    ]
+   },
+   {
+    "claim": "Treasury's caution: the data come mainly from U.S.-based custodians and broker-dealers, and securities in overseas custody accounts may not be attributed to their actual owners; holdings listed under financial centers such as Belgium, Luxembourg and the Cayman Islands can belong to investors elsewhere",
+    "sources": [
+     "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html (notes)",
+     "https://govspending.org/who-owns-the-debt/"
+    ]
+   },
+   {
+    "claim": "Total national debt: $40.86 trillion on Dec 16, 2026 ($33.09 trillion held by the public, $7.77 trillion in federal accounts); $33.06 trillion + $7.81 trillion on Dec 22, 2026; it first passed $40 trillion on Aug 19, 2026. Foreign share: 9.326 / 40.86 = 22.8%. Mainland China: 558.7 / 40,860 = 1.37%. The rest is held by domestic investors, the Federal Reserve and federal trust funds",
+    "sources": [
+     "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+     "https://govspending.org/who-owns-the-debt/",
+     "https://www.opb.org/article/2026/08/19/the-u-s-debt-tops-a-record-shattering-dollar40-trillion/"
+    ]
+   }
+  ],
+  "recheck": "These are end-of-October holdings, the latest until Treasury's next TIC release in mid-January 2027. Nothing changes them before Dec 31. If this post is ever moved past that release, open TIC Table 5 again and redo the numbers.",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-1.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-2.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-3.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-4.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-5.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-6.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-7.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-8.jpg",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8dd8f084293447c14aa64ba834cb30b63d9e98b9/24/2026-12-31-pictures-9.jpg"
+  ],
+  "poster": "metricool",
+  "post_id": 484858120
+ }
+}
