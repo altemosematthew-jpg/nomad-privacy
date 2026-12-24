@@ -9,7 +9,7 @@ def sticker(f,k=.90,n=1080,edge=15.,S=2160,dx=0,dy=0,rot=0.,col="#FFF6E3"):
     A=np.clip(cv2.warpAffine(a,M,(S,S),flags=cv2.INTER_LINEAR),0,1); al=A[...,3]; q=cv2.distanceTransform((al<.5).astype(np.uint8),cv2.DIST_L2,5); e=np.clip(edge*S/n+.5-q,0,1); e=cv2.GaussianBlur(e,(0,0),2.2); e=np.maximum(np.clip((e-.5)*3+.5,0,1),al); o=np.zeros_like(A); ec=np.array(hx(col)[::-1],np.float32); o[...,:3]=ec*(e*(1-al))[...,None]+A[...,:3]; o[...,3]=e; return cv2.resize(o,(n,n),interpolation=cv2.INTER_AREA)
 def over(base,st,off=(14,24),blur=20,sh=.44,col=(.16,.0,.12)):
     n=base.shape[0]; o=base.astype(np.float32)/255; e=st[...,3]; M=np.float32([[1,0,off[0]],[0,1,off[1]]]); s=cv2.warpAffine(e,M,(base.shape[1],n)); s=(cv2.GaussianBlur(s,(0,0),blur)*.72+cv2.GaussianBlur(s,(0,0),blur*.3)*.28)*sh; o=o*(1-s[...,None])+np.array(col[::-1],np.float32)*s[...,None]*.5; o=o*(1-e[...,None])+st[...,:3]; return (o*255+.5).clip(0,255).astype(np.uint8)
-def straight(st): a=st[...,3:]; return (np.dstack([np.where(a>0,st[...,:3]/np.maximum(a,1e-4),0),a])*255+.5).clip(0,255).astype(np.uint8)
+def straight(st): a=st[...,3:]; c=np.array(hx('#FFF6E3')[::-1],np.float32); return (np.dstack([np.where(a>.004,st[...,:3]/np.maximum(a,1e-4),c),a])*255+.5).clip(0,255).astype(np.uint8)   # paper colour under the clear parts, so no app draws a dark fringe
 def crop(im,p=4): y,x=np.where(im[...,3]>8); return im[max(y.min()-p,0):y.max()+p,max(x.min()-p,0):x.max()+p]
 if __name__=="__main__":
     q=sys.argv[1]
