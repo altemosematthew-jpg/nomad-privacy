@@ -1,0 +1,305 @@
+{
+ "id": "example-plate",
+ "series": "plate",
+ "tape": "ETHIOPIA   132 MILLION PEOPLE   0 MILES OF COAST   ▼",
+ "sounds": {
+  "Eritrea": "ˌɛɹɪtɹˈiə"
+ },
+ "scenes": [
+  {
+   "say": [
+    "A **hundred** and thirty *million* people… and **no** coast."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     41.5,
+     8.2,
+     31
+    ],
+    [
+     40.6,
+     8.8,
+     40
+    ]
+   ],
+   "fill": [
+    "Ethiopia"
+   ],
+   "head": [
+    "130@hundred MILLION PEOPLE",
+    "NO COAST*"
+   ],
+   "marks": [
+    {
+     "at": [
+      39.6,
+      9.0
+     ],
+     "name": "Ethiopia",
+     "say": 0,
+     "dy": 10
+    }
+   ]
+  },
+  {
+   "say": [
+    "Ethiopia *had* one… until nineteen **ninety-three**.",
+    "Then *Eritrea* became its own country, and took the **whole** shoreline."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     40.4,
+     10.2,
+     44
+    ],
+    [
+     40.6,
+     14.6,
+     92
+    ]
+   ],
+   "go": "then",
+   "fill": [
+    "Ethiopia",
+    "Eritrea"
+   ],
+   "then": {
+    "say": "eritrea",
+    "fill": [
+     "Ethiopia",
+     [
+      "Eritrea",
+      "gold"
+     ]
+    ]
+   },
+   "heads": [
+    [
+     "IT@ethiopia HAD ONE",
+     "UNTIL 1993@ninety*"
+    ],
+    [
+     "ERITREA TOOK",
+     "THE WHOLE SHORELINE*"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      43.12,
+      12.7
+     ],
+     [
+      42.5,
+      13.25
+     ],
+     [
+      41.7,
+      14.0
+     ],
+     [
+      41.18,
+      14.66
+     ],
+     [
+      40.2,
+      15.05
+     ],
+     [
+      39.83,
+      15.35
+     ],
+     [
+      39.4,
+      15.8
+     ],
+     [
+      39.15,
+      16.7
+     ],
+     [
+      38.9,
+      17.5
+     ],
+     [
+      38.6,
+      18.0
+     ]
+    ],
+    "say": "whole",
+    "text": "715 MILES OF COAST",
+    "w": 50
+   },
+   "marks": [
+    {
+     "at": [
+      41.9,
+      15.9
+     ],
+     "name": "Red Sea",
+     "say": 0.4,
+     "dy": 10
+    }
+   ]
+  },
+  {
+   "say": [
+    "So almost **nine** in ten tons of its cargo go through *one* neighbor: **Djibouti**."
+   ],
+   "kind": "count",
+   "bg": "green",
+   "n": 10,
+   "unit": "ship",
+   "from": "so",
+   "to": "ten",
+   "leave": "one",
+   "stay": 9,
+   "head": [
+    "NINE IN TEN TONS",
+    "GO THROUGH DJIBOUTI*"
+   ],
+   "credit": "15.3 of 17.6 million tons, 2025/26"
+  },
+  {
+   "say": [
+    "At its *closest*, the sea is less than **forty** miles away."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     41.6,
+     12.6,
+     150
+    ],
+    [
+     42.2,
+     12.95,
+     330
+    ]
+   ],
+   "fill": [
+    [
+     "Ethiopia",
+     "rose"
+    ]
+   ],
+   "head": [
+    "THE SEA IS LESS",
+    "THAN 40@forty* MILES AWAY"
+   ],
+   "route": {
+    "pts": [
+     [
+      42.13,
+      12.77
+     ],
+     [
+      42.27,
+      12.99
+     ],
+     [
+      42.41,
+      13.22
+     ]
+    ],
+    "say": "less",
+    "to": "miles",
+    "text": "35 MILES",
+    "w": 70
+   },
+   "marks": [
+    {
+     "at": [
+      42.75,
+      13.55
+     ],
+     "name": "Red Sea",
+     "say": "sea",
+     "dy": 0
+    },
+    {
+     "at": [
+      41.75,
+      12.45
+     ],
+     "name": "Ethiopia",
+     "say": 0.2,
+     "dy": 0
+    },
+    {
+     "at": [
+      42.05,
+      13.22
+     ],
+     "name": "Eritrea",
+     "say": 0.4,
+     "dy": -40
+    }
+   ]
+  },
+  {
+   "say": [
+    "In *October*, its prime minister promised parliament… “an **outlet** to the **sea**.”"
+   ],
+   "kind": "quote",
+   "bg": "blush",
+   "who": "Abiy Ahmed, Oct 5",
+   "heads": [
+    [
+     "IN OCTOBER, ITS",
+     "PRIME MINISTER",
+     "PROMISED PARLIAMENT"
+    ],
+    [
+     "“AN",
+     "OUTLET TO",
+     "THE SEA”"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "And the country with no coast… is already training a **navy**."
+   ],
+   "kind": "hero",
+   "bg": "blue",
+   "cut": "ship",
+   "hit": "navy",
+   "heads": [
+    [
+     "THE COUNTRY WITH",
+     "NO COAST*"
+    ],
+    [
+     "IS TRAINING",
+     "A NAVY*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who lives five minutes from the **beach**."
+   ],
+   "kind": "hero",
+   "bg": "turq",
+   "cut": "coin",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "FIVE MINUTES",
+    "FROM THE BEACH*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 5,
+  "head": [
+   "130 MILLION PEOPLE",
+   "NO COAST*"
+  ]
+ }
+}

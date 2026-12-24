@@ -1,0 +1,73 @@
+[
+ {
+  "id": "2026-12-24-tape",
+  "date": "2026-12-24",
+  "time": "8:50 AM",
+  "series": "tape",
+  "title": "331 to nothing",
+  "first_line": "Three hundred thirty-one to nothing.",
+  "bg": "violet",
+  "object": "dome",
+  "topic": "AI chip export bill, Nvidia",
+  "poster": "metricool",
+  "post_id": 484299667,
+  "status": "PUBLISHED",
+  "url": "https://www.instagram.com/reel/DhVdT6io7ud/"
+ },
+ {
+  "id": "2026-12-24-dispatch",
+  "date": "2026-12-24",
+  "time": "12:00 PM",
+  "series": "dispatch",
+  "title": "Three words and oil",
+  "first_line": "Three words took three dollars off a barrel of oil.",
+  "bg": "red",
+  "object": "drum",
+  "topic": "Iran, Hormuz, Brent",
+  "poster": "metricool",
+  "post_id": 484331064,
+  "status": "PENDING"
+ },
+ {
+  "id": "2026-12-25-plate",
+  "date": "2026-12-25",
+  "time": "6:00 PM",
+  "series": "plate",
+  "title": "Ten cents and a coast",
+  "first_line": "A ten-cent tax cost this country its entire coast.",
+  "bg": "blue",
+  "object": "coin",
+  "topic": "Bolivia, Chile, 1879",
+  "poster": "metricool",
+  "post_id": 484331108,
+  "status": "PENDING"
+ },
+ {
+  "id": "2026-12-26-pictures",
+  "date": "2026-12-26",
+  "time": "6:00 PM",
+  "series": "pictures",
+  "title": "7 gaps",
+  "first_line": "7 gaps the world's oil squeezes through",
+  "bg": "red",
+  "object": "ring",
+  "topic": "oil chokepoints",
+  "poster": "metricool",
+  "post_id": 484331145,
+  "status": "PENDING"
+ },
+ {
+  "id": "2026-12-27-plate",
+  "date": "2026-12-27",
+  "time": "6:00 PM",
+  "series": "plate",
+  "title": "5.3 million to skip the line",
+  "first_line": "A ship paid five point three million dollars to skip the line.",
+  "bg": "blue",
+  "object": "ship",
+  "topic": "Panama Canal auction",
+  "poster": "metricool",
+  "post_id": 484331192,
+  "status": "PENDING"
+ }
+]

@@ -1,0 +1,145 @@
+{
+ "id": "example-cards",
+ "tape": "OIL ▲ MILLION BARRELS A DAY",
+ "cover": {
+  "bg": "red",
+  "head": [
+   "3 GAPS*",
+   "THE WORLD'S OIL",
+   "SQUEEZES THROUGH"
+  ],
+  "cut": "drum",
+  "foot": "Swipe. Number 1 isn't Hormuz."
+ },
+ "slides": [
+  {
+   "n": 1,
+   "bg": "violet",
+   "name": "Strait of Malacca",
+   "big": "23.2M",
+   "unit": [
+    "BARRELS",
+    "A DAY"
+   ],
+   "when": "Jan to Jun 2025",
+   "facts": [
+    "29% of all the oil that moves by sea.",
+    "China takes almost half of it."
+   ],
+   "map": {
+    "view": [
+     102.2,
+     2.4,
+     98
+    ],
+    "fill": [
+     "Singapore"
+    ],
+    "route": [
+     [
+      94.5,
+      6.6
+     ],
+     [
+      97.5,
+      5.6
+     ],
+     [
+      99.8,
+      3.9
+     ],
+     [
+      101.2,
+      2.75
+     ],
+     [
+      102.9,
+      1.75
+     ],
+     [
+      103.7,
+      1.18
+     ],
+     [
+      104.6,
+      1.3
+     ],
+     [
+      106.5,
+      2.6
+     ]
+    ],
+    "marks": [
+     {
+      "at": [
+       103.82,
+       1.35
+      ],
+      "name": "Singapore",
+      "dx": 120
+     },
+     {
+      "at": [
+       101.7,
+       4.3
+      ],
+      "name": "Malaysia",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       100.6,
+       0.6
+      ],
+      "name": "Indonesia",
+      "dot": false,
+      "dy": 0
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "bg": "blue",
+   "name": "Strait of Hormuz",
+   "big": "20.9M",
+   "unit": [
+    "BARRELS",
+    "A DAY"
+   ],
+   "when": "Jan to Jun 2025",
+   "facts": [
+    "A quarter of the oil traded by sea.",
+    "89% of its crude goes to Asia."
+   ],
+   "cut": "tanker"
+  },
+  {
+   "n": 3,
+   "bg": "lilac",
+   "name": "Panama Canal",
+   "big": "2.3M",
+   "unit": [
+    "BARRELS",
+    "A DAY"
+   ],
+   "when": "Oct 2024 to Sep 2025",
+   "facts": [
+    "Just 3% of the oil that moves by sea."
+   ],
+   "cut": "ship"
+  }
+ ],
+ "end": {
+  "bg": "night",
+  "head": [
+   "BLOCK ONE*",
+   "AND PRICES CAN",
+   "JUMP EVERYWHERE"
+  ],
+  "cut": "drum",
+  "foot": "Save this for the next time one is in the news.",
+  "source": "Source: U.S. Energy Information Administration"
+ }
+}

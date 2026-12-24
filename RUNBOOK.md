@@ -1,3 +1,6 @@
+> **From Dec 24, 2026 the page has a new look and a new way of working. Follow `studio/RUNBOOK.md`.**
+> Everything below describes the old two-reels-a-day system (Sep to Dec 2026). It is kept for reference and is no longer run.
+
 # The Gilded Ticker — daily runbook
 
 Two Reels go out on Instagram **@thegildedticker** every day, through Metricool. The run starts at **05:35 CT**.

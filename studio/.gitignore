@@ -1,0 +1,5 @@
+models/
+cache/
+work/
+__pycache__/
+*.so
