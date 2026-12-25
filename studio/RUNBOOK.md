@@ -9,12 +9,12 @@ The scheduled task's prompt wins where it differs from this file. `MANUAL.md` ha
 | Day | Post | Series value |
 |---|---|---|
 | Mon, Sun | **Plate**: a true story about a place and its money. Never goes stale | `plate` |
-| Tue | **The Tape**: one market move from today's close, tied to the event beside it | `tape` |
-| Wed | **Dispatch**: one real world event from the last 48 hours, on a map | `dispatch` |
-| Fri | Dispatch or The Tape, whichever story scores higher | |
+| Tue, Wed, Fri | **Dispatch**: one real world event from the last 48 hours, on a map: two named powers, and what it does to money, food, fuel or a border | `dispatch` |
+| Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
 | Thu, Sat | **Pictures**: 6 to 9 slides, a list or a ranking people want to keep | `cards.py` |
 
 All of them go out at **6:00 PM Central**. If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
+**No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
 Big news jumps the queue: swap it with the day's post. On a slow day make a Plate. Weak news is worse than an old story.
 
 ## 2. Look first (2 minutes)
@@ -33,7 +33,7 @@ A post that failed: if the message is about Metricool's monthly limit and Buffer
 If there is something to build: `bash studio/setup.sh` (ends with READY, about 3 minutes). No topic from the last 60 days, and not the same opening pattern, colours or object as the post before.
 
 ## 3. Choose the story
-Score 0 to 2 on each: a map is the story / a number people can feel / it sounds wrong until you see it / you can name the friend who needs it / two sources, one official / nobody has posted this angle. **Make it at 9 or more of 12.** `BANK.md` has ideas that already score well.
+Score 0 to 2 on each: **two named powers pulling against each other** (countries, leaders, a country and a company) / a map is the story / a number people can feel / it sounds wrong until you see it / you can name the friend who needs it / two sources, one official / nobody has posted this angle. **Make it at 10 or more of 14.** `BANK.md` has ideas that already score well.
 
 Leave alone: lists of stocks, anything on one anonymous source, an attack or disaster in its first hours, any story whose only hook is people dying, polls and election forecasts, price predictions, a rival's reel remade.
 
@@ -49,18 +49,27 @@ Write a fact sheet before a word of script: claim, number, date, source 1, sourc
 
 ## 5. Write the script
 70 to 100 words, 7 to 10 scenes, 30 to 42 seconds.
-1. **The claim** in one breath, 11 words or fewer, strangest part first. No "did you know", no "here's why".
+1. **The claim** in one breath: 11 words or fewer, 3 seconds or less, and the name in it (Chile, Russia, the Panama Canal). "Chile took Bolivia's entire coast over a ten-cent tax." Never only a number, never "did you know" or "here's why". If the name isn't spoken, it goes on screen.
 2. What it was before. 3. What happened. 4. It escalates. 5. The result. 6. **The twist**, after a pause.
 7. **The send**: "Send this to someone who ..." names one person. Never ask for a follow or a like.
 
 Write for the ear: 7 or 8 words a sentence, none past 16, the word that matters last, a tiny sentence after a long one. Numbers the way a person says them, spelled out ("four point six percent").
 Marks for the narrator: `*word*` lifts, `**word**` lifts more, `~word~` slows, `…` holds a beat. One or two marks a sentence. Put a name he may misread in `"sounds"` as phonemes, like `"Eritrea":"ˌɛɹɪtɹˈiə"`.
 
+### The first three seconds
+They decide how far a reel goes. "331 to nothing" opened with a number over one picture and kept 24% of its viewers past 3 seconds. The best reel this page ever made named Russia at once, kept 62%, and got six times the usual views. So scene 1 always does this:
+- **The whole claim is on screen in the first frame**, as three short rows, name first. The studio does it by itself with scene 1's `head`, and lights up each word when it's spoken. A word he never says is allowed there; it just doesn't light up.
+- **Two hard cuts before second three**: `"cuts": ["people","no"]` on scene 1 names the two words they fall on. Scene 1 is a `map`, `hero` or `photo`; the other kinds can't cut.
+- A `map` flies in from far away, then cuts close and closer: `"close_view": [lon,lat,zoom]` is the last shot, `"far": 0.4` how far out it starts. The others punch in on `"focus": [x,y]` (in pixels), `"close": 1.45` says how close.
+- **Something happens on a word**: a burst, a stamp, a piece that tears off, a price that lands.
+- Still longer than 3 seconds? Cut words first. Then `"pace": 1.24` at the top of the plan makes only the first line quicker (it is 1.13 by itself, never go past 1.28).
+- `check` measures all of it and prints `opening: ...`. A line starting with PROBLEMS means the reel doesn't go out until it's fixed.
+
 ## 6. Plan the scenes (`work/<date>-<series>.json`)
 `stories/example-plate.json` is a finished one: copy its shape. Top level: `id` (date-series), `series`, `tape` (the real prices or facts printed on the gold tape), `sounds`, `scenes`, `cover`.
 
 Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
-**Headlines** (`head`: up to 3 rows): a word appears when it is spoken. `WORD@said` waits for another spoken word (`$157@hundred`, or `@0` for at once), `WORD*` takes the accent colour, `_` joins (`S&P_500@five`). For a long sentence use `heads`, a list of headlines that replace each other. The first headline should start within half a second.
+**Headlines** (`head`: up to 3 rows): a word appears when it is spoken. `WORD@said` waits for another spoken word (`$157@hundred`, or `@0` for at once), `WORD*` takes the accent colour, `_` joins (`S&P_500@five`). For a long sentence use `heads`, a list of headlines that replace each other. Scene 1 is different: its headline is all there from the first frame.
 **Timing words** (`say`, `from`, `to`, `hit`, `leave`...): a spoken word, `word:2` for its second time, or seconds after the scene starts.
 **Colours** (`bg`): Plates `blue turq green lilac`, Dispatch `red aqua blush sea`, Tape `violet green mint lilac`, plus `night`. Change it every scene.
 
@@ -80,7 +89,7 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 Any scene can also take `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
 **Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Any country can be one: `python3 -I src/country.py "Ethiopia"` cuts it out of the relief map (add a colour name for a flat version). Make others from public-domain photos with `src/cutout.py` (section 9).
 **The mark:** the tape carries the page's name in every scene, by itself. Never put the logo on a reel: Instagram's help page says it shows fewer reels that contain logos. Picture posts end on the large logo, also by itself. Never redraw or recolour it; the files are in `assets/brand/`.
-**Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. Open on a picture that already moves. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"). Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
+**Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"). Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
 
 Put the words of the post in the plan too: `post` {day, time, type, caption, comment, facts, recheck}. `facts` lists every claim with its source.
 

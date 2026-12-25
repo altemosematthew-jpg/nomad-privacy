@@ -8,7 +8,7 @@
  "scenes": [
   {
    "say": [
-    "A **hundred** and thirty *million* people… and **no** coast."
+    "A hundred and thirty **million** people, and no coast."
    ],
    "kind": "map",
    "style": "blue",
@@ -24,10 +24,20 @@
      40
     ]
    ],
+   "close_view": [
+    42.6,
+    12.0,
+    88
+   ],
+   "cuts": [
+    "people",
+    "no"
+   ],
    "fill": [
     "Ethiopia"
    ],
    "head": [
+    "ETHIOPIA@0*",
     "130@hundred MILLION PEOPLE",
     "NO COAST*"
    ],
@@ -39,7 +49,17 @@
      ],
      "name": "Ethiopia",
      "say": 0,
-     "dy": 10
+     "dy": 10,
+     "size": 44
+    },
+    {
+     "at": [
+      42.75,
+      13.0
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "coast"
     }
    ]
   },
@@ -316,8 +336,8 @@
   "ai_label": true,
   "caption": "Ethiopia has 132 million people and no coast. It had one until 1993, when Eritrea became independent and took all 715 miles of it.\n\nNow 15.3 million of the 17.6 million tons Ethiopia ships in and out go through one neighbor, Djibouti. At the closest point, the Red Sea is about 35 miles from the border.\n\nOn October 5, Prime Minister Abiy Ahmed told parliament his government will work to give Ethiopia \"an outlet to the sea.\" Its neighbors say the sea is for the countries on its shores to manage. That same month, Ethiopia's navy said its first group of sailors had started training.\n\nSend this to someone who lives five minutes from the beach.\n\nSources: World Bank, Addis Standard, Al Jazeera, Durham University. Cargo is for the 2025/26 fiscal year. Distance measured on Natural Earth maps. Relief: NOAA. Ship: file photo, Wikimedia Commons. Narrated by an AI voice.\n\n#ethiopia #eritrea #redsea #geography #geopolitics",
   "comment": "The navy's new headquarters is in Addis Ababa, about 310 miles from the nearest sea.",
-  "video": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/921278c74781ea5d94fe3fda7304b2cb1cf6f3f2/24/2026-12-28-plate.mp4",
-  "cover": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/921278c74781ea5d94fe3fda7304b2cb1cf6f3f2/24/2026-12-28-plate-cover.jpg",
+  "video": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/4ab9215f1e2e60ade6937178fe5ca637001d8728/24/2026-12-28-plate.mp4",
+  "cover": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/4ab9215f1e2e60ade6937178fe5ca637001d8728/24/2026-12-28-plate-cover.jpg",
   "facts": [
    [
     "132 million people, 2024, the most of any landlocked country",
@@ -353,5 +373,6 @@
    ]
   ],
   "recheck": "Ethiopia and Eritrea have been fighting along this border since November 2026 (Critical Threats Project, quoted by mmegi.bw on Dec 21). Before scheduling, read two fresh reports. If war has been declared or Assab has changed hands, hold this reel and make another Plate. If the fighting continues, add one neutral sentence to the caption with both sources."
- }
+ },
+ "pace": 1.24
 }

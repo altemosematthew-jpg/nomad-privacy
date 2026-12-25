@@ -8,7 +8,7 @@
  "scenes": [
   {
    "say": [
-    "A **hundred** and thirty *million* people… and **no** coast."
+    "A hundred and thirty **million** people, and no coast."
    ],
    "kind": "map",
    "style": "blue",
@@ -24,10 +24,20 @@
      40
     ]
    ],
+   "close_view": [
+    42.6,
+    12.0,
+    88
+   ],
+   "cuts": [
+    "people",
+    "no"
+   ],
    "fill": [
     "Ethiopia"
    ],
    "head": [
+    "ETHIOPIA@0*",
     "130@hundred MILLION PEOPLE",
     "NO COAST*"
    ],
@@ -39,7 +49,17 @@
      ],
      "name": "Ethiopia",
      "say": 0,
-     "dy": 10
+     "dy": 10,
+     "size": 44
+    },
+    {
+     "at": [
+      42.75,
+      13.0
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "coast"
     }
    ]
   },
@@ -308,5 +328,6 @@
    "w": 900,
    "bg": "blush"
   }
- }
+ },
+ "pace": 1.24
 }

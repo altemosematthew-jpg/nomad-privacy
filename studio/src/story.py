@@ -14,7 +14,7 @@ norm=lambda x: re.sub(r"[^a-z0-9']","",x.lower().replace("’","'"))
 says=lambda p: [p["say"]] if isinstance(p["say"],str) else p["say"]
 low=lambda x,y: np.clip((y-560)/1500,0,1)**1.2*.58
 def shade(c,col=DEEP,y1=860,a=.93):
-    g=cairo.LinearGradient(0,0,0,y1); g.add_color_stop_rgba(0,*col,a); g.add_color_stop_rgba(.58,*col,a*.80); g.add_color_stop_rgba(1,*col,0); c.set_source(g); c.rectangle(0,0,W,y1); c.fill()
+    g=cairo.LinearGradient(0,0,0,y1); g.add_color_stop_rgba(0,*col,a); g.add_color_stop_rgba(.58,*col,a*.80); g.add_color_stop_rgba(1,*col,0); c.set_source(g); c.rectangle(-260,-260,W+520,y1+260); c.fill()   # wider than the frame, so a shake never shows its edge
 # ---------- small things that fly, fill and ride ----------
 class CutSprite:
     def __init__(s,q,sh=(7,12,.34)): s.q=q; s.w=q.w-2*q.p; s.h=q.h-2*q.p; s.sh=sh
@@ -44,7 +44,7 @@ class Ctx:
         w,_,n=key.partition(":"); q=[t for x,t in s.words if x==norm(w)]; n=int(n or 1)
         return q[n-1] if len(q)>=n else s.bad(f"'{key}' is never said here")
     def ev(s,t,name,pan=0.,lv=0.,**k): s.St.ev.append(dict(t=float(t),e=name,pan=pan,lv=lv,scene=s.k,**k))
-    def find(s,tx,an):
+    def find(s,tx,an,soft=False):
         if an:
             if re.fullmatch(r"-?[\d.]+",an): return s.t0+float(an)
             w,_,n=an.partition(":"); I=[i for i,(x,_) in enumerate(s.words) if x==norm(w)]
@@ -52,15 +52,18 @@ class Ctx:
             i=I[int(n)-1] if n else next((j for j in I if j>=s.ptr),I[0])
         else:
             i=next((j for j in range(max(0,s.ptr-1),len(s.words)) if s.words[j][0]==norm(tx)),None)
+            if i is None and soft:   # the opening headline is all there from the first frame, so a word he never says just doesn't light up
+                i=next((j for j,(z,_) in enumerate(s.words) if z==norm(tx)),None)
+                return -9. if i is None else s.words[i][1]
             if i is None: s.bad(f"headline word '{tx}' isn't said (after the word before it). Add @word, like {tx}@{s.words[0][0]}")
         s.ptr=i+1; return s.words[i][1]
-    def rows(s,R,w=930,x=W/2,top=276,limit=800,mx=330,align=.5):
+    def rows(s,R,w=930,x=W/2,top=276,limit=800,mx=330,align=.5,soft=False):
         """Rows of a headline. A word lands when it is spoken. WORD@said waits for another word, WORD* takes the accent colour, _ joins words."""
         L=[]
         for r in R:
             o=[]
             for tk in r.split():
-                hot=tk.endswith("*"); tk=tk.rstrip("*"); tx,_,an=tk.partition("@"); tx=tx.replace("_"," "); o.append((tx.replace("'","’"),s.find(tx,an))+((s.hot,) if hot else ()))
+                hot=tk.endswith("*"); tk=tk.rstrip("*"); tx,_,an=tk.partition("@"); tx=tx.replace("_"," "); o.append((tx.replace("'","’"),s.find(tx,an,soft))+((s.hot,) if hot else ()))
             L.append(o)
         f=1.
         while 1:
@@ -70,12 +73,12 @@ class Ctx:
     def _prep(s):
         p=s.p; H=p.get("heads") or ([p["head"]] if p.get("head") else []); s.H=[]; lim=p.get("limit",dict(price=640,count=640,bars=640,split=560).get(p["kind"],800)); top=p.get("top",276); s.bot=top
         for i,R in enumerate(H):
-            big=p["kind"]=="quote" and i==len(H)-1; P,b_,n0=s.rows(R,limit=lim if not big else 960,mx=330 if not big else 270,top=top,**(dict(x=75,align=0.) if big and p.get("left",True) else {})); s.H.append([P,None,s.ink,n0 if s.k==0 and i==0 else 0]); s.bot=max(s.bot,b_)
+            big=p["kind"]=="quote" and i==len(H)-1; P,b_,n0=s.rows(R,limit=lim if not big else 960,mx=330 if not big else 270,top=top,soft=s.k==0 and i==0 and not p.get("build"),**(dict(x=75,align=0.) if big and p.get("left",True) else {})); s.H.append([P,None,s.ink,n0 if s.k==0 and i==0 else 0]); s.bot=max(s.bot,b_)
         for a,b_ in zip(s.H,s.H[1:]): a[1]=min(q[6] for q in b_[0])-.03
         for l in p.get("labels",[]): l["t"]=s.at(l.get("say",0.2))
         for l in p.get("strips",[]): l["t"]=s.at(l.get("say",0.2)); s.ev(l["t"],"rip",0,-3)
         for l in p.get("cards",[]):
-            l["t"]=s.at(l.get("say",0.3)); f=l["file"]; f=f if f.startswith("/") else A+"photos/"+f; l["q"]=card(f,l.get("w",620),crop=l.get("crop")); s.ev(l["t"],"shutter",.2)
+            l["t"]=s.at(l.get("say",0.3)); f=l["file"]; f=f if f.startswith("/") else A+"photos/"+f; os.path.exists(f) or s.bad(f"there is no picture at {f}"); l["q"]=card(f,l.get("w",620),crop=l.get("crop")); s.ev(l["t"],"shutter",.2)
     def field(s,cover=low): return field(s.base,s.dot,24,40,cover)
     def tape(s,c,P,w=56,off=0.,t=0.,**k): tape(c,P,w,off=off,t=t,txt=k.pop("txt",s.St.txt),**k)
     def over(s,c,t,v):
@@ -83,7 +86,7 @@ class Ctx:
         for l in p.get("cards",[]):
             q=out(ramp(t,l["t"],l["t"]+.35)); sd=l.get("side",1)
             if q>0: x=l.get("x",W/2)+sd*900*(1-q); y=l.get("y",1130); r=l.get("rot",.035)+.10*sd*(1-q); put(c,l["q"],x,y,r,1+.02*ramp(t,l["t"],s.t1),1,sh=(20,28,.42)); l.get("note") and label(c,l["note"],x,min(1226,y+l["q"].h/2-l["q"].p+36),27,a=q)
-        for P,until,col,first in s.H: slam(c,t,P,col,until=until,first=first)
+        for i,(P,until,col,first) in enumerate(s.H): told(c,t,P,[q[6] for q in P],col,s.hot,until=until) if s.k==0 and i==0 and not p.get("build") else slam(c,t,P,col,until=until,first=first)
         for l in p.get("strips",[]): strip(c,t,l["text"],l.get("x",75),l.get("y",s.bot+100),l.get("size",56),COL[l.get("col","night")],COL[l.get("on","cream")],l["t"],l.get("rot",-.012),face=l.get("face","big"))
         for l in p.get("labels",[]): label(c,l["text"],l.get("x",W/2),l.get("y",1226),l.get("size",29),DEEP,CREAM,ramp(t,l["t"],l["t"]+.2),align=l.get("align",.5))
         if p.get("credit"): label(c,p["credit"],75,p.get("credit_y",1500 if p["kind"] in ("count","bars") else 1226),25,a=.95*ramp(v,.3,.6),align=0)
@@ -103,6 +106,16 @@ class Ctx:
                 elif g=="burst": q=q0/1.5; an=-math.pi*(.08+.84*a); m=out(min(1,q)); (q<1.35) and sp.put(c,cx+math.cos(an)*(320+420*b_)*m,cy-120+math.sin(an)*(260+380*d)*m+520*q*q,(e-.5)*3*q,k,max(0,min(1,(1.35-q)*4)),sy=.3+.7*abs(math.cos(q*8+e*6)))
                 else: q=(q0*(.55+.45*a)+b_)%1.25-.12; sp.put(c,-120+1320*q,s.bot+120+760*d+40*math.sin(q*7+e*6),.5*math.sin(q*5+e*6),k,1,sy=.3+.7*abs(math.cos(q*8+e*6)))
         return f
+def shots(x):
+    """Scene one gets a punch and two hard cuts, so a stranger's thumb has a reason to stop. "cuts" in the plan names the words (or seconds) they fall on; "focus" is what the close shot looks at."""
+    p=x.p; k=p["kind"]
+    if x.k or p.get("calm"): return None
+    if k not in ("hero","photo","split"): x.jolts=(.03,); return [(x.t0,1.0 if k=="map" else 1.16,1.0,.28,W/2,1180.,0.)]
+    n=x.n; c1,c2=[x.at(q) for q in p.get("cuts",[max(.8,min(1.3,.34*n)),max(1.7,min(2.3,.68*n))])]; fx,fy=p.get("focus",[p.get("x",W/2)-60,p.get("y",1180)-60]); x.ev(c1-.08,"whoosh",.2,-3); x.ev(c1+.02,"hit",0,-4); x.ev(c2-.08,"whoosh",-.2,-3); x.ev(c2+.02,"hit",0,-3); x.jolts=(.03,c1+.02,c2+.03)
+    return [(x.t0,1.38,1.0,.30,W/2,1180.,0.),(c1,p.get("close",1.45),p.get("close",1.45)*1.07,.8,fx,fy,-.03),(c2,1.16,1.0,.28,W/2,1180.,0.)]
+def band(c,col,y0,y1):
+    """Keeps the headline readable when the picture comes close: the scene's own colour, fading out below it."""
+    g=cairo.LinearGradient(0,0,0,y1); g.add_color_stop_rgba(0,*col,1); g.add_color_stop_rgba(y0/y1,*col,1); g.add_color_stop_rgba(1,*col,0); c.set_source(g); c.rectangle(0,0,W,y1); c.fill()
 # ---------- hero: one big object on a sun ----------
 def hero(x,cover=False):
     p=x.p; n=p.get("cut"); f=x.field(); sc=None if p.get("sun")==False else (SUNC[p["sun"]] if p.get("sun") else SUNC[x.bg])
@@ -196,7 +209,7 @@ def paper_(x):
 # ---------- photo ----------
 def photo(x):
     p=x.p; f=x.field(); P=p["photos"] if "photos" in p else [dict(file=p["file"],note=p.get("note"),crop=p.get("crop"))]; O=[]
-    for i,z in enumerate(P): g=z["file"] if z["file"].startswith("/") else A+"photos/"+z["file"]; O.append((card(g,z.get("w",880 if len(P)==1 else 640),crop=z.get("crop")),z,x.at(z.get("say",0.)) if i or "say" in z else x.t0-.2)); x.ev(max(x.t0,O[-1][2]),"shutter",.2)
+    for i,z in enumerate(P): g=z["file"] if z["file"].startswith("/") else A+"photos/"+z["file"]; os.path.exists(g) or x.bad(f"there is no picture at {g}"); O.append((card(g,z.get("w",880 if len(P)==1 else 640),crop=z.get("crop")),z,x.at(z.get("say",0.)) if i or "say" in z else x.t0-.2)); x.ev(max(x.t0,O[-1][2]),"shutter",.2)
     tl=curve([(-120,1690),(200,1652),(560,1700),(860,1640),(1220,1600)])
     def d(c,t,v,u):
         lay(c,f,12*math.sin(t*.8),-10*u); x.tape(c,tl,60,off=-t*170,t=t)
@@ -295,20 +308,24 @@ def gate(c,x,y,ang,L=330):
         c.restore()
     c.new_path(); c.arc(x,y,31,0,7); c.set_source_rgb(*CREAM); c.fill(); c.arc(x,y,21,0,7); c.set_source_rgb(*DEEP); c.fill()
 def map_(x):
-    p=x.p; V=[list(map(float,k)) for k in p["view"]]; cy=p.get("cy",1040); sty=p.get("style","violet"); hl=p.get("fill",[]); hl=[hl] if isinstance(hl,str) else hl; keys=V if len(V)>1 else [V[0],[V[0][0],V[0][1],V[0][2]*1.05]]; T_=[]
+    p=x.p; V=[list(map(float,k)) for k in p["view"]]; cy=p.get("cy",1040); sty=p.get("style","violet"); hl=p.get("fill",[]); hl=[hl] if isinstance(hl,str) else hl; keys=V if len(V)>1 else [V[0],[V[0][0],V[0][1],V[0][2]*1.05]]; T_=[]; wide_=([[keys[0][0],keys[0][1],keys[0][2]*p.get("far",.40)],p.get("close_view") or [keys[-1][0],keys[-1][1],keys[-1][2]*1.71]] if x.k==0 and not p.get("calm") else [])
     if p.get("sat"):   # a NASA picture of the place, night or day: {"file","bbox":[lon0,lat0,lon1,lat1],"night":true}
         z=p["sat"]; im=cv2.imread(z["file"] if z["file"].startswith("/") else A+"sat/"+z["file"]); b_=z["bbox"]; R=im.shape[1]/(b_[2]-b_[0]); im=cv2.resize(im,(im.shape[1],int(round((b_[3]-b_[1])*R))),interpolation=cv2.INTER_AREA) if abs(im.shape[0]-(b_[3]-b_[1])*R)>2 else im
         if z.get("night",True): L_,_=land(b_[0],b_[3],R,im.shape[1],im.shape[0]); im=nightgrade(im,L=np.clip(L_,0,1).astype(np.float32))
         T_=[Pic(im,b_[0],b_[3],R,min(110.,max(k[2] for k in keys)))]
         if not all(holds(T_[0],(lambda q: (setattr(q,"cy",cy),q)[1])(Cam(*k))) for k in keys): x.bad("the satellite picture is smaller than the view. Zoom in, or fetch a bigger box")
     else:
-        smin,smax=min(k[2] for k in keys),max(k[2] for k in keys); B_=boxof(keys,cy); S=min(smax,math.sqrt(15e6/((B_[2]-B_[0])*(merc(min(80,B_[3]))-merc(max(-78,B_[1]))))))
-        def build(h): q=[Land(B_,S,sty,h)]; smax>S*1.25 and q.append(Land(boxof([k for k in keys if k[2]>smax*.55],cy),smax,sty,h)); return q
+        far_=lambda K,cap: (lambda b_: (b_,min(max(k[2] for k in K),math.sqrt(cap/((b_[2]-b_[0])*(merc(min(80,b_[3]))-merc(max(-78,b_[1]))))))))(boxof(K,cy)); lv=[far_(keys+wide_,15e6)]
+        for K in ([keys] if wide_ else [])+([[wide_[1]]] if wide_ else [[k for k in keys if k[2]>max(q[2] for q in keys)*.55]]):
+            z=far_(K,15e6); z[1]>lv[-1][1]*1.25 and lv.append(z)
+        def build(h): return [Land(b_,S,sty,h) for b_,S in lv]
         T_=build(hl)
     th=p.get("then"); t2=x.at(th["say"]) if th else 1e9; T2=build(th["fill"]) if th else None; th and x.ev(t2,"hit",.1)
     d_=x.n; go=x.at(p["go"])-x.t0 if "go" in p else 0.; arr=(x.at(p["arrive"])-x.t0) if "arrive" in p else None
     K_=[(0,*keys[0])]+([(go,*keys[0])] if go>.05 else [])+[(go+((arr or d_+.05)-go)*(i+1)/(len(keys)-1),*k) for i,k in enumerate(keys[1:])]
     if arr: K_.append((d_+.1,keys[-1][0],keys[-1][1],keys[-1][2]*1.05))
+    if x.k==0 and not p.get("calm"):
+        a,b_=keys[0],keys[-1]; far=p.get("far",.40); q_=[x.at(z)-x.t0 for z in p.get("cuts",[])]; c2_=q_[-1] if q_ else max(1.5,min(2.2,.68*d_)); c1_=q_[0] if len(q_)>1 else max(.95,.58*c2_); cl=p.get("close_view") or [b_[0],b_[1],b_[2]*1.71]; K_=[(0,a[0],a[1],a[2]*far),(.44,*a),(c1_-.002,a[0],a[1],a[2]*1.05),(c1_,b_[0],b_[1],a[2]*1.62),(c2_-.002,b_[0],b_[1],a[2]*1.72),(c2_,cl[0],cl[1],cl[2]),(d_+.1,cl[0],cl[1],cl[2]*1.26)]; x.ev(x.t0+.02,"zoom"); [(x.ev(x.t0+q-.08,"whoosh",.2,-3),x.ev(x.t0+q+.02,"hit",0,-4+i)) for i,q in enumerate((c1_,c2_))]
     M=[]; 
     for m in p.get("marks",[]): t0=x.at(m.get("say",.3)); M.append((m,t0,sprite(m["look"],m.get("w",120),m.get("tag")) if m.get("look") not in (None,"label","burst") else None)); x.ev(t0,"hit" if m.get("look")=="burst" else "pop",.2,-3)
     Rt=p.get("route"); ga=p.get("gate"); 
@@ -349,12 +366,18 @@ class Story:
         for p in s.P:
             if p["kind"] not in KIND: raise SystemExit(f"no scene kind called {p['kind']}. Kinds: {', '.join(KIND)}")
             if p.get("bg","violet") not in PAL: raise SystemExit(f"no colour called {p['bg']}. Colours: {', '.join(PAL)}")
-        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; g=s.J.get("sign",False); s.sign=None
+        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; s.open=shots(s.C[0]) if s.D and s.D[0] else None; g=s.J.get("sign",False); s.sign=None
         if g is not False and os.path.exists(A+"cut/logo.png"):   # the mark, stuck on near the end
             g=g if isinstance(g,dict) else {}; x=s.C[-1]; s.sign=(Cut("logo",g.get("w",196),edge=0,con=1.),g.get("x",884),g.get("y",x.bot+150),x.t0+min(1.1,.42*x.n)); x.ev(s.sign[3],"pop",.3)
     def draw(s,c,t):
-        k=s.CK.scene(t); x=s.C[k]; v=t-x.t0; s.D[k](c,t,v,v/x.n); x.over(c,t,v); s.sign and k==len(s.P)-1 and t>s.sign[3] and put(c,s.sign[0],s.sign[1],s.sign[2],.10+.02*math.sin(t*2.2),back(min(1,(t-s.sign[3])/.24),2.2),1,sh=(10,16,.40)); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
-        if k+1<len(s.P): (q<.17 and x.p.get("wipe",True)) and dotwipe(c,1-q/.17,col,.9 if k%2 else -.9)
+        k=s.CK.scene(t); x=s.C[k]; v=t-x.t0
+        if k==0 and s.open:
+            c.save(); lens(c,t,s.open,jolts=x.jolts)
+            if x.p["kind"]!="map": c.set_source_rgb(*x.base); c.paint()
+            s.D[k](c,t,v,v/x.n); c.restore(); x.p["kind"]!="map" and band(c,x.base,x.bot-10,x.bot+130)
+        else: s.D[k](c,t,v,v/x.n)
+        x.over(c,t,v); s.sign and k==len(s.P)-1 and t>s.sign[3] and put(c,s.sign[0],s.sign[1],s.sign[2],.10+.02*math.sin(t*2.2),back(min(1,(t-s.sign[3])/.24),2.2),1,sh=(10,16,.40)); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
+        if k+1<len(s.P): (q<.17 and x.p.get("wipe",k>0)) and dotwipe(c,1-q/.17,col,.9 if k%2 else -.9)
         elif q<.28: dotwipe(c,1-(q-.02)/.26,col,-.9)
         finish(c)
 def cover(St,out_):

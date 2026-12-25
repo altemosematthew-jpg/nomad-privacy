@@ -14,10 +14,10 @@ def off(script,heard):
         x,y="".join(a[i0:i1]),"".join(b[j0:j1])
         if difflib.SequenceMatcher(None,x,y).ratio()<.58: bad.append(f"'{' '.join(a[i0:i1])}' heard as '{' '.join(b[j0:j1])}'")
     return bad
-def one(tx,aim):
+def one(tx,aim,pace=1.):
     """Ten readings of one line. The pick is the one that sounds most natural, is alive, has every word clear and sits near his normal pitch."""
     from record import perform,NEW,plain,score,measure,SR; from level import cut,med,hear; from lay import trim
-    W=plain(tx); wd=" ".join(W); R=[]; kw=lambda j,r: dict(voice=NEW,speed=1.07*(1.+.02*(j%2)),row=r,wide=1.5,lift=3.7,fall=4.6,first=1.,energy=.6)
+    W=plain(tx); wd=" ".join(W); R=[]; kw=lambda j,r: dict(voice=NEW,speed=1.07*pace*(1.+.02*(j%2)),row=r,wide=1.5,lift=3.7,fall=4.6,first=1.,energy=.6)
     for j,r in enumerate(ROWS):
         b=max(80.,100.*aim/perform(tx,base=100.,dry=True,**kw(j,r))); a,T=perform(tx,base=b,**kw(j,r)); x,w=cut(a,T); R.append((j,r,b,x,w,trim(dict(x=x,words=[]))[2]))
     q=score([z[3] for z in R],SR); d0=float(np.median([z[5] for z in R])); best=None
@@ -32,14 +32,14 @@ def one(tx,aim):
         b,x,w,p=b2,x2,w2,p2
     m=measure(x,SR,W); return dict(text=wd,x=x,words=w,row=r,pitch=p,natural=float(score([x],SR)[0]),rng=m["rng"],heard=hear(x,SR),secs=trim(dict(x=x,words=[]))[2])
 def _job(a):
-    import front; i,tx,aim,extra=a; front.WORDS.update(extra); return i,one(tx,aim)
+    import front; i,tx,aim,extra,pace=a; front.WORDS.update(extra); return i,one(tx,aim,pace)
 def voice(f,only=None):
     J=json.load(open(f)); L=[x for p in J["scenes"] for x in says(p)]; n=len(L); A=[a for p in J["scenes"] for a in (p["aim"] if isinstance(p.get("aim"),list) else [p.get("aim")]*len(says(p)))]; A=[a or b for a,b in zip(A,aims(n))]; P=ROOT+f"work/takes/{J['id']}.pkl"; O=pickle.load(open(P,"rb")) if os.path.exists(P) else []; O=(O+[None]*n)[:n] if only else [None]*n; t=time.time()
     from record import plain
     todo=[i for i in range(n) if not (only and i not in only and O[i] and O[i]["text"]==" ".join(plain(L[i])))]; os.environ["VOICE_THREADS"]="1"
     from multiprocessing import get_context
     with get_context("spawn").Pool(min(2,len(todo) or 1)) as pool:
-        for i,o in pool.imap(_job,[(i,L[i],A[i],J.get("sounds",{})) for i in todo]):
+        for i,o in pool.imap(_job,[(i,L[i],A[i],J.get("sounds",{}),J.get("pace",1.13) if i==0 else 1.) for i in todo]):
             O[i]=o; b=off(o["text"],o["heard"]); print(f"{i:2d} natural {o['natural']:.2f}/5  pitch {o['pitch']:.0f}  range {o['rng']}  {o['secs']:.1f}s  {re.sub(r'[*~|]','',L[i])}",("  <<< "+"; ".join(b)) if b else "",flush=True); pickle.dump(O,open(P,"wb"))
     from lay import trim,lay,BEAT as B
     z=[trim(l)[2] for l in O]; place=[]; N=[]; k=0; S=J["scenes"]
@@ -58,4 +58,5 @@ def check(f):
         b=off(l["text"],hear(x[int(max(0,l["start"]-.06)*sr):int((l["end"]+.12)*sr)],sr)); b and bad.append(f"line {i}: "+"; ".join(b))
     hd=hear(x,sr).split(); dbl=[" ".join(hd[i:i+k]) for k in (1,2) for i in range(len(hd)-2*k+1) if hd[i:i+k]==hd[i+k:i+2*k]]; s=[" ".join(l["text"].split()).lower() for l in K["lines"]]; dbl=[q for q in dbl if not any(f"{q} {q}" in z for z in s)]
     run("ffmpeg","-hide_banner","-loglevel","error","-y","-i",v,"-vf",f"fps=14/{d},scale=170:-1,tile=7x2:padding=3","-frames:v","1",OUT+J["id"]+" - check.jpg")
-    P=[]; 15<=d<=59 or P.append(f"length {d:.0f} s"); abs(I+14)<=1 or P.append(f"loudness {I} (want -14)"); pk<=-.5 or P.append(f"peak {pk} dB"); dbl and P.append(f"doubled words {dbl}"); print(f"{d:.1f} s, loudness {I}, peak {pk}\n"+("LISTEN AGAIN\n  "+"\n  ".join(bad) if bad else "every line is heard as written")+("\nPROBLEMS: "+"; ".join(P) if P else "\nlength and sound are fine")+"\nsheet: "+OUT+J["id"]+" - check.jpg")
+    g=subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-i",v,"-t","3.4","-vf","fps=30,scale=90:160,format=gray","-f","rawvideo","-"],capture_output=True).stdout; g=np.frombuffer(g,np.uint8).reshape(-1,160,90).astype(np.float32); m=np.abs(np.diff(g,axis=0)).mean((1,2)); mv=[float(m[int(i*30):int((i+1)*30)].mean()) for i in range(3)]; cuts=int(sum(1 for i in range(1,min(len(m)-1,96)) if m[i]>14 and m[i]>2.2*max(m[i-1],m[i+1]) )); l0=K["lines"][0]["end"]-K["lines"][0]["start"]
+    P=[]; l0<=3.05 or P.append(f"the first sentence takes {l0:.1f} s, want 3 or less: cut words"); (mv[0]>=3 and min(mv[1:])>=1.5) or P.append(f"the opening is too still (movement {mv[0]:.1f}, {mv[1]:.1f}, {mv[2]:.1f}; want 3, 1.5, 1.5)"); cuts>=2 or P.append(f"{cuts} hard cuts in the first 3 seconds, want 2 or more"); print(f"opening: first sentence {l0:.1f} s, movement {mv[0]:.1f} {mv[1]:.1f} {mv[2]:.1f}, {cuts} hard cuts"); 15<=d<=59 or P.append(f"length {d:.0f} s"); abs(I+14)<=1 or P.append(f"loudness {I} (want -14)"); pk<=-.5 or P.append(f"peak {pk} dB"); dbl and P.append(f"doubled words {dbl}"); print(f"{d:.1f} s, loudness {I}, peak {pk}\n"+("LISTEN AGAIN\n  "+"\n  ".join(bad) if bad else "every line is heard as written")+("\nPROBLEMS: "+"; ".join(P) if P else "\nlength and sound are fine")+"\nsheet: "+OUT+J["id"]+" - check.jpg")

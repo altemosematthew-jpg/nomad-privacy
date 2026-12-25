@@ -14,7 +14,7 @@ def crop(im,p=4): y,x=np.where(im[...,3]>8); return im[max(y.min()-p,0):y.max()+
 if __name__=="__main__":
     q=sys.argv[1]
     if q=="logo":
-        P=paper(*V,**K,R=478); a=sticker("F_signs.png"); b=sticker("F_name.png"); A=over(P,a); B_=over(P,b); cv2.imwrite(OUT+"Logo - profile picture.png",A); cv2.imwrite(OUT+"Logo - large with name.png",B_); cv2.imwrite(OUT+"Logo - transparent.png",straight(sticker("F_signs.png",k=1.,edge=16)))
+        P=paper(*V); a=sticker("F_signs.png",k=.985,edge=16); b=sticker("F_name.png",k=.985,edge=16); A=over(P,a); B_=over(P,b); cv2.imwrite(OUT+"Logo - profile picture.png",A); cv2.imwrite(OUT+"Logo - large with name.png",B_); cv2.imwrite(OUT+"Logo - transparent.png",straight(sticker("F_signs.png",k=1.,edge=16)))
         e=crop(straight(sticker("F_name.png",k=1.,edge=15,n=1080))); cv2.imwrite(D+"emblem.png",e); print("emblem",e.shape)
         R=np.zeros((720,720,4),np.uint8); m=np.zeros((1440,1440),np.uint8); cv2.circle(m,(720,720),716,255,-1,cv2.LINE_AA); m=cv2.resize(m,(720,720),interpolation=cv2.INTER_AREA); u=np.zeros((1440,1440),np.uint8); cv2.circle(u,(720,720),676,255,-1,cv2.LINE_AA); u=cv2.resize(u,(720,720),interpolation=cv2.INTER_AREA)[...,None]/255.; z=cv2.resize(A,(720,720),interpolation=cv2.INTER_AREA); R[...,:3]=(z*u+np.array(hx("#FFF6E3")[::-1])*255*(1-u)).astype(np.uint8); R[...,3]=m; cv2.imwrite(OUT+"Logo - sticker.png",R)
         w=np.full((1080,1080+560,3),255,np.uint8); w[:,:1080]=A; w[540:,1080:]=20; w[20:300,1090:1370]=circle(A,280,(255,255,255)); w[20:300,1380:1636]=0; w[20:20+256,1380:1380+256]=cv2.resize(B_,(256,256),interpolation=cv2.INTER_AREA); x=1100

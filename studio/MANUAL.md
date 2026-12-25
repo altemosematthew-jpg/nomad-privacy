@@ -27,13 +27,13 @@ Series
 | A 331 to 0 vote and Nvidia’s $157 billion | Why this mix:
 News gets its chance fast. Meta says nearly 45% of the reels Instagram recommends are less than a day old.
 Lasting stories keep earning. A rival’s “Why Iran is impossible to invade” was still the top search result for geopolitics maps after 18 months.
-Stock lists don’t travel. Ten on the Tape averaged 44 views. The one reel about a single company got 237. So The Tape is always one story, never a list.
+Stock lists don’t travel. Ten on the Tape averaged 44 views. The one reel about a single company got 237. So The Tape runs only when a world event moved a market that day, and it opens with the event, not the price. Never a list.
 Post once a day: five reels and two picture posts a week. On a slow news day, swap the Dispatch for a Plate. Post twice only when news can’t wait, and never post weak news to fill a slot. The week is laid out in the Ready to post tab.
 ## Ten rules
 One claim per reel. If the script needs the word “also”, it’s two reels.
 Real, and checked today. Open two good sources on the day you post. If you can’t confirm a number, cut it.
 Say what happened, in order. “The next day, it fell” is a fact. “It fell because” needs a source that says so.
-Start talking at once. The claim is spoken and on screen in the first second, over a picture that’s already moving.
+Start talking at once. The whole claim, with the name in it, is on screen in the first frame, over a picture that’s already moving. The first sentence takes three seconds or less, and two hard cuts land inside it.
 Show something new every two to three seconds. A cut, a new number, or a camera move that reveals something.
 Fill the screen. No borders, logos or watermarks. Instagram shows those reels to fewer people.
 Keep words to a third of the screen, one thought at a time.
@@ -41,11 +41,14 @@ Label the AI voice on every narrated reel. Unlabeled ones aren’t recommended t
 Give no advice. Never tell people what to buy or sell, or where a price is going.
 Never use deaths as the hook. Stay neutral on wars and politicians, and say who claims what.
 ## Choosing the story
-The story decides most of the result, so score it before you write a word. Make it at 9 or more out of 12. At 7 or 8, fix the weakest row first. Below that, drop it.
+The story decides most of the result, so score it before you write a word. Make it at 10 or more out of 14. At 8 or 9, fix the weakest row first. Below that, drop it.
 Test
 | 0 points
 | 1 point
-| 2 points | Map
+| 2 points | Sides
+| Nobody is named
+| One country, leader or company
+| Two of them, pulling against each other | Map
 | Needs a talking head
 | A map helps
 | The map is the story | Money
@@ -63,7 +66,7 @@ Test
 | Two sources, one of them official | Fresh
 | Everyone has posted it
 | A few have
-| A new angle, or nobody has | Here is how the first three reels score, by my own judgment:
+| A new angle, or nobody has | Here is how the first three reels scored on the other six tests, by my own judgment:
 Reel
 | Map
 | Money
@@ -162,6 +165,8 @@ Seconds
 | The coin again, so it loops | How many words: about 85 for 35 seconds and 100 for 40. That leaves a fifth to a quarter of the reel with nobody talking. Keep that air. In one study of 998 narrated reels, wall-to-wall talking reached slightly fewer people.
 ### The first line
 Say the whole claim in one breath, in 11 words or fewer.
+Put the name in it: Chile, Russia, the Panama Canal. If it isn’t spoken, it goes on screen from the first frame.
+Keep it under three seconds, with two hard cuts inside it and something that happens on a word.
 Open on the strange part: the price, the place or the score. Save the date and the background.
 Point at something the viewer can see in that second.
 Skip “Did you know”, “Here’s why” and “Let’s talk about”. Every account opens that way.
@@ -329,7 +334,7 @@ Answer real comments with a fact, not “thanks”.
 If someone says you’re wrong, check it first. If they’re right, correct it and thank them.
 Don’t delete a slow reel. Leave it for a week before you judge it.
 ### When
-Plates and picture posts go up at 6 PM Central, and The Tape at 8 AM. Dispatch goes up as soon as it’s checked. Hold those hours for 20 posts before you judge them. The studies behind them are in the Ready to post tab.
+Everything goes up at 6 PM Central, one post a day. A Dispatch can go earlier when the news can’t wait. Hold that hour for ten posts before you judge it. The studies behind it are in the Ready to post tab.
 ## Reading the numbers
 Read them in this order. Each number only matters once the one above it is healthy.
 Number

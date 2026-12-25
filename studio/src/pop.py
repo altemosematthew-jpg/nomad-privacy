@@ -152,3 +152,14 @@ def dotwipe(c,q,col,ang=0.):
             x=(i+.5*(j%2))*g; y=j*g*.866; p=((x-W/2)*ca+(y-H/2)*sa)/(abs(ca)*W+abs(sa)*H)+.5; r=(q*1.7-p*.7)*g*.62
             if r>.5: c.new_sub_path(); c.arc(x,y,r,0,7)
     c.fill()
+# ---------- the opening: everything a stranger needs, from the first frame ----------
+def told(c,t,placed,says,col=CREAM,hot=GOLDT,track=-.022,until=None):
+    """The opening headline. All of it is there from the first frame, and each word lights up as he says it."""
+    if until is not None and t>=until: return
+    g=1+.09*(1-out(min(1,max(0.,t)/.18)))
+    for (tx,x,y,sz,f,co,_),ts in zip(placed,says):
+        q=t-ts-.03; b=math.exp(-(q/.05)**2) if q<0 else math.exp(-(q/.20)**2); wd=width(tx,sz,f,track); base=co or col; k=1+.075*b; X=W/2+(x+wd/2-W/2)*g; Y=340+(y-.35*sz-340)*g
+        c.save(); c.translate(X,Y); c.scale(g*k,g*k); text(c,tx,0,.35*sz,sz,f,mixc(base,hot,min(1,b*1.2)) if co is None else mixc(base,(1,1,1),.55*b),1,track=track,align=.5); c.restore()
+def lens(c,t,shots,jolts=(),cy=1180.):
+    """Hard cuts and a punch on one picture. shots: (from, zoom at the cut, zoom it settles at, seconds, focus x, focus y, turn). jolts: moments the frame shakes."""
+    t0,z0,z1,d,fx,fy,a=[q for q in shots if t>=q[0]-1e-6][-1]; z=z0+(z1-z0)*out(min(1,(t-t0)/d))+.030*max(0.,t-t0-d); j=sum(math.exp(-(t-q)/.075)*(t>=q) for q in jolts); c.translate(W/2+30*j*math.sin(t*71),cy+34*j*math.cos(t*83)); c.rotate(a+.012*j*math.sin(t*63)); c.scale(z*(1+.02*j),z*(1+.02*j)); c.translate(-fx,-fy)

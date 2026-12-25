@@ -12,7 +12,18 @@
   "poster": "metricool",
   "post_id": 484299667,
   "status": "PUBLISHED",
-  "url": "https://www.instagram.com/reel/DhVdT6io7ud/"
+  "url": "https://www.instagram.com/reel/DhVdT6io7ud/",
+  "numbers": {
+   "read": "2026-12-24 18:15 CT",
+   "views": 114,
+   "reached": 103,
+   "stayed_3s_pct": 23.8,
+   "avg_seconds": 7.0,
+   "sends": 0,
+   "saves": 0,
+   "profile_visits": 0,
+   "follows": 0
+  }
  },
  {
   "id": "2026-12-24-dispatch",
@@ -27,7 +38,16 @@
   "poster": "metricool",
   "post_id": 484331064,
   "status": "PUBLISHED",
-  "url": "https://www.instagram.com/reel/DhVz-KKPpAs/"
+  "url": "https://www.instagram.com/reel/DhVz-KKPpAs/",
+  "numbers": {
+   "read": "2026-12-24 18:15 CT",
+   "views": 64,
+   "reached": 53,
+   "sends": 0,
+   "saves": 0,
+   "profile_visits": 0,
+   "follows": 0
+  }
  },
  {
   "id": "2026-12-25-plate",
@@ -35,13 +55,14 @@
   "time": "6:00 PM",
   "series": "plate",
   "title": "Ten cents and a coast",
-  "first_line": "A ten-cent tax cost this country its entire coast.",
+  "first_line": "Chile took Bolivia's entire coast over a ten-cent tax.",
   "bg": "blue",
   "object": "coin",
   "topic": "Bolivia, Chile, 1879",
   "poster": "metricool",
-  "post_id": 484331108,
-  "status": "PENDING"
+  "post_id": 484992762,
+  "status": "PENDING",
+  "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s"
  },
  {
   "id": "2026-12-26-pictures",
@@ -63,13 +84,14 @@
   "time": "6:00 PM",
   "series": "plate",
   "title": "5.3 million to skip the line",
-  "first_line": "A ship paid five point three million dollars to skip the line.",
+  "first_line": "A ship paid over five million dollars to skip the line.",
   "bg": "teal",
   "object": "ship",
   "topic": "Panama Canal auction",
   "poster": "metricool",
-  "post_id": 484331192,
-  "status": "PENDING"
+  "post_id": 484992828,
+  "status": "PENDING",
+  "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s"
  },
  {
   "id": "2026-12-28-plate",
@@ -77,12 +99,13 @@
   "time": "6:00 PM",
   "series": "plate",
   "title": "No coast",
-  "first_line": "A hundred and thirty million people and no coast.",
+  "first_line": "A hundred and thirty million people, and no coast.",
   "bg": "blush",
   "object": "Ethiopia cut-out",
   "topic": "Ethiopia, Eritrea, Red Sea",
   "status": "READY",
-  "plan": "stories/2026-12-28-plate.json"
+  "plan": "stories/2026-12-28-plate.json",
+  "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s"
  },
  {
   "id": "2026-12-31-pictures",
