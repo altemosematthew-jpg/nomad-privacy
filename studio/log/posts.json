@@ -127,6 +127,6 @@
   "post_id": 484858120,
   "status": "PENDING",
   "plan": "stories/2026-12-31-pictures.json",
-  "note": "Built ahead on Dec 24. On Dec 24 Metricool listed 22 posts published in December (20 by Dec 10, two on Dec 24), already past the free plan's 20, and both of that day's posts still went out. If a post fails with the account-limit message, Buffer is the fix."
+  "note": "Built ahead on Dec 24."
  }
 ]

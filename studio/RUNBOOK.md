@@ -21,14 +21,14 @@ Big news jumps the queue: swap it with the day's post. On a slow day make a Plat
 ```
 cat studio/log/posts.json | tail -60 ; cat studio/LEARNINGS.md
 ```
-Then read what is really scheduled and published (`getScheduledPosts` from three days ago to eight days ahead, plus Buffer if it's there) and put the real status in the log. `PUBLISHED` with a warning usually means the first comment is missing.
+Then read what is really scheduled and published (`getScheduledPosts` from three days ago to eight days ahead) and put the real status in the log. `PUBLISHED` with a warning usually means the first comment is missing.
 
 **What this run does, one build at most:**
 1. **Today has nothing scheduled or published.** If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
-2. **Today is covered.** Work ahead: make the next Plate or Pictures post in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. If Metricool's month is already full and that day is still in this month, put the files on the media branch and log it as `READY` instead. Never build a Dispatch or a Tape ahead of its day.
+2. **Today is covered.** Work ahead: make the next Plate or Pictures post in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. If its story is still moving in the news, put the files on the media branch and log it as `READY` with a `recheck` note instead, so it's scheduled on its own day. Never build a Dispatch or a Tape ahead of its day.
 3. **Everything evergreen in the coming seven days exists.** Update the log and stop. That is a good day.
 
-A post that failed: if the message is about Metricool's monthly limit and Buffer is connected, schedule it in Buffer for the next free 6 PM slot. If Buffer isn't connected, tell the owner that's the one thing missing. Otherwise read the message and fix the cause once.
+A post that failed: read the message and fix the cause once. "You have reached your Metricool account limit" means his paid plan has ended: see section 8.
 
 If there is something to build: `bash studio/setup.sh` (ends with READY, about 3 minutes). No topic from the last 60 days, and not the same opening pattern, colours or object as the post before.
 
@@ -115,10 +115,11 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 
 1. Upload to the month's media branch, plain push, never `main`, never force:
    `bash studio/src/host.sh work/out/<id>.mp4 work/out/<id>-cover.jpg` prints the public links.
-2. Schedule. **If a Buffer connector is there** (search tools for "buffer"), use it: Instagram, reel, the video link, AI-generated on, 6:00 PM America/Chicago. **Otherwise Metricool** `createScheduledPost`: `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoThumbnailUrl` = the cover link, `firstCommentText`, provider instagram, `autoPublish` true. Pictures: `{"type":"POST"}` and up to 10 links.
-3. Read it back (`getScheduledPosts` or Buffer's list): right time, media attached, label on.
+2. Schedule it for 6:00 PM America/Chicago with Metricool's `createScheduledPost`: `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoThumbnailUrl` = the cover link, `firstCommentText`, provider instagram, `autoPublish` true. Pictures: `{"type":"POST"}` and up to 10 links.
+3. Read it back (`getScheduledPosts`): right time, media attached, label on.
 
-**Metricool's free plan publishes 20 posts a calendar month** and fails the 21st at its hour with "You have reached your Metricool account limit." Count what was *published* this month in the log. At 20, or if there is no Buffer, don't schedule: send the owner the finished video and cover with SendUserFile, and say in the notification that Buffer needs connecting. Never delete a post to free a slot, never work around a limit, never buy anything.
+**There is no monthly limit.** He is on Metricool's Starter plan (seen on his Plans and billing page on Dec 24, 2026), and Starter posting is unlimited. Its next payment is January 22, 2027. If posts start failing with "You have reached your Metricool account limit", that plan has ended and the free one publishes only 20 posts a calendar month. Then send the owner the finished video and cover with SendUserFile and tell him the plan ended. Never buy, change or cancel a plan, never delete a post to free a slot, never work around a limit.
+**Instagram only.** The YouTube channel connected in Metricool is his personal one. Nothing from this page goes there.
 
 ## 9. Pictures from outside
 Only public domain, CC0 or CC BY (credit it). Good places: Wikimedia Commons, NASA, US Navy and other US government sites, the Library of Congress. Never politicians or recognizable people, logos, AI pictures that look like photos, or a rival's art.

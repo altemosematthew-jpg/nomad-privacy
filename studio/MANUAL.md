@@ -327,7 +327,7 @@ Paste the caption.
 Turn on Add AI label. Instagram names a reel with a realistic AI voiceover as something that needs it.
 Share it, then share it to your story.
 ### Scheduling
-Schedule in the Instagram app. It’s free, and it takes 25 posts a day, up to 75 days ahead. Metricool’s free plan stops at 20 posts a month, which isn’t enough for one a day. If you do use Metricool, turn on “AI-generated content” for every narrated reel, and it passes the label to Instagram.
+The daily task schedules every post in Metricool. Your Starter plan has no monthly limit. To post one by hand, use the Instagram app: it’s free, and it takes 25 posts a day, up to 75 days ahead. Turn on “AI-generated content” for every narrated reel.
 ### The first hour
 Pin one comment that adds something: the detail that didn’t fit, or the source.
 Answer real comments with a fact, not “thanks”.
