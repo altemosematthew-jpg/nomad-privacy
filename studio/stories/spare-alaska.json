@@ -1,0 +1,353 @@
+{
+ "id": "spare-alaska",
+ "series": "plate",
+ "pace": 1.24,
+ "tape": "ALASKA   586,412 SQUARE MILES   $7.2 MILLION   UNDER 2¢ AN ACRE   ▼",
+ "sounds": {
+  "Seward's": "sˈuəɹdz",
+  "Seward": "sˈuəɹd"
+ },
+ "scenes": [
+  {
+   "say": [
+    "Russia sold **Alaska** for less than *two* cents an acre."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     -172,
+     60,
+     16
+    ],
+    [
+     -153,
+     63.5,
+     22
+    ]
+   ],
+   "close_view": [
+    -151.5,
+    62.6,
+    60
+   ],
+   "far": 0.62,
+   "cuts": [
+    "alaska",
+    "two"
+   ],
+   "fill": [
+    "Alaska",
+    [
+     "Russia",
+     "rose"
+    ]
+   ],
+   "head": [
+    "RUSSIA SOLD ALASKA*",
+    "FOR LESS THAN",
+    "2@two CENTS AN ACRE*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -190,
+      66.5
+     ],
+     "name": "Russia",
+     "say": 0,
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": [
+      -153,
+      64.6
+     ],
+     "name": "Alaska",
+     "say": 0,
+     "dy": 0,
+     "size": 44
+    },
+    {
+     "at": [
+      -150.5,
+      61.4
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "acre"
+    }
+   ]
+  },
+  {
+   "say": [
+    "It was far away, and almost impossible to *defend*.",
+    "*Britain* had already beaten Russia in one war… and it held **Canada**, right next door."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     -172,
+     60,
+     17
+    ],
+    [
+     -130,
+     61,
+     17
+    ]
+   ],
+   "go": "britain",
+   "arrive": "canada",
+   "fill": [
+    "Alaska"
+   ],
+   "then": {
+    "say": "canada",
+    "fill": [
+     "Alaska",
+     [
+      "Canada",
+      "gold"
+     ]
+    ]
+   },
+   "heads": [
+    [
+     "FAR AWAY",
+     "ALMOST IMPOSSIBLE",
+     "TO DEFEND*"
+    ],
+    [
+     "BRITAIN HELD CANADA*",
+     "RIGHT NEXT DOOR"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      -153,
+      65.2
+     ],
+     "name": "Alaska",
+     "say": 0.2,
+     "dy": 0
+    },
+    {
+     "at": [
+      -178,
+      57.5
+     ],
+     "name": "Bering Sea",
+     "say": 0.4,
+     "dy": 0
+    },
+    {
+     "at": [
+      -116,
+      62
+     ],
+     "name": "Canada",
+     "say": "canada",
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "So it sold the whole thing to *America*… for seven point two **million** dollars."
+   ],
+   "kind": "paper",
+   "bg": "green",
+   "title": "The Alaska treaty",
+   "sign": "March 30, 1867",
+   "tool": "pen2",
+   "stamp": {
+    "text": "SOLD",
+    "say": "million"
+   },
+   "head": [
+    "SOLD TO AMERICA",
+    "$7.2@seven MILLION*"
+   ]
+  },
+  {
+   "say": [
+    "Critics called it *Seward's* **Folly**."
+   ],
+   "kind": "hero",
+   "bg": "blush",
+   "cut": "dome",
+   "hit": "folly",
+   "head": [
+    "CRITICS CALLED IT",
+    "“SEWARD'S FOLLY”*"
+   ],
+   "labels": [
+    {
+     "text": "Seward: Secretary of State",
+     "say": "seward's",
+     "x": 285,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "say": [
+    "Until eighteen ninety-six… when *gold* was struck, just over the **border**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     -146,
+     63.8,
+     30
+    ],
+    [
+     -140.2,
+     64.1,
+     95
+    ]
+   ],
+   "fill": [
+    "Alaska",
+    [
+     "Canada",
+     "rose"
+    ]
+   ],
+   "head": [
+    "UNTIL 1896@ninety",
+    "GOLD* STRUCK",
+    "JUST OVER THE BORDER"
+   ],
+   "marks": [
+    {
+     "at": [
+      -139.43,
+      64.06
+     ],
+     "name": "Klondike",
+     "look": "burst",
+     "r": 60,
+     "say": "gold"
+    },
+    {
+     "at": [
+      -143.2,
+      64.9
+     ],
+     "name": "Alaska",
+     "say": 0.2,
+     "dy": 0
+    },
+    {
+     "at": [
+      -137.6,
+      65.0
+     ],
+     "name": "Canada",
+     "say": 0.4,
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "And since nineteen seventy-seven… *Alaska* has pumped more than eighteen **billion** barrels of oil."
+   ],
+   "kind": "count",
+   "bg": "turq",
+   "n": 18,
+   "unit": "drum",
+   "key": "1 drum = 1 billion barrels",
+   "from": "since",
+   "to": "billion",
+   "credit": "Trans-Alaska Pipeline, since June 20, 1977",
+   "heads": [
+    [
+     "SINCE@since 1977@seventy"
+    ],
+    [
+     "MORE THAN 18@eighteen",
+     "BILLION BARRELS*",
+     "OF OIL"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who sold something too **early**."
+   ],
+   "kind": "hero",
+   "bg": "blue",
+   "cut": "alaska",
+   "w": 860,
+   "hit": "early",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO SOLD SOMETHING",
+    "TOO EARLY*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 6,
+  "head": [
+   "SOLD: ALASKA",
+   "UNDER 2¢ AN ACRE*"
+  ],
+  "set": {
+   "cut": "alaska",
+   "w": 900,
+   "bg": "lilac"
+  }
+ },
+ "post": {
+  "day": "2026-12-28",
+  "time": "18:00",
+  "type": "reel",
+  "ai_label": true,
+  "spare": true,
+  "caption": "Russia sold Alaska to the United States in 1867 for less than two cents an acre.\n\nThe price was $7.2 million for 586,412 square miles, more than twice the size of Texas. Russia had already lost the Crimean War to Britain and its allies, and its officials feared losing Alaska to Britain next. The treaty was signed on March 30, 1867.\n\nCritics called it \"Seward's Folly,\" after Secretary of State William Seward, though most newspapers backed the deal. In 1896, gold was struck just over the border, in Canada's Klondike. And since June 20, 1977, more than 18 billion barrels of oil have gone down the Trans-Alaska Pipeline.\n\nSend this to someone who sold something too early.\n\nSources: U.S. National Archives, State Department, Library of Congress, History.com, U.S. Senate, Petroleum News, Wikipedia. The map shows today's borders. Maps: Natural Earth and NOAA relief. Photos: Architect of the Capitol, National Park Service and Wikimedia Commons. Narrated by an AI voice. Not financial advice.\n\n#alaska #russia #history #geography #geopolitics",
+  "comment": "The U.S. didn't pay until August 1, 1868. The cancelled check is still in the National Archives.",
+  "facts": [
+   [
+    "$7.2 million, less than 2 cents an acre",
+    "archives.gov/milestone-documents/check-for-the-purchase-of-alaska; loc.gov/item/2021671100; history.com"
+   ],
+   [
+    "Treaty signed March 30, 1867",
+    "archives.gov; history.state.gov/milestones/1866-1898/alaska-purchase"
+   ],
+   [
+    "586,412 square miles, more than twice the size of Texas",
+    "en.wikipedia.org/wiki/Alaska_Purchase; history.com (586,000, more than twice Texas)"
+   ],
+   [
+    "Nearly defenseless; officials feared losing it to Britain, which had beaten Russia in the Crimean War and held Canada next door",
+    "history.com; en.wikipedia.org/wiki/Alaska_Purchase; history.state.gov"
+   ],
+   [
+    "Critics called it Seward's Folly until the 1896 Klondike gold strike",
+    "archives.gov; history.state.gov"
+   ],
+   [
+    "Most newspapers backed the deal",
+    "history.com; en.wikipedia.org/wiki/Alaska_Purchase"
+   ],
+   [
+    "First oil in the pipeline June 20, 1977; the 18 billionth barrel in December 2019",
+    "murkowski.senate.gov, Dec 9, 2019; petroleumnews.com"
+   ],
+   [
+    "Paid by a Treasury warrant dated August 1, 1868, kept by the National Archives",
+    "archives.gov; loc.gov/item/2021671100"
+   ]
+  ],
+  "recheck": "None needed: closed history."
+ }
+}

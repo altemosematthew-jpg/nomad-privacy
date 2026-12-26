@@ -61,14 +61,14 @@
   "topic": "Bolivia, Chile, 1879",
   "poster": "metricool",
   "post_id": 484992762,
-  "status": "PENDING",
+  "status": "PUBLISHED",
   "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s",
-  "checked": "2026-12-25 3:48 PM CT run: still scheduled for 6:00 PM (reel, AI label on, cover and first comment attached). Dec 26, 27 and 31 are also still scheduled. Dec 28 is READY with its video and cover on the media branch, not scheduled until its Dec 28 news check. Nothing was built: every Plate and Pictures post through Jan 1 exists. Also seen in Metricool, not daily posts and left alone: five image Stories published Dec 24, 8:03 to 8:11 PM."
+  "url": "https://www.instagram.com/reel/DhZBTCdgCJX/"
  },
  {
   "id": "2026-12-26-pictures",
   "date": "2026-12-26",
-  "time": "6:00 PM",
+  "time": "3:58 PM",
   "series": "pictures",
   "title": "7 gaps",
   "first_line": "7 gaps the world's oil squeezes through",
@@ -76,8 +76,10 @@
   "object": "ring",
   "topic": "oil chokepoints",
   "poster": "metricool",
-  "post_id": 484801578,
-  "status": "PENDING"
+  "post_id": 487372632,
+  "status": "PUBLISHED",
+  "url": "https://www.instagram.com/p/DhbX9vbiEAk/",
+  "note": "The owner asked for it live during the Dec 26 run, so it went out at 3:58 PM instead of 6:00 PM. Leave it out when comparing hours."
  },
  {
   "id": "2026-12-27-plate",
@@ -92,7 +94,37 @@
   "poster": "metricool",
   "post_id": 484992828,
   "status": "PENDING",
-  "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s"
+  "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s",
+  "checked": "2026-12-26 4:15 PM CT: still scheduled for 6:00 PM. Dec 31 too. Dec 28 is READY, waiting for its Dec 28 news check."
+ },
+ {
+  "id": "spare-alaska",
+  "spare": true,
+  "date": "2026-12-28",
+  "time": "6:00 PM",
+  "series": "plate",
+  "title": "Under two cents an acre",
+  "first_line": "Russia sold Alaska for less than two cents an acre.",
+  "bg": "lilac",
+  "object": "Alaska cut-out",
+  "topic": "Russia, America, Britain, Alaska 1867",
+  "sources": [
+   "National Archives",
+   "State Department (history.state.gov)",
+   "Library of Congress",
+   "History.com",
+   "Senate press release, Dec 9, 2019",
+   "Petroleum News",
+   "Wikipedia"
+  ],
+  "poster": "metricool",
+  "post_id": 487395281,
+  "uuid": "7663233242730809414",
+  "status": "PENDING",
+  "seconds": 33.7,
+  "plan": "stories/spare-alaska.json",
+  "opening": "new: whole claim in frame one, two cuts in 3 s",
+  "note": "Sits on Dec 28 because the Dec 28 plate is READY but not scheduled. Move it to the next empty day before scheduling that plate."
  },
  {
   "id": "2026-12-28-plate",

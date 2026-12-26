@@ -38,7 +38,11 @@ def part(f,i,a,b,o):
     p.stdin.close(); assert p.wait()==0; os.replace(o+".part.mp4",o)
 def render(f):
     from multiprocessing import get_context
-    X=get_context("spawn"); J=json.load(open(f)); t=time.time(); n=J["id"]; K=json.load(open(AU+n+".json")); assert not K.get("draft"),"the voice isn't recorded yet: run voice first"; N=int(round(K["total"]*FPS)); h=N//2; O=[OUT+f"parts/{n}_{i}.mp4" for i in (0,1)]; P=[X.Process(target=part,args=(f,i,a,b,O[i])) for i,(a,b) in enumerate(((0,h),(h,N)))]; [q.start() for q in P]; [q.join() for q in P]; assert all(q.exitcode==0 for q in P)
+    X=get_context("spawn"); J=json.load(open(f)); t=time.time(); n=J["id"]; K=json.load(open(AU+n+".json")); assert not K.get("draft"),"the voice isn't recorded yet: run voice first"; N=int(round(K["total"]*FPS)); h=N//2; O=[OUT+f"parts/{n}_{i}.mp4" for i in (0,1)]; P=[X.Process(target=part,args=(f,i,a,b,O[i])) for i,(a,b) in enumerate(((0,h),(h,N)))]; one=os.environ.get("ONE_AT_A_TIME")
+    for q in P: q.start(); one and q.join()
+    [q.join() for q in P]
+    for i,q in enumerate(P):   # a half that was stopped (too little memory for two) is drawn again on its own
+        if q.exitcode: q=X.Process(target=part,args=(f,i,*((0,h),(h,N))[i],O[i])); q.start(); q.join(); assert q.exitcode==0
     open(OUT+f"parts/{n}.txt","w").write("".join(f"file '{o}'\n" for o in O)); subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",OUT+f"parts/{n}.txt","-i",AU+n+"_mix.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",OUT+n+".mp4"],check=True); print("drawn",N,"frames in",round(time.time()-t),"s:",OUT+n+".mp4",round(os.path.getsize(OUT+n+".mp4")/1e6,1),"MB")
 def docover(f):
     from story import Story,cover

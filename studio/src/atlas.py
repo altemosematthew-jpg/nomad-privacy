@@ -78,6 +78,7 @@ def countries(res="50m"):
         polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"]
         ps = [Polygon(ring(p[0]), [ring(h) for h in p[1:] if len(ring(h)) > 3]).buffer(0) for p in polys if len(ring(p[0])) > 3]
         out[g["properties"]["name"]] = unary_union(ps)
+    if "United States of America" in out: out["Alaska"] = out["United States of America"].intersection(unary_union([box(-195, 50.5, -129.9, 73), box(165, 50.5, 180.1, 73)])).buffer(0)
     _topo[res] = out; return out
 def lake(name):
     for f in json.load(open(f"{R}/data/lakes50.geojson"))["features"]:

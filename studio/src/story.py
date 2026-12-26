@@ -268,14 +268,19 @@ def shapes(b):
     """Every country that touches the box, as rings in map units."""
     from shapely.geometry import box
     k=tuple(round(v,1) for v in b)
-    if k not in _R: bx=box(*b); _R[k]={n:rings(to_m(g.intersection(bx).buffer(0))) for n,g in countries().items() if g.intersects(bx)}
+    if k not in _R:
+        from shapely.affinity import translate
+        bx=box(*b); _R[k]={}
+        for n,g in countries().items():   # the world repeats every 360 degrees, so a view across the date line gets both sides
+            q=[translate(g,d).intersection(bx) for d in (-360,0,360) if g.bounds[0]+d<b[2] and g.bounds[2]+d>b[0]]; q=[z for z in q if not z.is_empty]
+            if q: _R[k][n]=rings(to_m((q[0] if len(q)==1 else unary_union([z.buffer(.03) for z in q]).buffer(-.03)).buffer(0)))
     return _R[k]
 class Land:
     def __init__(s,bbox,S,style="violet",hl=(),dim=()):
         lon0,lat0,lon1,lat1=bbox; lat0,lat1=max(-78,lat0),min(80,lat1); s.S=S; s.x0=lon0; s.y1=merc(lat1); w,h=int((lon1-lon0)*S),int((s.y1-merc(lat0))*S); s.w,s.h=w,h; sea,lnd,brd,hot=[np.array(hx(q)[::-1],np.float32)*255 for q in STY[style]]
-        lon=lon0+(np.arange(w)+.5)/S; lat=inv_merc(s.y1-(np.arange(h)+.5)/S); X=np.ascontiguousarray(np.broadcast_to(((lon+180)*30-.5).astype(np.float32),(h,w))); Y=np.ascontiguousarray(np.broadcast_to(((90-lat)*30-.5).astype(np.float32)[:,None],(h,w))); ox,oy=max(0,int(X.min())-4),max(0,int(Y.min())-4); ex,ey=int(X.max())+6,int(Y.max())+6
-        cut_=lambda a,k: np.array(a[oy//k:ey//k+2,ox//k:ex//k+2]); sh=cv2.remap(cut_(relief.SH,1),X-ox,Y-oy,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32); ss=cv2.remap(cut_(relief.SS,2),(X+.5)/2-.5-ox//2,(Y+.5)/2-.5-oy//2,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
-        G=shapes((lon0,lat0,lon1,lat1)); cam=Cam(lon0,0,S,0,0); cam.y=s.y1; hl=[(q,None) if isinstance(q,str) else tuple(q) for q in hl]; bad=[n for n,_ in hl if n not in G]
+        lon=lon0+(np.arange(w)+.5)/S; lat=inv_merc(s.y1-(np.arange(h)+.5)/S); X=np.ascontiguousarray(np.broadcast_to(((lon+180)*30-.5).astype(np.float32),(h,w))); Y=np.ascontiguousarray(np.broadcast_to(((90-lat)*30-.5).astype(np.float32)[:,None],(h,w))); ox,oy=int(X.min())-4,max(0,int(Y.min())-4); ex,ey=int(X.max())+6,int(Y.max())+6
+        cut_=lambda a,k: np.array(a[oy//k:ey//k+2])[:,np.arange(ox//k,ex//k+2)%a.shape[1]]; sh=cv2.remap(cut_(relief.SH,1),X-ox,Y-oy,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32); ss=cv2.remap(cut_(relief.SS,2),(X+.5)/2-.5-ox//2,(Y+.5)/2-.5-oy//2,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+        G=shapes((lon0,lat0,lon1,lat1)); cam=Cam(lon0,0,S,0,0); cam.y=s.y1; hl=[(q,None) if isinstance(q,str) else tuple(q) for q in hl]; bad=[n for n,_ in hl if n not in countries()]; hl=[q for q in hl if bad or q[0] in G]
         if bad: raise SystemExit(f"map: no country called {bad} in this view. In view: {sorted(G)}")
         def mask(names,stroke=0.):
             q=MASK(w,h); c=cairo.Context(q); c.new_path(); [relief.atlas_path(c,G[n],cam,w,h) for n in names]; c.set_source_rgba(1,1,1,1)

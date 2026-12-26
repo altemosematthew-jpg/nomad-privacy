@@ -2,7 +2,7 @@
 Starting points, not facts. Check every number in two sources before it goes in a script. Cross an idea out here once it's posted.
 ## Plates
 - "The Dutch kept this island. England kept Manhattan." Run, Indonesia, nutmeg, Treaty of Breda 1667.
-- "America bought this for less than two cents an acre." Alaska, 1867, $7.2 million.
+- ~~"America bought this for less than two cents an acre." Alaska, 1867, $7.2 million.~~ Built as the spare, Dec 26, 2026.
 - "This country dug up most of itself and sold it." Nauru and its phosphate.
 - "Five foreign armies have bases in this one small country." Djibouti: who they are, what they pay.
 - "One small country owns part of seven thousand companies." Norway's oil fund. Use the fund's own latest number.
