@@ -1,16 +1,21 @@
 # What the numbers say so far (keep this under 40 lines)
-Updated Dec 24, 2026, evening.
+Updated Dec 27, 2026 (Sunday review).
 ## Holds so far
 - **The share who stay past 3 seconds decides the reach.** Across 24 world stories it moves with views (r = 0.70).
 - **Named powers against each other win.** "Russia's oil hit from two sides" 909 views, 62% stayed, 12 seconds watched. Next: Trump, Xi and Putin 413, Canada and Europe on tariffs 399 (59% stayed), Russian missiles in Poland 393.
 - World stories: median 140 views, 44% stayed, 6 seconds watched.
 - **Stock-only reels fail.** 15 stock lists: median 20 views, 20% stayed, 3 seconds. Stop making them. One company with a face and a name did better: Nvidia's CEO, 238 views, 44% stayed.
-## The new style, first two reels (Dec 24, same day, too early to judge)
-- "331 to nothing": 114 views, 24% stayed past 3 seconds, 7 seconds watched of 42. Its first two seconds were a number over one picture. The oil reel at noon: 64 views.
-- Both reached almost only people who don't follow the page (97 to 100%), so Instagram is testing them. No sends, no saves, no profile visits yet.
-- Movement on screen in the first 3 seconds was the weak spot. The reels for Dec 25, 27 and 28 were rebuilt before they went out: whole claim in the first frame, two hard cuts, first sentence under 3 seconds. **Compare them with 24%.** That's the test of the new opening.
-- The account is healthy: Instagram's Account Status page shows no limits (checked Dec 24).
+## The new opening: one reel in, and it is the best sign yet (read Dec 27)
+| Reel | Opening | Views | Reached | Stayed past 3 s | Seconds watched | Sends | Saves |
+|---|---|---|---|---|---|---|---|
+| Dec 24, 8:50 AM, Tape "331 to nothing" (42 s) | old: a number over one picture | 116 | 103 | 20.8% | 7.1 | 0 | 0 |
+| Dec 24, noon, Dispatch "Three words and oil" (35 s) | old | 122 | 104 | 34.0% | 6.7 | 0 | 0 |
+| Dec 25, 6 PM, Plate "Ten cents and a coast" (34 s), after 46 hours | **new: whole claim in frame one, a country named first, two cuts in 3 s** | 867 | 755 | 60.2% | 12.8 | 0 | 1 |
+- The Bolivia plate got about seven times the views of the two old-opening reels and kept 60% past 3 seconds against 21% and 34%. That is the level of the page's best reel ever (909 views, 62%).
+- **One reel proves nothing.** Three things changed at once: the opening, the kind of story (a closed piece of history, not news) and the hour (6 PM, not morning or noon). The Panama Canal plate (Dec 27) and the next ones will show which mattered.
+- Nothing on sends yet: 0 on all three reels, 1 save. Once the opening holds, the send line is the next thing to test.
+- Pictures: "7 gaps" (Dec 26) went out at 3:58 PM at the owner's request. Not read yet; leave it out when comparing hours.
 ## Rules until ten new-style posts are three days old
-- Don't change the hour (6 PM Central), the voice or the look. Change only the first three seconds and the choice of story.
+- Don't change the hour (6 PM Central), the voice or the look. Keep the new opening on every reel: whole claim in the first frame, name first, two hard cuts before second three.
 - Judge a reel by the share who stay, then seconds watched, then sends. Views come last.
-- Goals: 50% past 3 seconds, 15 seconds watched, 5 sends per 1,000 reached, 3 follows per 1,000 reached.
+- Goals: 50% past 3 seconds (Bolivia: 60%), 15 seconds watched (12.8), 5 sends per 1,000 reached (0 so far), 3 follows per 1,000 reached.

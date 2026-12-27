@@ -14,15 +14,17 @@
   "status": "PUBLISHED",
   "url": "https://www.instagram.com/reel/DhVdT6io7ud/",
   "numbers": {
-   "read": "2026-12-24 18:15 CT",
-   "views": 114,
+   "read": "2026-12-27 15:56 CT",
+   "views": 116,
    "reached": 103,
-   "stayed_3s_pct": 23.8,
-   "avg_seconds": 7.0,
+   "stayed_3s_pct": 20.8,
+   "avg_seconds": 7.1,
    "sends": 0,
    "saves": 0,
    "profile_visits": 0,
-   "follows": 0
+   "follows": 0,
+   "likes": 2,
+   "comments": 1
   }
  },
  {
@@ -40,13 +42,17 @@
   "status": "PUBLISHED",
   "url": "https://www.instagram.com/reel/DhVz-KKPpAs/",
   "numbers": {
-   "read": "2026-12-24 18:15 CT",
-   "views": 64,
-   "reached": 53,
+   "read": "2026-12-27 15:56 CT",
+   "views": 122,
+   "reached": 104,
    "sends": 0,
    "saves": 0,
    "profile_visits": 0,
-   "follows": 0
+   "follows": 0,
+   "stayed_3s_pct": 34.0,
+   "avg_seconds": 6.7,
+   "likes": 2,
+   "comments": 1
   }
  },
  {
@@ -63,7 +69,18 @@
   "post_id": 484992762,
   "status": "PUBLISHED",
   "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s",
-  "url": "https://www.instagram.com/reel/DhZBTCdgCJX/"
+  "url": "https://www.instagram.com/reel/DhZBTCdgCJX/",
+  "numbers": {
+   "read": "2026-12-27 15:56 CT, 46 hours after posting: early, read again when three days old",
+   "views": 867,
+   "reached": 755,
+   "stayed_3s_pct": 60.2,
+   "avg_seconds": 12.8,
+   "sends": 0,
+   "saves": 1,
+   "likes": 8,
+   "comments": 2
+  }
  },
  {
   "id": "2026-12-26-pictures",
@@ -95,7 +112,7 @@
   "post_id": 484992828,
   "status": "PENDING",
   "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s",
-  "checked": "2026-12-26 4:15 PM CT: still scheduled for 6:00 PM. Dec 31 too. Dec 28 is READY, waiting for its Dec 28 news check."
+  "checked": "2026-12-27 3:58 PM CT: still scheduled for 6:00 PM. The spare is still on Dec 28. Dec 31 and Jan 2 are scheduled. Dec 28 is READY, waiting for its Dec 28 news check."
  },
  {
   "id": "spare-alaska",
@@ -161,5 +178,32 @@
   "status": "PENDING",
   "plan": "stories/2026-12-31-pictures.json",
   "note": "Built ahead on Dec 24."
+ },
+ {
+  "id": "2027-01-02-pictures",
+  "date": "2027-01-02",
+  "time": "6:00 PM",
+  "series": "pictures",
+  "title": "Less than a third",
+  "first_line": "China has less than a third of America's gold",
+  "bg": "violet",
+  "object": "gold China cut-out",
+  "topic": "official gold reserves: United States, Germany, China, Italy, France, Russia, Switzerland",
+  "sources": [
+   "Reuters comparison reported by The Nation, Dec 8, 2026",
+   "South China Morning Post, Dec 9, 2026",
+   "Yicai Global, Dec 8, 2026 (China's State Administration of Foreign Exchange)",
+   "Kitco, Oct 21, 2026 (Bank of Russia)",
+   "CEOWORLD, Nov 22, 2026",
+   "Money Metals, Dec 13, 2026",
+   "BullionVault",
+   "WorldStats (IMF data ranked by the World Gold Council)"
+  ],
+  "poster": "metricool",
+  "post_id": 488892077,
+  "uuid": "1635601694997630338",
+  "status": "PENDING",
+  "plan": "stories/2027-01-02-pictures.json",
+  "note": "Built ahead on Dec 27. A dated snapshot: China at the end of November, Russia at the end of September, the others latest reported. China's December figure comes out about Jan 7, after this goes out. The calendar's idea for this day was an oil barrel; oil was posted on Dec 24 and 26, so it went to gold."
  }
 ]

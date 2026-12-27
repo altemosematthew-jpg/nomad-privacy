@@ -19,7 +19,7 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - "One stuck ship blocked a tenth of the world's trade." Suez, March 2021.
 - "This country is completely inside another country." Lesotho, which sells its neighbor water.
 ## Pictures (6 to 9 slides)
-- Who holds the most gold. World Gold Council, latest quarter.
+- ~~Who holds the most gold. World Gold Council, latest quarter.~~ Scheduled for Jan 2, 2027.
 - ~~Who America owes money to. U.S. Treasury, latest month.~~ Scheduled for Dec 31, 2026.
 - The eight busiest container ports. Lloyd's List.
 - Countries that live on one export. UN Comtrade or the World Bank.

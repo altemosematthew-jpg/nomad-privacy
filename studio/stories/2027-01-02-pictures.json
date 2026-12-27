@@ -1,0 +1,361 @@
+{
+ "id": "2027-01-02-pictures",
+ "series": "pictures",
+ "tape": "OFFICIAL GOLD RESERVES ▲ TONNES ▲ LATE 2026",
+ "cover": {
+  "bg": "violet",
+  "head": [
+   "CHINA HAS LESS",
+   "THAN A THIRD OF",
+   "AMERICA'S_GOLD*"
+  ],
+  "cut": "china-gold",
+  "w": 720,
+  "foot": "Swipe. After 25 months of buying."
+ },
+ "slides": [
+  {
+   "n": 1,
+   "bg": "blue",
+   "name": "United States",
+   "big": "8,133",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Latest reported",
+   "facts": [
+    "More than Germany and China combined.",
+    "More than three times China's."
+   ],
+   "map": {
+    "view": [
+     -96.5,
+     38.5,
+     15.5
+    ],
+    "fill": [
+     "United States of America"
+    ],
+    "marks": [
+     {
+      "at": [
+       -100,
+       53
+      ],
+      "name": "Canada",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       -102.5,
+       24.5
+      ],
+      "name": "Mexico",
+      "dot": false,
+      "dy": 0
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "bg": "turq",
+   "name": "Germany",
+   "big": "3,349",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Latest reported",
+   "facts": [
+    "Less than half of America's.",
+    "About 890 tonnes ahead of China."
+   ],
+   "cut": "germany",
+   "w": 500
+  },
+  {
+   "n": 3,
+   "bg": "red",
+   "name": "China",
+   "big": "2,455",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Nov. 30, 2026",
+   "facts": [
+    "Likely passed Italy and France in November.",
+    "Added gold for 25 months in a row."
+   ],
+   "cut": "china",
+   "w": 760
+  },
+  {
+   "n": 4,
+   "bg": "green",
+   "name": "Italy",
+   "big": "2,452",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Latest reported",
+   "facts": [
+    "Just 3.5 tonnes behind China.",
+    "The same figure all through 2026."
+   ],
+   "cut": "italy",
+   "w": 620
+  },
+  {
+   "n": 5,
+   "bg": "sea",
+   "name": "France",
+   "big": "2,437",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Latest reported",
+   "facts": [
+    "18.3 tonnes behind China.",
+    "14.8 tonnes behind Italy."
+   ],
+   "map": {
+    "view": [
+     2.6,
+     47.45,
+     46
+    ],
+    "fill": [
+     "France"
+    ],
+    "marks": [
+     {
+      "at": [
+       10.2,
+       50.4
+      ],
+      "name": "Germany",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       -4.0,
+       43.3
+      ],
+      "name": "Spain",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       9.0,
+       45.2
+      ],
+      "name": "Italy",
+      "dot": false,
+      "dy": 0
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "bg": "lilac",
+   "name": "Russia",
+   "big": "2,264",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Sept. 30, 2026",
+   "facts": [
+    "Down about 62 tonnes since December 2025.",
+    "About 190 tonnes behind China."
+   ],
+   "map": {
+    "view": [
+     100,
+     62,
+     6.6
+    ],
+    "cy": 830,
+    "fill": [
+     "Russia"
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "bg": "blush",
+   "name": "Switzerland",
+   "big": "1,040",
+   "unit": [
+    "TONNES",
+    "OF GOLD"
+   ],
+   "when": "Latest reported",
+   "facts": [
+    "Less than half of Russia's.",
+    "India and Japan come next."
+   ],
+   "map": {
+    "view": [
+     8.25,
+     46.8,
+     175
+    ],
+    "style": "red",
+    "fill": [
+     "Switzerland"
+    ],
+    "marks": [
+     {
+      "at": [
+       8.9,
+       48.0
+      ],
+      "name": "Germany",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       6.0,
+       47.35
+      ],
+      "name": "France",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       9.2,
+       45.75
+      ],
+      "name": "Italy",
+      "dot": false,
+      "dy": 0
+     },
+     {
+      "at": [
+       10.35,
+       47.25
+      ],
+      "name": "Austria",
+      "dot": false,
+      "dy": 0
+     }
+    ]
+   }
+  }
+ ],
+ "end": {
+  "bg": "night",
+  "head": [
+   "AMERICA'S PILE",
+   "DIDN'T MOVE IN 2026.",
+   "CHINA'S_DID*"
+  ],
+  "foot": "Save this for the next gold headline.",
+  "source": "Sources: Reuters, China's SAFE, Bank of Russia via Kitco. Officially reported figures, 2026."
+ },
+ "post": {
+  "day": "2027-01-02",
+  "time": "18:00",
+  "type": "post",
+  "ai_label": false,
+  "caption": "China's central bank holds less than a third of the gold the United States does, even after buying for 25 months in a row.\n\nChina reported 78.94 million ounces at the end of November 2026, or 2,455.3 tonnes, after adding 19.9 tonnes that month. A Reuters comparison found that likely put it past Italy (2,451.8 tonnes) and France (2,437.0) into third place. Neither had published a November figure yet; both showed the same holdings as at the start of 2026.\n\nThe United States reports 8,133.5 tonnes and Germany 3,349.1. Russia had 2,264 tonnes at the end of September, about 62 tonnes less than in December 2025. Switzerland has about 1,040.\n\nTwo cautions. These are officially reported figures, and some analysts think China holds more than it reports. And the list counts countries only: the International Monetary Fund's own gold is counted separately.\n\nSave this for the next headline about who is buying gold.\n\nSources: a Reuters comparison reported by The Nation, Dec. 8, 2026; South China Morning Post, Dec. 9; Yicai Global, citing China's State Administration of Foreign Exchange; Kitco, citing the Bank of Russia; Money Metals; BullionVault; WorldStats. Maps: Natural Earth and NOAA relief. Not financial advice.\n\n#gold #china #goldreserves #centralbanks #geopolitics",
+  "comment": "On reported figures, China was fifth a month earlier: 1.6 tonnes behind France and 16.4 behind Italy.",
+  "facts": [
+   {
+    "claim": "China (People's Bank of China): 78.94 million fine troy ounces = 2,455.3 tonnes at the end of November 2026, after adding 640,000 ounces (19.9 tonnes) in November; 25th month of additions in a row",
+    "sources": [
+     "https://www.nationthailand.com/news/world/40074390 (Reuters comparison, Dec 8, 2026)",
+     "https://www.yicaiglobal.com/news/chinas-central-bank-hikes-gold-reserves-for-25th-straight-month (SAFE figures, Dec 8, 2026)",
+     "https://scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder (about 2,455 tonnes, Dec 9, 2026)",
+     "https://www.moneymetals.com/news/2026/12/13/china-now-has-worlds-third-largest-official-gold-reserves-005439"
+    ]
+   },
+   {
+    "claim": "China likely passed Italy (2,451.8 tonnes) and France (2,437.0 tonnes) to become the third-largest national holder in November; hedged ('likely', 'may have') because Italy and France had not published November figures",
+    "sources": [
+     "https://www.nationthailand.com/news/world/40074390",
+     "https://scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder",
+     "https://www.moneymetals.com/news/2026/12/13/china-now-has-worlds-third-largest-official-gold-reserves-005439"
+    ]
+   },
+   {
+    "claim": "United States 8,133.5 tonnes; Germany 3,349.1 tonnes",
+    "sources": [
+     "https://www.nationthailand.com/news/world/40074390",
+     "https://www.moneymetals.com/news/2026/12/13/china-now-has-worlds-third-largest-official-gold-reserves-005439",
+     "https://worldstats.io/lists/gold-reserves-by-country (8,133 and 3,349, Q3 / October 2026)"
+    ]
+   },
+   {
+    "claim": "United States, Italy and France show the same figure at the start of 2026 and late in 2026 (8,133.5, 2,451.8, 2,437.0)",
+    "sources": [
+     "https://www.bullionvault.com/gold-news/infographics/which-country-owns-most-gold-gold-reserves-nation (start of 2026)",
+     "https://www.nationthailand.com/news/world/40074390 (December 2026)"
+    ]
+   },
+   {
+    "claim": "Russia: 72.8 million troy ounces = 2,264 tonnes at the end of September 2026, about 62 tonnes less than in December 2025",
+    "sources": [
+     "https://www.kitco.com/news/article/2026-10-21/russia-sells-62-tonnes-gold-september-bullion-reserves-fall-lowest-level (Bank of Russia figures)",
+     "https://ceoworld.biz/2026/11/22/russia-sells-gold-as-poland-reaches-700-tonnes-central-bank-gold-splits-in-two/",
+     "https://worldstats.io/lists/gold-reserves-by-country (2,264)"
+    ]
+   },
+   {
+    "claim": "Switzerland about 1,040 tonnes (1,039.9); India (881) and Japan (846) come next; the list counts countries only, the IMF is counted separately",
+    "sources": [
+     "https://worldstats.io/lists/gold-reserves-by-country",
+     "https://www.bullionvault.com/gold-news/infographics/which-country-owns-most-gold-gold-reserves-nation",
+     "https://www.nationthailand.com/news/world/40074390 (IMF counted separately)"
+    ]
+   },
+   {
+    "claim": "Some analysts think China holds more gold than it reports",
+    "sources": [
+     "https://www.nationthailand.com/news/world/40074390 (Julius Baer's Carsten Menke)",
+     "https://www.moneymetals.com/news/2026/12/13/china-now-has-worlds-third-largest-official-gold-reserves-005439"
+    ]
+   },
+   {
+    "claim": "Worked out from the figures above: China / United States = 30.2%; Germany + China = 5,804.4 < 8,133.5; Germany / United States = 41.2%; Germany - China = 893.8; China - Italy = 3.5; China - France = 18.3; Italy - France = 14.8; China - Russia = 191.3 (different month-ends); Switzerland / Russia = 45.9%",
+    "sources": [
+     "arithmetic"
+    ]
+   },
+   {
+    "claim": "Cut because it had one source: the IMF's 2,814 tonnes; Russia's ten months of sales in a row; 191 tonnes bought by China since November 2024",
+    "sources": []
+   },
+   {
+    "claim": "First comment, worked out: China at the end of October = 78.30 million ounces = 2,435.4 tonnes (78.94 million minus the 640,000 added in November); France 2,437.0 - 2,435.4 = 1.6; Italy 2,451.8 - 2,435.4 = 16.4",
+    "sources": [
+     "arithmetic from the Reuters comparison and Yicai figures"
+    ]
+   }
+  ],
+  "recheck": "A dated snapshot. China's December figure comes out about January 7, after this goes out. If a run before January 2 sees that Italy or France published a changed figure, or a newer ranking, fix slides 3 to 5 and the caption before it goes out.",
+  "alt": [
+   "China has less than a third of America's gold. A gold map of China wrapped in gold ticker tape.",
+   "1. United States: 8,133 tonnes of gold, latest reported figure. More than Germany and China combined. More than three times China's.",
+   "2. Germany: 3,349 tonnes of gold, latest reported figure. Less than half of America's. About 890 tonnes ahead of China.",
+   "3. China: 2,455 tonnes of gold on November 30, 2026. Likely passed Italy and France in November. Added gold for 25 months in a row.",
+   "4. Italy: 2,452 tonnes of gold, latest reported figure. Just 3.5 tonnes behind China. The same figure all through 2026.",
+   "5. France: 2,437 tonnes of gold, latest reported figure. 18.3 tonnes behind China. 14.8 tonnes behind Italy.",
+   "6. Russia: 2,264 tonnes of gold on September 30, 2026. Down about 62 tonnes since December 2025. About 190 tonnes behind China.",
+   "7. Switzerland: 1,040 tonnes of gold, latest reported figure. Less than half of Russia's. India and Japan come next.",
+   "America's pile didn't move in 2026. China's did. Sources: Reuters, China's SAFE, Bank of Russia via Kitco. Officially reported figures, 2026."
+  ]
+ }
+}
