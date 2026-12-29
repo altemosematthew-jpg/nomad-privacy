@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-29-dispatch",
+ "series": "dispatch",
+ "pace": 1.24,
+ "tape": "CUBA   DIPLOMATIC RELATIONS SEVERED   DEC 28, 2026   ▼",
+ "sounds": {},
+ "scenes": [
+  {
+   "say": [
+    "Cuba just **cut** diplomatic *ties* with America."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     -83.0,
+     27.0,
+     26
+    ],
+    [
+     -81.5,
+     25.0,
+     36
+    ]
+   ],
+   "close_view": [
+    -80.4,
+    23.3,
+    88
+   ],
+   "cuts": [
+    "cut",
+    "ties"
+   ],
+   "fill": [
+    "Cuba",
+    [
+     "United States of America",
+     "gold"
+    ]
+   ],
+   "head": [
+    "CUBA*",
+    "CUT DIPLOMATIC TIES",
+    "WITH AMERICA*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -79.0,
+      21.9
+     ],
+     "name": "Cuba",
+     "say": 0,
+     "dy": 0,
+     "size": 44
+    }
+   ],
+   "gate": {
+    "at": [
+     -81.8,
+     23.85
+    ],
+    "say": "america",
+    "text": "TIES CUT"
+   }
+  },
+  {
+   "say": [
+    "Early *Monday*, American fighter jets struck a naval **shipyard** in Havana."
+   ],
+   "kind": "days",
+   "bg": "red",
+   "pages": [
+    [
+     "December",
+     27,
+     "Sunday"
+    ],
+    [
+     "December",
+     28,
+     "Monday"
+    ]
+   ],
+   "flip": "monday",
+   "head": [
+    "EARLY MONDAY",
+    "AMERICAN JETS STRUCK",
+    "A SHIPYARD IN HAVANA*"
+   ]
+  },
+  {
+   "say": [
+    "President Trump said Cuba was “building, assembling, and **testing** various attack drones.”"
+   ],
+   "kind": "quote",
+   "bg": "night",
+   "who": "Donald Trump, Dec 28",
+   "heads": [
+    [
+     "PRESIDENT TRUMP",
+     "SAID CUBA WAS"
+    ],
+    [
+     "“BUILDING, ASSEMBLING,",
+     "AND TESTING VARIOUS",
+     "ATTACK DRONES”"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "Cuba's president says it *never* bought or built offensive **weapons**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     -79.6,
+     21.9,
+     62
+    ],
+    [
+     -79.9,
+     22.0,
+     80
+    ]
+   ],
+   "fill": [
+    [
+     "Cuba",
+     "gold"
+    ]
+   ],
+   "head": [
+    "CUBA'S PRESIDENT SAYS",
+    "IT NEVER BOUGHT OR BUILT",
+    "OFFENSIVE WEAPONS*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -82.37,
+      23.12
+     ],
+     "name": "Havana",
+     "say": 0.2,
+     "dy": -46,
+     "size": 36
+    }
+   ],
+   "credit": "Miguel Díaz-Canel, Dec 28"
+  },
+  {
+   "say": [
+    "The same day, Cuba declared relations **severed**… and ordered American diplomats *out*."
+   ],
+   "kind": "paper",
+   "bg": "blush",
+   "title": "Diplomatic relations",
+   "sign": "Havana, Dec. 28, 2026",
+   "tool": "pen2",
+   "stamp": {
+    "text": "SEVERED",
+    "say": "severed"
+   },
+   "heads": [
+    [
+     "THE SAME DAY",
+     "CUBA DECLARED",
+     "RELATIONS SEVERED*"
+    ],
+    [
+     "AND ORDERED",
+     "AMERICAN DIPLOMATS",
+     "OUT*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "In Washington, the Pentagon *defends* the strike… while Democrats and some Republicans **question** it."
+   ],
+   "kind": "hero",
+   "bg": "sea",
+   "cut": "dome",
+   "heads": [
+    [
+     "IN WASHINGTON",
+     "THE PENTAGON",
+     "DEFENDS THE STRIKE"
+    ],
+    [
+     "DEMOCRATS AND",
+     "SOME REPUBLICANS",
+     "QUESTION IT*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "…And the two countries are less than a **hundred** miles apart."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     -81.2,
+     24.2,
+     120
+    ],
+    [
+     -81.75,
+     23.6,
+     250
+    ]
+   ],
+   "fill": [
+    "Cuba",
+    [
+     "United States of America",
+     "gold"
+    ]
+   ],
+   "head": [
+    "THE TWO COUNTRIES",
+    "LESS THAN 100@hundred* MILES",
+    "APART"
+   ],
+   "route": {
+    "pts": [
+     [
+      -81.78,
+      24.55
+     ],
+     [
+      -81.81,
+      23.85
+     ],
+     [
+      -81.84,
+      23.17
+     ]
+    ],
+    "say": "less",
+    "to": "miles",
+    "text": "UNDER 100 MILES",
+    "w": 60
+   },
+   "marks": [
+    {
+     "at": [
+      -81.78,
+      24.57
+     ],
+     "name": "Key West, Florida",
+     "say": 0.2,
+     "dy": -44
+    },
+    {
+     "at": [
+      -80.8,
+      22.8
+     ],
+     "name": "Cuba",
+     "say": 0,
+     "dy": 0,
+     "size": 40
+    }
+   ],
+   "credit": "Measured on Natural Earth maps"
+  },
+  {
+   "say": [
+    "Send this to someone who has been to **Havana**."
+   ],
+   "kind": "hero",
+   "bg": "aqua",
+   "cut": "cuba",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO HAS BEEN",
+    "TO HAVANA*"
+   ],
+   "w": 860,
+   "rot": -0.08
+  }
+ ],
+ "cover": {
+  "scene": 7,
+  "head": [
+   "CUBA CUTS TIES",
+   "WITH AMERICA*"
+  ],
+  "set": {
+   "cut": "cuba",
+   "w": 900,
+   "bg": "night"
+  }
+ },
+ "post": {
+  "day": "2026-12-29",
+  "time": "18:00",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "Cuba has cut diplomatic ties with the United States after a U.S. airstrike on Havana.\n\nBefore dawn on Monday, December 28, U.S. fighter jets struck a naval shipyard in Cuba's capital. President Trump said Cuba was \"building, assembling, and testing various attack drones.\" Cuba's president, Miguel Díaz-Canel, said his country has never bought or built offensive weapons, and that one person was wounded.\n\nThe same day, Cuba's foreign minister, Bruno Rodríguez, declared diplomatic relations severed and said U.S. diplomats must leave. The two countries had restored those ties in July 2015.\n\nIn Washington, the Pentagon defended the strike, while Democrats and some Republicans questioned it. Several Democrats said they had seen no evidence of an imminent threat.\n\nAt the closest point, Florida and Cuba are less than 100 miles apart.\n\nThis story is still moving.\n\nSend this to someone who has been to Havana.\n\nSources: Associated Press, UPI, The Hill and Euronews (Dec. 28, 2026); The Defense Post and Latin Times (Dec. 29). Distance measured on Natural Earth maps. Maps: Natural Earth and NOAA relief. Photos: Architect of the Capitol, National Park Service and Wikimedia Commons. Narrated by an AI voice.\n\n#cuba #havana #unitedstates #worldnews #geopolitics",
+  "comment": "The jets were F-35s, Pentagon chief Pete Hegseth said.",
+  "facts": [
+   [
+    "U.S. airstrikes hit a naval shipyard in Havana before dawn on Monday, Dec 28, 2026",
+    "AP via ksl.com ('predawn airstrikes Monday on a naval shipyard in Cuba's capital'); The Hill via Yahoo ('early-morning airstrike', 'military facility and naval shipyard in Havana'); Euronews"
+   ],
+   [
+    "Trump said Cuba was 'building, assembling, and testing various attack drones' (Truth Social, Dec 28)",
+    "Euronews; The Hill via Yahoo"
+   ],
+   [
+    "Cuba's president Miguel Díaz-Canel said Cuba never bought or built offensive weapons",
+    "Euronews ('Cuba has neither acquired nor developed offensive weapons', on X); The Hill via Yahoo (denied Cuba 'bought or built offensive weapons')"
+   ],
+   [
+    "Díaz-Canel said one person was wounded",
+    "AP via ksl.com; UPI via Yahoo; Euronews"
+   ],
+   [
+    "Cuba's foreign minister Bruno Rodríguez declared diplomatic relations with the U.S. severed on Monday",
+    "UPI via Yahoo ('I declare the severance of diplomatic relations'); The Hill via Yahoo; AP via ksl.com ('Cuba severed remaining diplomatic ties')"
+   ],
+   [
+    "U.S. diplomats were ordered to leave; no deadline in hours or days was published",
+    "The Hill via Yahoo ('Cuba orders US diplomats out of the country', 'soon-to-be-set deadline'); UPI via Yahoo ('strict deadline'); Euronews"
+   ],
+   [
+    "The Pentagon defended the strike",
+    "Euronews (Hegseth on X: 'We know Cuba has been covertly procuring, assembling, storing, and testing these attack drones'); AP via ksl.com (Trump and Pentagon officials posted images)"
+   ],
+   [
+    "Democrats and some Republicans questioned the strike; several Democrats said they saw no evidence of an imminent threat",
+    "The Hill via Yahoo ('swift condemnation from Democrats, some Republicans'); Euronews (Sen. Moran, Sen. Booker, Rep. Jayapal); AP via ksl.com (Sen. Warner and Rep. Himes: 'Nothing in the intelligence we have reviewed ... suggests that there was an imminent threat')"
+   ],
+   [
+    "Florida and Cuba are less than 100 miles apart at the closest point",
+    "Measured in this run on Natural Earth 1:50m data: Key West to the nearest Cuban coast is about 96 miles (Key West to central Havana is about 106, so the line is drawn to the coast, not to Havana)"
+   ],
+   [
+    "The jets were F-35s (first comment)",
+    "AP via ksl.com ('carried out by F-35 fighter jets'); Euronews (Hegseth: 'US F-35 fighter jets')"
+   ],
+   [
+    "The two countries restored diplomatic ties in July 2015 (caption only)",
+    "UPI via Yahoo ('restored diplomatic relations on July 20, 2015'); The Defense Post, Dec 29 ('formal ties that the two countries resumed in July 2015')"
+   ]
+  ],
+  "left_out": "Flight cancellations and the FAA airspace ban had one readable source each (the Reuters and airline pages would not open), so they are not in the post. The 2015 date of restored relations had one source (UPI) and is not in the post either.",
+  "recheck": "A moving story. Before scheduling, search once for news from Dec 29: hold the post if relations were restored, if there was a second strike, or if either side withdrew the claims quoted here.",
+  "video": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/604927897ee4244ce915b91476ef2c58a46dcd8a/29/2026-12-29-dispatch.mp4",
+  "cover": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/604927897ee4244ce915b91476ef2c58a46dcd8a/29/2026-12-29-dispatch-cover.jpg",
+  "rechecked": {
+   "when": "2026-12-29, 4:12 PM CT",
+   "result": "No hold condition met: relations still severed, no second strike reported, no talks agreed. Scheduled for 6:00 PM.",
+   "opened": [
+    "thedefensepost.com, Dec 29, 2026, 11:27 UTC (Cuba 'has broken off diplomatic relations with the United States and ordered American diplomats to leave'; a deadline 'would be set')",
+    "latintimes.com, Dec 29, 2026, 2:24 PM EST (the UN Security Council met Tuesday and 'adopted no measure'; 'Havana denies that talks are underway'; Trump 'has not ruled out further attacks')"
+   ],
+   "could_not_open": [
+    "apnews.com and investing.com (Reuters) links, the American Airlines travel notice, AP's live page on local10.com"
+   ]
+  }
+ }
+}
