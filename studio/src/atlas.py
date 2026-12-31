@@ -58,7 +58,7 @@ def to_m(g):
 _topo = {}
 def countries(res="50m"):
     if res in _topo: return _topo[res]
-    t = json.load(open(f"{R}/data/countries-{res}.json")); sx, sy = t["transform"]["scale"]; tx, ty = t["transform"]["translate"]; arcs = []
+    g = f"{R}/data/countries-{res}.json"; import gzip, os; t = json.load(open(g) if os.path.exists(g) else gzip.open(g + ".gz", "rt")); sx, sy = t["transform"]["scale"]; tx, ty = t["transform"]["translate"]; arcs = []
     for a in t["arcs"]:
         x = y = 0; o = []
         for dx, dy in a: x += dx; y += dy; o.append((x * sx + tx, y * sy + ty))
@@ -79,6 +79,11 @@ def countries(res="50m"):
         ps = [Polygon(ring(p[0]), [ring(h) for h in p[1:] if len(ring(h)) > 3]).buffer(0) for p in polys if len(ring(p[0])) > 3]
         out[g["properties"]["name"]] = unary_union(ps)
     if "United States of America" in out: out["Alaska"] = out["United States of America"].intersection(unary_union([box(-195, 50.5, -129.9, 73), box(165, 50.5, 180.1, 73)])).buffer(0)
+    if "Russia" in out and "Ukraine" in out:   # the source file draws Crimea as Russia; the UN General Assembly recognises it as Ukraine, and so do these maps
+        b_ = box(32.3, 44.2, 36.66, 46.25); k = out["Russia"].intersection(b_)
+        if not k.is_empty: out["Russia"] = out["Russia"].difference(b_).buffer(0); out["Ukraine"] = unary_union([out["Ukraine"], k.buffer(.02)]).buffer(0)
+    U = ("Russia", "Ukraine", "Belarus", "Kazakhstan", "Uzbekistan", "Turkmenistan", "Kyrgyzstan", "Tajikistan", "Georgia", "Armenia", "Azerbaijan", "Moldova", "Lithuania", "Latvia", "Estonia")
+    if all(n in out for n in U): out["Soviet Union"] = unary_union([out[n].buffer(.01) for n in U]).buffer(0)   # one shape, for stories from before 1991
     _topo[res] = out; return out
 def lake(name):
     for f in json.load(open(f"{R}/data/lakes50.geojson"))["features"]:

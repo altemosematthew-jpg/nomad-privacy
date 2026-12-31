@@ -61,7 +61,9 @@ Write a fact sheet before a word of script: claim, number, date, source 1, sourc
 7. **The send**: "Send this to someone who ..." names one person. Never ask for a follow or a like.
 
 Write for the ear: 7 or 8 words a sentence, none past 16, the word that matters last, a tiny sentence after a long one. Numbers the way a person says them, spelled out ("four point six percent").
+Write it the way he'd say it to a friend: "Not a typo." "Good luck finding an apartment for that." "This guy went to space." Contractions always. A tiny reaction after a big number does more than another fact.
 Marks for the narrator: `*word*` lifts, `**word**` lifts more, `~word~` slows, `…` holds a beat. One or two marks a sentence. Put a name he may misread in `"sounds"` as phonemes, like `"Eritrea":"ˌɛɹɪtɹˈiə"`.
+**The narrator is new since Dec 31, 2026** (the owner asked for a more human voice). He reads all the sentences of one scene in a single breath, seven times over, and the studio keeps the reading that sounds best and loses no words. If words get lost he reads that scene again by himself. Options at the top of a plan: `"spell"` {"Krikalev":"Kree-kah-lyov"} writes a name the way it sounds, `"take"` 2 tries other readings, `"tempo"` .92 (lower is quicker), `"narrator"` "kokoro" brings the older voice back. `"join": true` on a scene reads it in one breath with the scene before it. No `…` right before the last two or three words: he once made words up there.
 
 ### The first three seconds
 They decide how far a reel goes. "331 to nothing" opened with a number over one picture and kept 24% of its viewers past 3 seconds. The best reel this page ever made named Russia at once, kept 62%, and got six times the usual views. So scene 1 always does this:
@@ -69,7 +71,9 @@ They decide how far a reel goes. "331 to nothing" opened with a number over one 
 - **Two hard cuts before second three**: `"cuts": ["people","no"]` on scene 1 names the two words they fall on. Scene 1 is a `map`, `hero` or `photo`; the other kinds can't cut.
 - A `map` flies in from far away, then cuts close and closer: `"close_view": [lon,lat,zoom]` is the last shot, `"far": 0.4` how far out it starts. The others punch in on `"focus": [x,y]` (in pixels), `"close": 1.45` says how close.
 - **Something happens on a word**: a burst, a stamp, a piece that tears off, a price that lands.
-- Still longer than 3 seconds? Cut words first. Then `"pace": 1.24` at the top of the plan makes only the first line quicker (it is 1.13 by itself, never go past 1.28).
+- Scene 1 can also be a `wide`: three real photos, cut in on the words that name them, with a cut-out flying through all three (`stories/2026-12-31-flight.json`).
+- The last shot of a `map` opening keeps zooming: `"push"` 1.26 by itself, 1.75 when the third second is too still. `python3 -I src/opening.py $S` measures the opening in 15 seconds, before anything is rendered.
+- Still longer than 3 seconds? Cut words: he can't be hurried much. Years are long to say ("twenty twenty-seven" is five beats), so put them on screen and say "New Year's Day".
 - `check` measures all of it and prints `opening: ...`. A line starting with PROBLEMS means the reel doesn't go out until it's fixed.
 
 ## 6. Plan the scenes (`work/<date>-<series>.json`)
@@ -82,7 +86,7 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 
 | kind | what it draws | its options |
 |---|---|---|
-| `map` | real relief, countries that light up | `view` [[lon,lat,zoom],[...]] (zoom = pixels per degree: 8 a continent, 40 a big country, 150 a region, 400 a strait), `fill` ["Ethiopia",["Eritrea","gold"]], `style` violet blue sea red, `marks` [{at,name,say,look:"burst" or an object}], `route` {pts,say,to,ride,text}, `then` {say,fill} (the map changes on a word), `gate` {at,say,text}, `go`/`arrive` (when the camera moves) |
+| `map` | real relief, countries that light up | `view` [[lon,lat,zoom],[...]] (zoom = pixels per degree: 8 a continent, 40 a big country, 150 a region, 400 a strait), `fill` ["Ethiopia",["Eritrea","gold"]], `style` violet blue sea red, `marks` [{at,name,say,look:"burst" or an object}], `route` {pts,say,to,ride,text}, `then` {say,fill} (the map changes on a word), `gate` {at,say,text}, `go`/`arrive` (when the camera moves), `fine` true (sharper coasts, for small islands), `line` {a:[[lon,lat],...],b:[...],show,say,text} (a line that slides from a to b), `route` also takes `one` true, `rw`, `up` (a single rider at its head) |
 | `price` | the tape becomes a price line, a counter turns | `points` [["Dec 22",93.90],...], `from`, `to`, `unit`, `pre`, `suf`, `dec`, `ride` (object), `show` [from,to] |
 | `count` | one small picture per thing | `n` (to 200), `unit` note card dot ship or any object, `tag`, `key` "1 note = $1 billion", `from`, `to`, `leave`, `stay` |
 | `bars` | strips of tape as long as the numbers | `items` [[name,number,word],...] (2 to 4), `dec`, `pre`, `suf`, `cut` |
@@ -92,27 +96,33 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 | `days` | a tear-off calendar | `pages` [[month,day,weekday],...], `flip` |
 | `split` | 2 or 3 panels that slide up | `panels` [{head,bg,cut}] |
 | `hero` | one object on a sun | `cut`, `fly` {kind:"note" or "card" or an object, how: up fall burst across, tag, say}, `hit` |
+| `wide` | a real photo that fills the screen and keeps moving | `pics` [{file,say,from:[x,y,zoom],to:[x,y,zoom],note,note_y}], x and y from 0 to 1, each one cuts in on its word; `plane` {cut,w,from:[x,y,tilt],to:[x,y,tilt]} a cut-out that flies through; `dark` how strong the shade behind the headline is |
+| `sign` | a painted board on a nail, filled in line by line | `title`, `lines` [{text,say,hot,strike}] (`strike` is the word that crosses the line out) |
+| `drawer` | cards stuffed into a desk drawer | `tag`, `n`, `from`, `to` |
+| `clocks` | two clocks with the same time and two dates | `faces` [{name,top,day,sub},{...}], `time` [7,30], `stop`, `drop` |
+| `week` | two calendars side by side, and the rows that don't match | `cols`, `rows` [["MON","TUE"],...], `off`, `hit` [[row,word],...], `lost` |
 
-Any scene can also take `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
+Any scene can also take `stamps` [{text,say,until,x,y,size,col,rot}] (a rubber stamp that lands on its word), `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
+**Real photos in every reel** (the owner asked for them on Dec 31, 2026): three or more, full screen in `wide` scenes, each with a `note` that says what it is, the year if it's a file photo, and whose it is. `assets/photos/` keeps the ones used so far.
 **Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Any country can be one: `python3 -I src/country.py "Ethiopia"` cuts it out of the relief map (add a colour name for a flat version). Make others from public-domain photos with `src/cutout.py` (section 9).
 **The mark:** the tape carries the page's name in every scene, by itself. Never put the logo on a reel: Instagram's help page says it shows fewer reels that contain logos. Picture posts end on the large logo, also by itself. Never redraw or recolour it; the files are in `assets/brand/`.
-**Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"). Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
+**Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"); "Soviet Union" also works. Crimea is drawn as Ukraine, the border the UN General Assembly recognises. Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
 
 Put the words of the post in the plan too: `post` {day, time, type, caption, comment, facts, recheck}. `facts` lists every claim with its source.
 
-`cover`: {"scene": index of a hero or map scene, "head": [two short rows], "set": {"cut": ..., "bg": ...}}. Six words or fewer. Covers sit side by side on the page, so never use the same object or colour as the three posts before it. For a story about a place, the country cut-out is usually the best object.
+`cover`: {"scene": index of a hero or map scene, "head": [two short rows], "set": {"cut": ..., "bg": ...}}. Six words or fewer. Covers sit side by side on the page, so never use the same object or colour as the three posts before it. For a story about a place, the country cut-out is usually the best object. A real photo works too: `cover`: {"photo": {file,from,to}, "plane": {cut,w,x,y,rot}, "stamps": [...], "head": [two short rows]}.
 
 ## 7. Make it
 ```
 cd studio && S=$PWD/work/<file>.json
 python3 -I src/make.py draft $S            # guessed timing
 python3 -I src/make.py look  $S            # one frame per scene; or: look $S 1.0,4.2,9.5
-(python3 -I src/make.py voice $S > work/voice.log 2>&1 &)     # 5 to 7 minutes: fix pictures meanwhile
+(python3 -I src/make.py voice $S > work/voice.log 2>&1 &)     # 4 to 6 minutes: write the caption meanwhile
 python3 -I src/make.py look  $S            # again with the real timing
 python3 -I src/make.py all   $S            # music, picture, cover, checks: 3 minutes
 ```
 Open the sheet (`work/out/<id> - sheet.jpg`) and look for: words over words, a label on top of a face or number, an empty scene, anything important below 1,250 pixels. Fix the plan, not the code.
-`check` must say every line is heard as written (a foreign name spelled oddly is fine). If a real word is wrong, `fix $S 3,5` records those lines again; then run `all` again.
+`check` must say every line is heard as written (a foreign name spelled oddly is fine). If a real word is wrong, `fix $S 3,5` records those lines again, and `fix $S` alone records only the lines whose words changed; then run `all` again.
 
 Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/cards.py plan.json`, and look at the sheet. One rank, one name, one huge number with its date and two short facts per slide. The first slide makes the claim, the last one gives a reason to save it and the source. No AI label on pictures.
 
@@ -130,7 +140,12 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 
 ## 9. Pictures from outside
 Only public domain, CC0 or CC BY (credit it). Good places: Wikimedia Commons, NASA, US Navy and other US government sites, the Library of Congress. Never politicians or recognizable people, logos, AI pictures that look like photos, or a rival's art.
-The shell can't open most sites. In the cloud browser open the picture's own address, take a screenshot with `save`, and use the file it names.
+The shell can't open most sites, so the cloud browser fetches the pictures:
+1. Search: open `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=14&gsrsearch=filetype:bitmap+<words>&prop=imageinfo&iiprop=size|extmetadata&iiextmetadatafilter=LicenseShortName|DateTimeOriginal|Artist&format=json&formatversion=2`. It gives names, sizes and licences. Don't open the normal search page, it's huge.
+2. Look: open `https://commons.wikimedia.org/wiki/Special:FilePath/<File_name>?width=2560` and take a screenshot.
+3. Take it sharp: `browser_take_screenshot` with `region` [x0,y0,x1,y1] in a 9 to 16 shape (558 wide by 992 high fills it) and `scale` 2. The answer names the file; copy it to `assets/photos/<name>.jpg`.
+4. One page every 7 seconds. "Too many requests" means wait two minutes, then ask once.
+Paint out brand names, number plates and lettering, and say so in the credits. If the browser isn't there, use what `assets/photos/` and `assets/cut/` already have.
 - Photo: put the path in a `photo` scene with `note` "place, year".
 - New object: `python3 -I src/cutout.py <picture> <name> [x0,y0,x1,y1]`, then look at the preview it writes.
 
@@ -150,6 +165,9 @@ update  payload {"kind":"applyEdits","base":<revision>,"edits":[{"kind":"writeCe
 **On the 1st:** tell the owner he can delete last month's media branch on GitHub (deleting isn't possible from here).
 
 ## If something breaks
+- The new narrator fails twice, or the machine runs short of memory: put `"narrator": "kokoro"` at the top of the plan and run `voice` again. The older voice reads it and needs less.
+- `the narrator has no sounds for "..."`: add that name to `sounds`, as the message says, then `fix $S`.
+- `LISTEN AGAIN` on a name (Guantanamo Bay) is usually the small listener's fault. On an ordinary word it is real: `fix` that line.
 - `voice.log` stands still for two minutes, or a message says a process was killed for memory: stop that recording, then `fix $S 5,6,7` with the lines that are missing. The finished lines are kept. Don't draw pictures while the voice records.
 - `all` ends in an AssertionError while drawing: run it again as `ONE_AT_A_TIME=1 python3 -I src/make.py all $S`. It takes about 2 minutes.
 - Maps can cross the date line: use longitudes below -180 for eastern Russia (170 east is -190). `Alaska` works as a name in `fill` and in `src/country.py`.

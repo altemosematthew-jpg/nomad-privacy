@@ -18,9 +18,15 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - "America once offered a hundred million in gold for this island." Greenland, 1946.
 - "One stuck ship blocked a tenth of the world's trade." Suez, March 2021.
 - "This country is completely inside another country." Lesotho, which sells its neighbor water.
+- "Haiti had to pay France for its own freedom." 1804, 150 million francs in 1825, cut to 90 million later, loans paid off in 1947. January 1 is its independence day.
+- "Jordan traded desert for a coastline." The 1965 swap with Saudi Arabia, and Aqaba.
+- "Moldova misses the sea by a hair." Its few hundred meters of Danube at Giurgiulesti.
+- "Russia rents its own spaceport." Baikonur, $115 million a year since 1994, to 2050. Touched in the Dec 31 cosmonaut reel, so not before March 2027.
+- "America gave this canal back at noon on New Year's Eve." Panama, December 31, 1999.
+- ~~"America pays Cuba rent. Cuba won't cash the checks."~~ ~~"This flight leaves in 2027 and lands in 2026."~~ ~~"He went to space. His country was gone when he got back."~~ All posted Dec 31, 2026.
 ## Pictures (6 to 9 slides)
 - ~~Who holds the most gold. World Gold Council, latest quarter.~~ Scheduled for Jan 2, 2027.
-- ~~Who America owes money to. U.S. Treasury, latest month.~~ Scheduled for Dec 31, 2026.
+- ~~Who America owes money to. U.S. Treasury, latest month.~~ Moved to Jan 3, 2027.
 - The eight busiest container ports. Lloyd's List.
 - Countries that live on one export. UN Comtrade or the World Bank.
 - Who grows the world's coffee, or cocoa. USDA.

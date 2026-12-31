@@ -17,6 +17,7 @@ get $GH/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.
 get $GH/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx models/kokoro-v1.0.onnx &
 get $GH/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt models/utmos.pt &
 get $GH/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-small-en-2023-06-26.tar.bz2 models/ears.tar.bz2 &
+[ -s models/pocket/lm_main.onnx ] || get $GH/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-pocket-tts-2026-01-26.tar.bz2 models/pocket.tar.bz2 &
 [ -s cache/height.npy ] || ls cache/raw/*.whl >/dev/null 2>&1 || pip download -q --no-deps -d cache/raw basemap_data==2.0.0 2>&1 | grep -v -i "warning\|notice" &
 wait
 for f in models/voices-v1.0.bin models/kokoro-v1.0.onnx models/utmos.pt models/ears.tar.bz2; do [ -s $f ] || { echo "DOWNLOAD FAILED: $f"; exit 1; }; done
@@ -24,5 +25,6 @@ for f in models/voices-v1.0.bin models/kokoro-v1.0.onnx models/utmos.pt models/e
 [ -s models/split/c.onnx ] || { say "preparing the voice"; python3 -I src/splitvoice.py; }
 [ -s models/judge.onnx ] || { say "preparing the judge"; python3 -I src/judgeprep.py build assets/data/judge.skel.onnx models/utmos.pt models/judge.onnx; }
 [ -s models/ears/tokens.txt ] || { say "preparing the listener"; mkdir -p models/ears; tar -xjf models/ears.tar.bz2 -C models/ears --strip-components=1; }
+[ -s models/pocket/lm_main.onnx ] || { say "preparing the narrator"; rm -rf models/pocket.new; mkdir -p models/pocket.new; tar -xjf models/pocket.tar.bz2 -C models/pocket.new --strip-components=1 --exclude='*/test_wavs' && rm -rf models/pocket && mv models/pocket.new models/pocket && rm -f models/pocket.tar.bz2 || echo "NARRATOR NOT READY: the older voice will read. Run this again to retry"; }
 [ -s cache/height.npy ] || { say "building the world map"; (cd cache/raw && unzip -qo *.whl 'mpl_toolkits/basemap_data/etopo1.jpg' 'mpl_toolkits/basemap_data/shadedrelief.jpg'); python3 -I src/terrain.py; }
 say "checking"; python3 -I src/make.py draft stories/example-plate.json && python3 -I src/make.py look stories/example-plate.json >/dev/null && say "READY"

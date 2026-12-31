@@ -1,0 +1,390 @@
+{
+ "id": "2026-12-31-rent",
+ "series": "plate",
+ "tape": "GUANTANAMO BAY   45 SQUARE MILES   RENT: $4,085 A YEAR   NOT CASHED",
+ "sounds": {
+  "Guantanamo": "ɡwˌɑntˈɑnəmˌO",
+  "Fidel": "fidˈɛl",
+  "Castro": "kˈæstɹO",
+  "Havana": "həvˈænə"
+ },
+ "scenes": [
+  {
+   "say": [
+    "America pays *Cuba* rent. Cuba **won't** cash the checks."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     -81.5,
+     24.5,
+     34
+    ],
+    [
+     -79.2,
+     21.6,
+     84
+    ]
+   ],
+   "close_view": [
+    -75.6,
+    20.72,
+    300
+   ],
+   "far": 0.45,
+   "cuts": [
+    "cuba",
+    "won't"
+   ],
+   "fill": [
+    [
+     "United States of America",
+     "blue"
+    ],
+    "Cuba"
+   ],
+   "head": [
+    "AMERICA* PAYS",
+    "CUBA RENT",
+    "CUBA WON'T CASH IT*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -82.0,
+      28.3
+     ],
+     "name": "America",
+     "say": 0,
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": [
+      -78.6,
+      21.6
+     ],
+     "name": "Cuba",
+     "say": 0,
+     "dy": 0,
+     "size": 40
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NOT CASHED",
+     "say": "cash",
+     "x": 540,
+     "y": 1190,
+     "size": 150
+    }
+   ],
+   "push": 1.75
+  },
+  {
+   "say": [
+    "The rent? *Four* thousand and eighty-five dollars. A **year**."
+   ],
+   "kind": "sign",
+   "bg": "green",
+   "title": "FOR RENT",
+   "lines": [
+    {
+     "text": "45 SQ. MILES OF CUBA",
+     "say": "rent",
+     "size": 66
+    },
+    {
+     "text": "OCEAN VIEWS",
+     "say": "thousand",
+     "size": 66
+    },
+    {
+     "text": "$4,085 A YEAR",
+     "say": "dollars",
+     "hot": 1,
+     "size": 92
+    }
+   ],
+   "head": [
+    "THE RENT?"
+   ]
+  },
+  {
+   "say": [
+    "That's three hundred and **forty** bucks a month.",
+    "Good luck finding an *apartment* for that."
+   ],
+   "kind": "bars",
+   "bg": "blush",
+   "pre": "$",
+   "items": [
+    [
+     "45 square miles of Cuba",
+     340,
+     "forty"
+    ],
+    [
+     "Typical U.S. rent",
+     1375,
+     "apartment"
+    ]
+   ],
+   "hot": 0,
+   "head": [
+    "$340@three* A@bucks MONTH",
+    "GOOD LUCK@good FINDING THAT@apartment"
+   ],
+   "credit": "National median rent, Nov 2026: Apartment List",
+   "cut": "pig",
+   "w": 470
+  },
+  {
+   "say": [
+    "It's for *this*. **Guantanamo** Bay."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "GUANTANAMO*",
+    "BAY"
+   ],
+   "pics": [
+    {
+     "file": "gtmo-space.jpg",
+     "from": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.36,
+      0.6,
+      1.75
+     ],
+     "note": "From the space station, 2021: NASA"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Forty-five square **miles**, with a Navy base on it."
+   ],
+   "join": true,
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "45@forty* SQUARE MILES",
+    "WITH A NAVY BASE@base ON IT"
+   ],
+   "pics": [
+    {
+     "file": "gtmo-airfield.jpg",
+     "from": [
+      0.5,
+      0.55,
+      1.0
+     ],
+     "to": [
+      0.62,
+      0.6,
+      1.22
+     ],
+     "note": "The base's airfield. File photo, 2010: U.S. Navy"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Cuba cashed *one* check, in nineteen fifty-nine. By **mistake**, said Fidel Castro."
+   ],
+   "kind": "paper",
+   "bg": "aqua",
+   "title": "RENT CHECK, 1959",
+   "tool": "pen2",
+   "stamp": {
+    "text": "CASHED",
+    "say": "cashed",
+    "col": "green"
+   },
+   "heads": [
+    [
+     "CUBA CASHED",
+     "ONE* CHECK"
+    ],
+    [
+     "BY MISTAKE*",
+     "SAID CASTRO"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "The rest? He *stuffed* them in a desk **drawer**."
+   ],
+   "kind": "drawer",
+   "bg": "red",
+   "tag": "RENT",
+   "from": "rest",
+   "to": "drawer",
+   "n": 26,
+   "head": [
+    "THE REST?",
+    "IN A DESK",
+    "DRAWER*"
+   ]
+  },
+  {
+   "say": [
+    "Can Cuba end the lease? *Not* alone. **Both** sides have to agree."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "CAN CUBA",
+     "END THE LEASE?"
+    ],
+    [
+     "NOT ALONE*"
+    ],
+    [
+     "BOTH* SIDES",
+     "HAVE TO AGREE"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "gtmo-gate.jpg",
+     "from": [
+      0.5,
+      0.16,
+      1.35
+     ],
+     "to": [
+      0.45,
+      0.62,
+      1.12
+     ],
+     "note": "The gate between the base and Cuba, 2015: U.S. Navy"
+    }
+   ]
+  },
+  {
+   "say": [
+    "This week, American *jets* hit Havana. Cuba cut diplomatic ties.",
+    "And the base? **Still** there."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "THIS WEEK",
+     "AMERICAN JETS",
+     "HIT HAVANA*"
+    ],
+    [
+     "CUBA CUT",
+     "DIPLOMATIC TIES*"
+    ],
+    [
+     "AND THE BASE?"
+    ],
+    [
+     "STILL THERE*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "f35.jpg",
+     "from": [
+      0.26,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.68,
+      0.5,
+      1.06
+     ],
+     "note": "An F-35. File photo: U.S. Air Force"
+    },
+    {
+     "file": "gtmo-ferry.jpg",
+     "say": "and",
+     "from": [
+      0.5,
+      0.62,
+      1.3
+     ],
+     "to": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "note": "The base's harbor. File photo, 2010: U.S. Navy"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone whose *rent* is **due**."
+   ],
+   "kind": "days",
+   "bg": "green",
+   "pages": [
+    [
+     "DECEMBER",
+     "31",
+     "THURSDAY"
+    ],
+    [
+     "JANUARY",
+     "1",
+     "RENT DUE"
+    ]
+   ],
+   "flip": "rent",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHOSE RENT",
+    "IS DUE*"
+   ]
+  }
+ ],
+ "cover": {
+  "photo": {
+   "file": "gtmo-gate.jpg",
+   "from": [
+    0.45,
+    0.6,
+    1.1
+   ],
+   "to": [
+    0.45,
+    0.6,
+    1.1
+   ]
+  },
+  "head": [
+   "AMERICA PAYS",
+   "CUBA RENT*"
+  ],
+  "stamps": [
+   {
+    "text": "NOT CASHED",
+    "x": 560,
+    "y": 1330,
+    "size": 140
+   }
+  ]
+ },
+ "post": {
+  "day": "2026-12-31",
+  "time": "6:00 PM",
+  "type": "REEL",
+  "caption": "America sends Cuba a rent check every year. Cuba won't cash it.\n\nThe rent is for Guantanamo Bay: 45 square miles of land and water the U.S. has leased since 1903. A 1934 treaty kept the lease going, and the rent is $4,085 a year, about $340 a month. Fidel Castro said one check was cashed in 1959, by mistake. He showed the rest on TV, stuffed in a desk drawer.\n\nThe lease has no end date. It ends only if both governments agree, or if the U.S. leaves. Cuba calls the base an illegal occupation.\n\nSend this to someone whose rent is due.",
+  "comment": "The checks are made out to the \"Treasurer General of the Republic.\" Cuba doesn't have one anymore."
+ }
+}

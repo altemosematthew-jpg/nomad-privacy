@@ -1,0 +1,515 @@
+{
+ "id": "2026-12-31-cosmonaut",
+ "series": "plate",
+ "tape": "MAY 18, 1991   SPACE STATION MIR   311 DAYS   MARCH 25, 1992   $115 MILLION A YEAR",
+ "sounds": {
+  "Kazakhstan": "kˌæzəkstˈæn"
+ },
+ "scenes": [
+  {
+   "say": [
+    "This guy went to *space*. When he got back, his country was **gone**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "HE WENT TO SPACE",
+    "HIS COUNTRY",
+    "WAS GONE*"
+   ],
+   "pics": [
+    {
+     "file": "soyuz-launch.jpg",
+     "from": [
+      0.5,
+      0.62,
+      1.28
+     ],
+     "to": [
+      0.5,
+      0.42,
+      1.1
+     ]
+    },
+    {
+     "file": "mir-earth.jpg",
+     "say": "when",
+     "from": [
+      0.3,
+      0,
+      1.22
+     ],
+     "to": [
+      0.48,
+      0,
+      1.36
+     ]
+    },
+    {
+     "file": "ussr-map.jpg",
+     "say": "country",
+     "from": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.5,
+      0.5,
+      1.12
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "USSR: GONE",
+     "say": "gone",
+     "x": 540,
+     "y": 1330,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": [
+    "It's May, nineteen ninety-one. He lifts off from the Soviet **Union**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "MAY_1991@may*",
+    "SERGEI@he KRIKALEV@he",
+    "LIFTS OFF@off"
+   ],
+   "pics": [
+    {
+     "file": "soyuz-engines.jpg",
+     "from": [
+      0.5,
+      0.85,
+      1.25
+     ],
+     "to": [
+      0.5,
+      0.25,
+      1.05
+     ],
+     "note": "A Soyuz rocket at the same spaceport. File photo, 2008: NASA"
+    }
+   ]
+  },
+  {
+   "say": [
+    "It's supposed to be a *five*-month trip. Then Moscow tells him to **stay**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "SUPPOSED TO BE",
+     "A 5-MONTH@five* TRIP"
+    ],
+    [
+     "MOSCOW TELLS HIM",
+     "TO STAY*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "mir-black.jpg",
+     "from": [
+      0.5,
+      0.45,
+      1.0
+     ],
+     "to": [
+      0.52,
+      0.5,
+      1.22
+     ],
+     "note": "The space station Mir. File photo, 1997: NASA"
+    }
+   ]
+  },
+  {
+   "say": [
+    "And while he's up there, the Soviet Union breaks into **fifteen** countries."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     100,
+     60,
+     6.4
+    ],
+    [
+     60,
+     49.5,
+     12.4
+    ]
+   ],
+   "fill": [
+    [
+     "Soviet Union",
+     "red"
+    ]
+   ],
+   "then": {
+    "say": "breaks",
+    "fill": [
+     [
+      "Russia",
+      "red"
+     ],
+     [
+      "Ukraine",
+      "gold"
+     ],
+     [
+      "Belarus",
+      "rose"
+     ],
+     [
+      "Kazakhstan",
+      "aqua"
+     ],
+     [
+      "Uzbekistan",
+      "violet"
+     ],
+     [
+      "Turkmenistan",
+      "gold"
+     ],
+     [
+      "Kyrgyzstan",
+      "rose"
+     ],
+     [
+      "Tajikistan",
+      "blue"
+     ],
+     [
+      "Georgia",
+      "blue"
+     ],
+     [
+      "Armenia",
+      "rose"
+     ],
+     [
+      "Azerbaijan",
+      "mint"
+     ],
+     [
+      "Moldova",
+      "violet"
+     ],
+     [
+      "Lithuania",
+      "mint"
+     ],
+     [
+      "Latvia",
+      "violet"
+     ],
+     [
+      "Estonia",
+      "gold"
+     ]
+    ]
+   },
+   "route": {
+    "pts": [
+     [
+      18,
+      28
+     ],
+     [
+      50,
+      48
+     ],
+     [
+      85,
+      40
+     ],
+     [
+      120,
+      28
+     ],
+     [
+      165,
+      38
+     ]
+    ],
+    "say": "while",
+    "to": "countries",
+    "ride": "mir",
+    "one": 1,
+    "rw": 300,
+    "w": 44,
+    "up": 60
+   },
+   "heads": [
+    [
+     "THE SOVIET UNION"
+    ],
+    [
+     "BREAKS INTO",
+     "15@fifteen* COUNTRIES"
+    ]
+   ],
+   "arrive": "fifteen",
+   "marks": [
+    {
+     "at": [
+      62,
+      61
+     ],
+     "name": "Russia",
+     "say": "fifteen",
+     "size": 36
+    },
+    {
+     "at": [
+      31.2,
+      49.2
+     ],
+     "name": "Ukraine",
+     "say": "fifteen",
+     "size": 30
+    },
+    {
+     "at": [
+      67,
+      48.3
+     ],
+     "name": "Kazakhstan",
+     "say": "fifteen",
+     "size": 32
+    }
+   ]
+  },
+  {
+   "say": [
+    "His *launchpad*? In **Kazakhstan** now. Russia still rents it. A hundred and fifteen *million* a year."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "HIS LAUNCHPAD?"
+    ],
+    [
+     "IN KAZAKHSTAN*",
+     "NOW"
+    ],
+    [
+     "RUSSIA STILL",
+     "RENTS* IT"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "baikonur-pad.jpg",
+     "from": [
+      0.45,
+      0.55,
+      1.0
+     ],
+     "to": [
+      0.5,
+      0.45,
+      1.22
+     ],
+     "note": "Baikonur, Kazakhstan. File photo, 2009: NASA"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "$115M A YEAR",
+     "say": "million",
+     "x": 540,
+     "y": 1440,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "say": [
+    "He lands after three hundred and eleven *days*… in a country that didn't exist when he **left**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "AFTER 311@three* DAYS"
+    ],
+    [
+     "IN A COUNTRY",
+     "THAT DIDN'T EXIST*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "steppe-riders.jpg",
+     "from": [
+      0.5,
+      0.3,
+      1.0
+     ],
+     "to": [
+      0.6,
+      0.38,
+      1.22
+     ],
+     "note": "A Soyuz landing in Kazakhstan. File photo, 2020: NASA",
+     "note_y": 700
+    }
+   ]
+  },
+  {
+   "say": [
+    "Even his *hometown* had a new **name**."
+   ],
+   "kind": "sign",
+   "bg": "aqua",
+   "title": "WELCOME TO",
+   "h": 640,
+   "lines": [
+    {
+     "text": "LENINGRAD",
+     "say": 0.05,
+     "size": 120,
+     "strike": "had"
+    },
+    {
+     "text": "ST. PETERSBURG",
+     "say": "new",
+     "size": 120,
+     "hot": 1
+    }
+   ],
+   "head": [
+    "EVEN HIS HOMETOWN",
+    "HAD A NEW NAME*"
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who *missed* everything this **year**."
+   ],
+   "kind": "days",
+   "bg": "blue",
+   "pages": [
+    [
+     "2026",
+     "JAN",
+     "JANUARY"
+    ],
+    [
+     "2026",
+     "FEB",
+     "FEBRUARY"
+    ],
+    [
+     "2026",
+     "MAR",
+     "MARCH"
+    ],
+    [
+     "2026",
+     "APR",
+     "APRIL"
+    ],
+    [
+     "2026",
+     "MAY",
+     "MAY"
+    ],
+    [
+     "2026",
+     "JUN",
+     "JUNE"
+    ],
+    [
+     "2026",
+     "JUL",
+     "JULY"
+    ],
+    [
+     "2026",
+     "AUG",
+     "AUGUST"
+    ],
+    [
+     "2026",
+     "SEP",
+     "SEPTEMBER"
+    ],
+    [
+     "2026",
+     "OCT",
+     "OCTOBER"
+    ],
+    [
+     "2026",
+     "NOV",
+     "NOVEMBER"
+    ],
+    [
+     "2026",
+     "DEC",
+     "DECEMBER"
+    ],
+    [
+     "JANUARY",
+     "1",
+     "2027"
+    ]
+   ],
+   "flip": "missed",
+   "each": 0.085,
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO MISSED",
+    "EVERYTHING*"
+   ]
+  }
+ ],
+ "cover": {
+  "photo": {
+   "file": "mir-earth.jpg",
+   "from": [
+    0.36,
+    0,
+    1.25
+   ],
+   "to": [
+    0.36,
+    0,
+    1.25
+   ]
+  },
+  "head": [
+   "HIS COUNTRY WAS GONE*",
+   "WHEN HE GOT BACK"
+  ],
+  "stamps": [
+   {
+    "text": "USSR: GONE",
+    "x": 560,
+    "y": 1360,
+    "size": 140
+   }
+  ]
+ },
+ "post": {
+  "day": "2026-12-31",
+  "time": "8:30 PM",
+  "type": "REEL",
+  "caption": "He went to space from the Soviet Union. When he got back, his country was gone.\n\nCosmonaut Sergei Krikalev lifted off on May 18, 1991, from Baikonur, then part of the Soviet Union. The trip to the space station Mir was planned to last five months. That summer he was told to stay. On December 26, 1991, 35 years ago this month, the Soviet Union was dissolved and became 15 countries. He was still in orbit.\n\nHe landed on March 25, 1992, after 311 days, in Kazakhstan, which had become independent while he was up there.\n\nSend this to someone who missed everything this year.",
+  "comment": "He kept going back up. By the end of his career he had spent 803 days in space."
+ }
+}

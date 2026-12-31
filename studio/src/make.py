@@ -53,7 +53,7 @@ if __name__=="__main__":
     if st=="draft": draft(f)
     elif st=="look": look(f,*a)
     elif st=="voice": from narrate import voice; voice(f)
-    elif st=="fix": from narrate import voice; voice(f,[int(x) for x in a[0].split(",")])
+    elif st=="fix": from narrate import voice; voice(f,[int(x) for x in a[0].split(",")] if a else [-1])
     elif st=="sound": from sound import sound; sound(f)
     elif st=="render": render(f)
     elif st=="cover": docover(f)

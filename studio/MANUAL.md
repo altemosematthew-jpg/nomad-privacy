@@ -227,6 +227,7 @@ Before: “In 1878, Bolivia’s government introduced a tax on nitrate exports b
 After: “A ten-cent tax cost this country its entire coast.”
 ## The narrator
 One man reads every reel. He’s warm, relaxed and a little amused, and he’s telling one friend something he can’t believe. He never announces and never sells.
+Since December 31, 2026 he’s read by a newer free model, Pocket TTS by Kyutai (its weights are CC BY 4.0), started from a made-up Kokoro voice, so no real person is copied. He reads a whole scene in one breath instead of line by line, and the studio keeps the best of seven readings. The table below describes the older voice, which still works as a spare.
 Setting
 | Use | Tone of voice
 | 85% Puck and 15% Michael, two voices from the free Kokoro model | Manner

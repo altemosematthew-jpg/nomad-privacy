@@ -1,0 +1,587 @@
+{
+ "id": "2026-12-31-flight",
+ "series": "dispatch",
+ "tape": "LEAVES JAN 1, 2027   LANDS DEC 31, 2026   SAMOA TO AMERICAN SAMOA   35 MINUTES",
+ "sounds": {
+  "Samoa": "səmˈOə"
+ },
+ "scenes": [
+  {
+   "say": [
+    "This flight leaves on New Year's *Day*. It lands on New Year's **Eve**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "THIS FLIGHT",
+    "LEAVES IN 2027@day*",
+    "LANDS IN 2026@eve*"
+   ],
+   "pics": [
+    {
+     "file": "samoa-space.jpg",
+     "from": [
+      0.55,
+      0.3,
+      1.25
+     ],
+     "to": [
+      0.45,
+      0.42,
+      1.0
+     ]
+    },
+    {
+     "file": "apia-clock.jpg",
+     "say": "new",
+     "from": [
+      0.5,
+      0.42,
+      1.0
+     ],
+     "to": [
+      0.5,
+      0.4,
+      1.12
+     ],
+     "note": "Apia, Samoa. Photo: amanderson2, CC BY 2.0",
+     "note_y": 1318
+    },
+    {
+     "file": "pago-harbor.jpg",
+     "say": "lands",
+     "from": [
+      0.5,
+      0.55,
+      1.02
+     ],
+     "to": [
+      0.5,
+      0.45,
+      1.2
+     ],
+     "note": "Pago Pago, American Samoa. Photo: NOAA",
+     "note_y": 1318
+    }
+   ],
+   "plane": {
+    "cut": "otter",
+    "w": 1010,
+    "from": [
+     330,
+     1015,
+     -0.09
+    ],
+    "to": [
+     770,
+     950,
+     0.02
+    ]
+   },
+   "stamps": [
+    {
+     "text": "JAN 1, 2027",
+     "say": "day",
+     "until": "lands",
+     "x": 540,
+     "y": 1450,
+     "size": 140
+    },
+    {
+     "text": "DEC 31, 2026",
+     "say": "eve",
+     "x": 540,
+     "y": 1450,
+     "size": 140,
+     "col": "blue"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Not a *typo*."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "NOT A TYPO*"
+   ],
+   "pics": [
+    {
+     "file": "twin-otter.jpg",
+     "from": [
+      0.45,
+      0.55,
+      1.0
+     ],
+     "to": [
+      0.62,
+      0.6,
+      1.25
+     ],
+     "note": "A Twin Otter, the type on this route. File photo, 1977: NASA"
+    }
+   ]
+  },
+  {
+   "say": [
+    "It's a thirty-five minute *hop*, from Samoa… to **American** Samoa."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "fine": 1,
+   "view": [
+    [
+     -171.75,
+     -13.8,
+     250
+    ],
+    [
+     -171.22,
+     -13.92,
+     540
+    ]
+   ],
+   "arrive": "samoa",
+   "fill": [
+    "Samoa",
+    [
+     "American Samoa",
+     "blue"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      -171.76,
+      -13.83
+     ],
+     [
+      -171.25,
+      -13.72
+     ],
+     [
+      -170.71,
+      -14.33
+     ]
+    ],
+    "say": "hop",
+    "to": "american",
+    "ride": "otter",
+    "one": 1,
+    "rw": 330,
+    "w": 46,
+    "up": 70
+   },
+   "marks": [
+    {
+     "at": [
+      -171.76,
+      -13.83
+     ],
+     "name": "Samoa",
+     "say": "samoa",
+     "size": 40
+    },
+    {
+     "at": [
+      -170.7,
+      -14.3
+     ],
+     "name": "American Samoa",
+     "say": "american",
+     "size": 40,
+     "dx": -60
+    }
+   ],
+   "join": true,
+   "head": [
+    "35@thirty* MINUTES@minute",
+    "FROM SAMOA TO",
+    "AMERICAN SAMOA"
+   ]
+  },
+  {
+   "say": [
+    "Same *clock* time. One whole **day** apart."
+   ],
+   "kind": "clocks",
+   "bg": "blush",
+   "time": [
+    7,
+    30
+   ],
+   "stop": "time",
+   "head": [
+    "SAME CLOCK TIME",
+    "ONE DAY* APART"
+   ],
+   "faces": [
+    {
+     "name": "SAMOA",
+     "top": "JANUARY 2027",
+     "day": "1",
+     "sub": "FRIDAY"
+    },
+    {
+     "name": "AMERICAN SAMOA",
+     "top": "DECEMBER 2026",
+     "day": "31",
+     "sub": "THURSDAY"
+    }
+   ],
+   "drop": "day"
+  },
+  {
+   "say": [
+    "The date *line* used to run over here. But Samoa **moved** it."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "fine": 1,
+   "view": [
+    [
+     -172.0,
+     -13.7,
+     230
+    ],
+    [
+     -171.75,
+     -13.86,
+     330
+    ]
+   ],
+   "arrive": "here",
+   "fill": [
+    "Samoa",
+    [
+     "American Samoa",
+     "blue"
+    ]
+   ],
+   "line": {
+    "a": [
+     [
+      -173.05,
+      -10.5
+     ],
+     [
+      -173.05,
+      -12.4
+     ],
+     [
+      -173.05,
+      -14.2
+     ],
+     [
+      -173.05,
+      -18.0
+     ]
+    ],
+    "b": [
+     [
+      -171.12,
+      -10.5
+     ],
+     [
+      -171.12,
+      -12.6
+     ],
+     [
+      -171.08,
+      -14.2
+     ],
+     [
+      -171.3,
+      -18.0
+     ]
+    ],
+    "show": "date",
+    "say": "but",
+    "tag": 0.63
+   },
+   "marks": [
+    {
+     "at": [
+      -172.1,
+      -13.62
+     ],
+     "name": "Samoa",
+     "say": 0.4,
+     "size": 36
+    },
+    {
+     "at": [
+      -170.7,
+      -14.3
+     ],
+     "name": "American Samoa",
+     "say": 0.6,
+     "size": 32
+    }
+   ],
+   "heads": [
+    [
+     "THE DATE LINE",
+     "USED TO RUN HERE"
+    ],
+    [
+     "BUT SAMOA",
+     "MOVED* IT"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "In twenty eleven, it went to bed on *Thursday*… and woke up on **Saturday**."
+   ],
+   "kind": "days",
+   "bg": "green",
+   "pages": [
+    [
+     "DECEMBER 2011",
+     "29",
+     "THURSDAY"
+    ],
+    [
+     "DECEMBER 2011",
+     "30",
+     "FRIDAY"
+    ],
+    [
+     "DECEMBER 2011",
+     "31",
+     "SATURDAY"
+    ]
+   ],
+   "flip": "and",
+   "each": 0.7,
+   "head": [
+    "WENT TO BED THURSDAY",
+    "WOKE UP SATURDAY*"
+   ],
+   "stamps": [
+    {
+     "text": "SKIPPED",
+     "say": "woke",
+     "until": "saturday",
+     "y": 1290,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "say": [
+    "Why? **Business**. It was losing two *workdays* a week with Australia and New Zealand."
+   ],
+   "kind": "week",
+   "bg": "night",
+   "cols": [
+    "SAMOA THEN",
+    "NEW ZEALAND"
+   ],
+   "rows": [
+    [
+     "MON",
+     "TUE"
+    ],
+    [
+     "TUE",
+     "WED"
+    ],
+    [
+     "WED",
+     "THU"
+    ],
+    [
+     "THU",
+     "FRI"
+    ],
+    [
+     "FRI",
+     "SAT"
+    ],
+    [
+     "SAT",
+     "SUN"
+    ],
+    [
+     "SUN",
+     "MON"
+    ]
+   ],
+   "hit": [
+    [
+     4,
+     "two"
+    ],
+    [
+     6,
+     "workdays"
+    ]
+   ],
+   "lost": "LOST",
+   "heads": [
+    [
+     "WHY?",
+     "BUSINESS*"
+    ],
+    [
+     "LOSING TWO*",
+     "WORKDAYS A WEEK"
+    ]
+   ],
+   "from": "business"
+  },
+  {
+   "say": [
+    "In eighteen ninety-two, it did the *opposite*, and got the Fourth of July… **twice**."
+   ],
+   "kind": "photo",
+   "bg": "lilac",
+   "heads": [
+    [
+     "IN 1892@eighteen",
+     "THE OPPOSITE*"
+    ],
+    [
+     "THE FOURTH OF JULY",
+     "TWICE*"
+    ]
+   ],
+   "stamps": [
+    {
+     "text": "JULY 4",
+     "say": "fourth",
+     "x": 360,
+     "y": 1372,
+     "size": 150
+    },
+    {
+     "text": "JULY 4, AGAIN",
+     "say": "twice",
+     "x": 620,
+     "y": 1545,
+     "size": 112,
+     "col": "blue",
+     "rot": 0.05
+    }
+   ],
+   "photos": [
+    {
+     "file": "apia-1892.jpg",
+     "note": "Apia in 1892, painted by Joseph Strong",
+     "w": 930,
+     "y": 960
+    }
+   ]
+  },
+  {
+   "say": [
+    "So Samoa is one of the *first* into the new year. Its neighbor? Dead **last**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "SAMOA: ONE OF",
+     "THE FIRST* IN@into"
+    ],
+    [
+     "ITS NEIGHBOR?",
+     "DEAD LAST*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "apia-clock.jpg",
+     "from": [
+      0.5,
+      0.3,
+      1.35
+     ],
+     "to": [
+      0.5,
+      0.42,
+      1.05
+     ],
+     "note": "Apia, Samoa. Photo: amanderson2, CC BY 2.0"
+    },
+    {
+     "file": "pago-harbor.jpg",
+     "say": "its",
+     "from": [
+      0.4,
+      0.3,
+      1.3
+     ],
+     "to": [
+      0.5,
+      0.5,
+      1.02
+     ],
+     "note": "Pago Pago, American Samoa. Photo: NOAA"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who'd do New Year's Eve **twice**."
+   ],
+   "kind": "days",
+   "bg": "violet",
+   "pages": [
+    [
+     "DECEMBER",
+     "31",
+     "THURSDAY"
+    ],
+    [
+     "DECEMBER",
+     "31",
+     "THURSDAY, AGAIN"
+    ]
+   ],
+   "flip": "twice",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO'D DO NEW_YEAR'S@new EVE",
+    "TWICE*"
+   ]
+  }
+ ],
+ "cover": {
+  "photo": {
+   "file": "samoa-space.jpg",
+   "from": [
+    0.5,
+    0.42,
+    1.1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    1.1
+   ]
+  },
+  "plane": {
+   "cut": "otter",
+   "w": 1040,
+   "x": 540,
+   "y": 1190,
+   "rot": -0.07
+  },
+  "head": [
+   "LEAVES IN 2027",
+   "LANDS IN 2026*"
+  ],
+  "limit": 820
+ },
+ "post": {
+  "day": "2026-12-31",
+  "time": "2:00 PM",
+  "type": "REEL",
+  "caption": "This flight leaves Samoa in 2027 and lands in American Samoa in 2026.\n\nSamoa Airways flight OL218 is scheduled to take off from Apia at 7:30 a.m. on Friday, January 1, and touch down in Pago Pago at 8:05 a.m. on Thursday, December 31. The trip takes 35 minutes. The two capitals are about 78 miles apart, and exactly 24 hours apart.\n\nThey used to share a date. In 2011 Samoa skipped Friday, December 30, to line up its workweek with Australia and New Zealand, its main trading partners. In 1892 it had gone the other way, at the urging of American traders, and got two July 4ths in a row.\n\nSamoa is now one of the first countries into each new year. American Samoa, along with Niue, is the last place with people in it to get there.\n\nSend this to someone who'd do New Year's Eve twice.",
+  "comment": "At least 37 flights take off in 2027 and land in 2026 this New Year, according to AirNav Radar. 18 of them carry passengers."
+ }
+}

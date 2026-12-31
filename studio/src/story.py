@@ -1,5 +1,5 @@
 """Draws any story from a plan (JSON). Each scene names a kind of picture, the words that land in it and the objects it uses.
-Kinds: hero, price, count, map, quote, paper, photo, bars, split, days. See RUNBOOK.md for every option."""
+Kinds: hero, price, count, map, quote, paper, photo, wide, drawer, sign, clocks, week, bars, split, days. See RUNBOOK.md for every option."""
 import os,sys; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"; sys.path.insert(0,ROOT+"src")
 import sys
 from look import *
@@ -77,6 +77,7 @@ class Ctx:
         for a,b_ in zip(s.H,s.H[1:]): a[1]=min(q[6] for q in b_[0])-.03
         for l in p.get("labels",[]): l["t"]=s.at(l.get("say",0.2))
         for l in p.get("strips",[]): l["t"]=s.at(l.get("say",0.2)); s.ev(l["t"],"rip",0,-3)
+        for l in p.get("stamps",[]): l["t"]=s.at(l["say"]); l["_u"]=s.at(l["until"]) if "until" in l else 1e9; s.ev(l["t"],"stamp",.1)
         for l in p.get("cards",[]):
             l["t"]=s.at(l.get("say",0.3)); f=l["file"]; f=f if f.startswith("/") else A+"photos/"+f; os.path.exists(f) or s.bad(f"there is no picture at {f}"); l["q"]=card(f,l.get("w",620),crop=l.get("crop")); s.ev(l["t"],"shutter",.2)
     def field(s,cover=low): return field(s.base,s.dot,24,40,cover)
@@ -86,6 +87,8 @@ class Ctx:
         for l in p.get("cards",[]):
             q=out(ramp(t,l["t"],l["t"]+.35)); sd=l.get("side",1)
             if q>0: x=l.get("x",W/2)+sd*900*(1-q); y=l.get("y",1130); r=l.get("rot",.035)+.10*sd*(1-q); put(c,l["q"],x,y,r,1+.02*ramp(t,l["t"],s.t1),1,sh=(20,28,.42)); l.get("note") and label(c,l["note"],x,min(1226,y+l["q"].h/2-l["q"].p+36),27,a=q)
+        for l in p.get("stamps",[]):
+            if t<l.get("_u",1e9): rubber(c,t,l["t"],l.get("x",W/2),l.get("y",1180),l["text"],COL[l.get("col","red")],l.get("size",150),l.get("rot",-.13))
         for i,(P,until,col,first) in enumerate(s.H): told(c,t,P,[q[6] for q in P],col,s.hot,until=until) if s.k==0 and i==0 and not p.get("build") else slam(c,t,P,col,until=until,first=first)
         for l in p.get("strips",[]): strip(c,t,l["text"],l.get("x",75),l.get("y",s.bot+100),l.get("size",56),COL[l.get("col","night")],COL[l.get("on","cream")],l["t"],l.get("rot",-.012),face=l.get("face","big"))
         for l in p.get("labels",[]): label(c,l["text"],l.get("x",W/2),l.get("y",1226),l.get("size",29),DEEP,CREAM,ramp(t,l["t"],l["t"]+.2),align=l.get("align",.5))
@@ -110,7 +113,7 @@ def shots(x):
     """Scene one gets a punch and two hard cuts, so a stranger's thumb has a reason to stop. "cuts" in the plan names the words (or seconds) they fall on; "focus" is what the close shot looks at."""
     p=x.p; k=p["kind"]
     if x.k or p.get("calm"): return None
-    if k not in ("hero","photo","split"): x.jolts=(.03,); return [(x.t0,1.0 if k=="map" else 1.16,1.0,.28,W/2,1180.,0.)]
+    if k not in ("hero","photo","split"): x.jolts=(.03,)+(tuple(x.at(z["say"])+.02 for z in p.get("pics",[])[1:] if "say" in z) if k=="wide" else ()); return [(x.t0,1.0 if k=="map" else 1.16,1.0,.28,W/2,1180.,0.)]
     n=x.n; c1,c2=[x.at(q) for q in p.get("cuts",[max(.8,min(1.3,.34*n)),max(1.7,min(2.3,.68*n))])]; fx,fy=p.get("focus",[p.get("x",W/2)-60,p.get("y",1180)-60]); x.ev(c1-.08,"whoosh",.2,-3); x.ev(c1+.02,"hit",0,-4); x.ev(c2-.08,"whoosh",-.2,-3); x.ev(c2+.02,"hit",0,-3); x.jolts=(.03,c1+.02,c2+.03)
     return [(x.t0,1.38,1.0,.30,W/2,1180.,0.),(c1,p.get("close",1.45),p.get("close",1.45)*1.07,.8,fx,fy,-.03),(c2,1.16,1.0,.28,W/2,1180.,0.)]
 def band(c,col,y0,y1):
@@ -264,23 +267,23 @@ STY=dict(violet=("#190A44","#5A34B4","#B9A2FF","#FF7FB0"),blue=("#1530B8","#86DD
 MASK=lambda w,h: cairo.ImageSurface(cairo.FORMAT_A8,w,h)
 def arr8(s,w,h): s.flush(); return np.frombuffer(s.get_data(),np.uint8).reshape(h,s.get_stride())[:,:w].astype(np.float32)/255
 _R={}
-def shapes(b):
+def shapes(b,res="50m"):
     """Every country that touches the box, as rings in map units."""
     from shapely.geometry import box
-    k=tuple(round(v,1) for v in b)
+    k=tuple(round(v,1) for v in b)+(res,)
     if k not in _R:
         from shapely.affinity import translate
         bx=box(*b); _R[k]={}
-        for n,g in countries().items():   # the world repeats every 360 degrees, so a view across the date line gets both sides
+        for n,g in countries(res).items():   # the world repeats every 360 degrees, so a view across the date line gets both sides
             q=[translate(g,d).intersection(bx) for d in (-360,0,360) if g.bounds[0]+d<b[2] and g.bounds[2]+d>b[0]]; q=[z for z in q if not z.is_empty]
             if q: _R[k][n]=rings(to_m((q[0] if len(q)==1 else unary_union([z.buffer(.03) for z in q]).buffer(-.03)).buffer(0)))
     return _R[k]
 class Land:
-    def __init__(s,bbox,S,style="violet",hl=(),dim=()):
-        lon0,lat0,lon1,lat1=bbox; lat0,lat1=max(-78,lat0),min(80,lat1); s.S=S; s.x0=lon0; s.y1=merc(lat1); w,h=int((lon1-lon0)*S),int((s.y1-merc(lat0))*S); s.w,s.h=w,h; sea,lnd,brd,hot=[np.array(hx(q)[::-1],np.float32)*255 for q in STY[style]]
+    def __init__(s,bbox,S,style="violet",hl=(),dim=(),res="50m"):
+        lon0,lat0,lon1,lat1=bbox; lat0,lat1=max(-78,lat0),min(84,lat1); s.S=S; s.x0=lon0; s.y1=merc(lat1); w,h=int((lon1-lon0)*S),int((s.y1-merc(lat0))*S); s.w,s.h=w,h; sea,lnd,brd,hot=[np.array(hx(q)[::-1],np.float32)*255 for q in STY[style]]
         lon=lon0+(np.arange(w)+.5)/S; lat=inv_merc(s.y1-(np.arange(h)+.5)/S); X=np.ascontiguousarray(np.broadcast_to(((lon+180)*30-.5).astype(np.float32),(h,w))); Y=np.ascontiguousarray(np.broadcast_to(((90-lat)*30-.5).astype(np.float32)[:,None],(h,w))); ox,oy=int(X.min())-4,max(0,int(Y.min())-4); ex,ey=int(X.max())+6,int(Y.max())+6
         cut_=lambda a,k: np.array(a[oy//k:ey//k+2])[:,np.arange(ox//k,ex//k+2)%a.shape[1]]; sh=cv2.remap(cut_(relief.SH,1),X-ox,Y-oy,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32); ss=cv2.remap(cut_(relief.SS,2),(X+.5)/2-.5-ox//2,(Y+.5)/2-.5-oy//2,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
-        G=shapes((lon0,lat0,lon1,lat1)); cam=Cam(lon0,0,S,0,0); cam.y=s.y1; hl=[(q,None) if isinstance(q,str) else tuple(q) for q in hl]; bad=[n for n,_ in hl if n not in countries()]; hl=[q for q in hl if bad or q[0] in G]
+        G=shapes((lon0,lat0,lon1,lat1),res); cam=Cam(lon0,0,S,0,0); cam.y=s.y1; hl=[(q,None) if isinstance(q,str) else tuple(q) for q in hl]; bad=[n for n,_ in hl if n not in countries()]; hl=[q for q in hl if bad or q[0] in G]
         if bad: raise SystemExit(f"map: no country called {bad} in this view. In view: {sorted(G)}")
         def mask(names,stroke=0.):
             q=MASK(w,h); c=cairo.Context(q); c.new_path(); [relief.atlas_path(c,G[n],cam,w,h) for n in names]; c.set_source_rgba(1,1,1,1)
@@ -320,21 +323,23 @@ def map_(x):
         T_=[Pic(im,b_[0],b_[3],R,min(110.,max(k[2] for k in keys)))]
         if not all(holds(T_[0],(lambda q: (setattr(q,"cy",cy),q)[1])(Cam(*k))) for k in keys): x.bad("the satellite picture is smaller than the view. Zoom in, or fetch a bigger box")
     else:
-        far_=lambda K,cap: (lambda b_: (b_,min(max(k[2] for k in K),math.sqrt(cap/((b_[2]-b_[0])*(merc(min(80,b_[3]))-merc(max(-78,b_[1]))))))))(boxof(K,cy)); lv=[far_(keys+wide_,15e6)]
+        far_=lambda K,cap: (lambda b_: (b_,min(max(k[2] for k in K),math.sqrt(cap/((b_[2]-b_[0])*(merc(min(84,b_[3]))-merc(max(-78,b_[1]))))))))(boxof(K,cy)); lv=[far_(keys+wide_,15e6)]
         for K in ([keys] if wide_ else [])+([[wide_[1]]] if wide_ else [[k for k in keys if k[2]>max(q[2] for q in keys)*.55]]):
             z=far_(K,15e6); z[1]>lv[-1][1]*1.25 and lv.append(z)
-        def build(h): return [Land(b_,S,sty,h) for b_,S in lv]
+        def build(h): return [Land(b_,S,sty,h,res="10m" if p.get("fine") else "50m") for b_,S in lv]
         T_=build(hl)
     th=p.get("then"); t2=x.at(th["say"]) if th else 1e9; T2=build(th["fill"]) if th else None; th and x.ev(t2,"hit",.1)
     d_=x.n; go=x.at(p["go"])-x.t0 if "go" in p else 0.; arr=(x.at(p["arrive"])-x.t0) if "arrive" in p else None
     K_=[(0,*keys[0])]+([(go,*keys[0])] if go>.05 else [])+[(go+((arr or d_+.05)-go)*(i+1)/(len(keys)-1),*k) for i,k in enumerate(keys[1:])]
     if arr: K_.append((d_+.1,keys[-1][0],keys[-1][1],keys[-1][2]*1.05))
     if x.k==0 and not p.get("calm"):
-        a,b_=keys[0],keys[-1]; far=p.get("far",.40); q_=[x.at(z)-x.t0 for z in p.get("cuts",[])]; c2_=q_[-1] if q_ else max(1.5,min(2.2,.68*d_)); c1_=q_[0] if len(q_)>1 else max(.95,.58*c2_); cl=p.get("close_view") or [b_[0],b_[1],b_[2]*1.71]; K_=[(0,a[0],a[1],a[2]*far),(.44,*a),(c1_-.002,a[0],a[1],a[2]*1.05),(c1_,b_[0],b_[1],a[2]*1.62),(c2_-.002,b_[0],b_[1],a[2]*1.72),(c2_,cl[0],cl[1],cl[2]),(d_+.1,cl[0],cl[1],cl[2]*1.26)]; x.ev(x.t0+.02,"zoom"); [(x.ev(x.t0+q-.08,"whoosh",.2,-3),x.ev(x.t0+q+.02,"hit",0,-4+i)) for i,q in enumerate((c1_,c2_))]
+        a,b_=keys[0],keys[-1]; far=p.get("far",.40); q_=[x.at(z)-x.t0 for z in p.get("cuts",[])]; c2_=q_[-1] if q_ else max(1.5,min(2.2,.68*d_)); c1_=q_[0] if len(q_)>1 else max(.95,.58*c2_); cl=p.get("close_view") or [b_[0],b_[1],b_[2]*1.71]; K_=[(0,a[0],a[1],a[2]*far),(.44,*a),(c1_-.002,a[0],a[1],a[2]*1.05),(c1_,b_[0],b_[1],a[2]*1.62),(c2_-.002,b_[0],b_[1],a[2]*1.72),(c2_,cl[0],cl[1],cl[2]),(d_+.1,cl[0],cl[1],cl[2]*p.get("push",1.26))]; x.ev(x.t0+.02,"zoom"); [(x.ev(x.t0+q-.08,"whoosh",.2,-3),x.ev(x.t0+q+.02,"hit",0,-4+i)) for i,q in enumerate((c1_,c2_))]
     M=[]; 
     for m in p.get("marks",[]): t0=x.at(m.get("say",.3)); M.append((m,t0,sprite(m["look"],m.get("w",120),m.get("tag")) if m.get("look") not in (None,"label","burst") else None)); x.ev(t0,"hit" if m.get("look")=="burst" else "pop",.2,-3)
     Rt=p.get("route"); ga=p.get("gate"); 
     if Rt: r0=x.at(Rt.get("say",.2)); r1=x.at(Rt["to"]) if "to" in Rt else r0+1.; rs=sprite(Rt["ride"],Rt.get("rw",112)) if Rt.get("ride") else None; x.ev(r0,"whoosh",.3)
+    Ln=p.get("line")
+    if Ln: ls=x.at(Ln.get("show",.15)); l0=x.at(Ln["say"]); x.ev(ls,"rip",-.3,-4); x.ev(l0,"whoosh",.3); x.ev(l0+.34,"hit",.2)
     if ga: g0=x.at(ga["say"]); x.ev(g0+.33,"gate",.25)
     if keys[0][2]*1.5<keys[-1][2]: x.ev(x.t0+go,"zoom")
     top=x.bot+110
@@ -348,9 +353,17 @@ def map_(x):
                 
                 if "text" in Rt: ruler(c,C[:n],len(C)*7.,Rt["text"],Rt.get("w",54),t)
                 else: x.tape(c,C[:n],Rt.get("w",54),off=-t*150,t=t)
-                if rs:
+                if rs and Rt.get("one"): i=max(1,n-1); e=C[i]-C[max(0,i-6)]; rs.put(c,C[i][0],C[i][1]-Rt.get("up",40),.10*math.sin(t*2)+Rt.get("rot",0.),min(1,ramp(t,r0,r0+.2)+.2))
+                elif rs:
                     s=(t*150)%205; LL=n*7.
                     while s<LL-20: i=int(s/7); e=C[min(n-1,i+4)]-C[max(0,i-4)]; k=min(1,(LL-s)/90,s/60+.2); rs.put(c,C[i][0],C[i][1],math.atan2(e[1],e[0])*(1 if abs(math.atan2(e[1],e[0]))<1.6 else 0)*.6,max(.05,k)); s+=205
+        if Ln:
+            e=back(min(1,max(0,(t-l0)/.55)),1.5) if t>l0 else 0.; Q=curve([(lambda a,b_: (a[0]+(b_[0]-a[0])*e,a[1]+(b_[1]-a[1])*e))(cam.pt(*a),cam.pt(*b_)) for a,b_ in zip(Ln["a"],Ln["b"])]); g=ramp(t,ls,ls+.45); m_=max(2,int(len(Q)*g))
+            if g>0:
+                c.save(); c.rectangle(-300,x.bot+70,W+600,H+300); c.clip()
+                for dx,cc,lw in ((7,(.03,0,.1,.42),22),(0,(*CREAM,1),22),(0,(*VERM,1),12)):
+                    c.new_path(); [c.line_to(q[0]+dx,q[1]+dx) for q in Q[:m_]]; c.set_dash([46,30],-t*40); c.set_line_width(lw); c.set_line_cap(cairo.LINE_CAP_BUTT); c.set_source_rgba(*cc); c.stroke(); c.set_dash([])
+                c.restore(); j=int(len(Q)*Ln.get("tag",.72)); g>.9 and label(c,Ln.get("text","DATE LINE"),Q[j][0],Q[j][1],Ln.get("size",38),CREAM,VERM,1,rot=-.03)
         for m,t0,sp in M:
             q=t-t0; X,Y=cam.pt(*m["at"])
             if q<0: continue
@@ -361,7 +374,96 @@ def map_(x):
         if ga:
             e=(t-g0)/.36; an=-1.25-(1.86*(1-(1-min(1,max(0,e)))**3)-(.20*math.exp(-(e-1)*2.0)*math.sin((e-1)*10) if e>1 else 0) if e>0 else 0)+.015*math.sin(t*3); X,Y=cam.pt(*ga["at"]); gate(c,X,Y,an,ga.get("len",330)); ga.get("text") and label(c,ga["text"],X-160,Y-56,36,CREAM,VERM,ramp(t,g0+.42,g0+.55),rot=.04)
     return d
-KIND=dict(hero=hero,price=price,count=count,quote=quote_,paper=paper_,photo=photo,bars=bars,split=split,days=days,map=map_)
+# ---------- wide: a real photo that fills the screen and never sits still ----------
+def shot_(z,x):
+    g=z["file"] if z["file"].startswith("/") else A+"photos/"+z["file"]; os.path.exists(g) or x.bad(f"there is no picture at {g}"); im=cv2.imread(g); cr=z.get("crop"); im=im[cr[1]:cr[3],cr[0]:cr[2]] if cr else im
+    for q in z.get("paint",[]): cv2.rectangle(im,(q[0],q[1]),(q[2],q[3]),tuple(int(v) for v in np.median(im[max(0,q[1]-6):q[1],q[0]:q[2]].reshape(-1,3),0)),-1)   # paint out a brand name with the colour just above it
+    a,b_=z.get("from",[.5,.5,1.04]),z.get("to",[.5,.5,1.18]); zm=max(a[2],b_[2]); k=max(W/im.shape[1],H/im.shape[0])*zm; im=cv2.resize(im,None,fx=k,fy=k,interpolation=cv2.INTER_CUBIC if k>1 else cv2.INTER_AREA); so=cv2.GaussianBlur(im,(0,0),2.2); im=cv2.addWeighted(im,1.45,so,-.45,0) if k>1 else im
+    hs=cv2.cvtColor(im,cv2.COLOR_BGR2HSV).astype(np.float32); hs[...,1]*=z.get("color",1.14); im=cv2.cvtColor(np.clip(hs,0,255).astype(np.uint8),cv2.COLOR_HSV2BGR); im=cv2.convertScaleAbs(im,alpha=1.06,beta=-5); return cairo_rgb(im),im.shape[1],im.shape[0],zm,a,b_
+def fill_(c,S,q,punch=0.):
+    s,w,h,zm,a,b_=S; z=(a[2]+(b_[2]-a[2])*q)*(1+punch); k=z/zm; X=min(max(0,(a[0]+(b_[0]-a[0])*q)*w*k-W/2),w*k-W); Y=min(max(0,(a[1]+(b_[1]-a[1])*q)*h*k-H/2),h*k-H); c.save(); c.translate(-X,-Y); c.scale(k,k); c.set_source_surface(s,0,0); c.get_source().set_filter(cairo.FILTER_BILINEAR); c.paint(); c.restore()
+def wide(x):
+    """"pics": [{"file","say","from":[x,y,zoom],"to":[x,y,zoom],"note"}], x and y as shares of the picture. Each new picture cuts in on its word."""
+    p=x.p; P=p.get("pics") or [dict(file=p["file"],note=p.get("note"),**{k:p[k] for k in ("from","to","crop","paint","color") if k in p})]; O=[(shot_(z,x),z,x.at(z["say"]) if i and "say" in z else x.t0) for i,z in enumerate(P)]; [x.ev(max(x.t0,o[2]),"shutter",.2) for o in O]; ty=p.get("tape_y",1640); tl=curve([(-120,ty+50),(200,ty+8),(560,ty+58),(860,ty-4),(1220,ty-46)]); col=DEEP if p.get("bg","night") in ("night","violet","lilac") else x.base; pl=p.get("plane"); pq=Cut(pl["cut"],pl.get("w",960),edge=pl.get("edge",9),con=1.08,flip=pl.get("flip",False)) if pl else None; pl and x.ev(x.t0,"whoosh",-.3)
+    def d(c,t,v,u):
+        i=max(j for j,o in enumerate(O) if j==0 or t>=o[2]); S,z,t0=O[i]; t1=O[i+1][2] if i+1<len(O) else x.t1; fill_(c,S,ramp(t,t0-.05,t1+.12),.07*math.exp(-max(0,t-t0)*9)); shade(c,col,x.bot+230,p.get('dark',.82)); g=cairo.LinearGradient(0,1420,0,H); g.add_color_stop_rgba(0,*col,0); g.add_color_stop_rgba(1,*col,.72); c.set_source(g); c.rectangle(-260,1380,W+520,H); c.fill()
+        if p.get("ribbon",True): x.tape(c,tl,58,off=-t*170,t=t)
+        if pq: a,b_=pl["from"],pl["to"]; q=u if pl.get("ease") is None else out(u); put(c,pq,a[0]+(b_[0]-a[0])*q,a[1]+(b_[1]-a[1])*q+11*math.sin(t*2.3),a[2]+(b_[2]-a[2])*q+.012*math.sin(t*1.6),1,sh=(30,64,.30))
+        z.get("note") and label(c,z["note"],75,z.get("note_y",1226),26,a=ramp(t,t0+.12,t0+.3),align=0)
+    return d
+# ---------- drawer: checks (or letters, or anything flat) stuffed into a desk drawer ----------
+def drawer(x):
+    p=x.p; f=x.field(); n=p.get("n",22); sp=[card_sprite(p.get("tag","CHECK"),bar=q,w=p.get("w",250)) for q in (EMER,VERM,COBALT)]; r=np.random.default_rng(5); R=r.random((n,6)); t0=x.at(p["from"]) if "from" in p else x.t0; t1=x.at(p["to"]) if "to" in p else x.end; Y=p.get("y",1230); T=[t0+(t1-t0)*(i/n)**.85 for i in range(n)]; [x.ev(q+.24,"flip",.4*(-1)**i) for i,q in enumerate(T[::4])]; x.ev(t1+.10,"hit"); wd,wl_,wm=hx("#7A3E1D"),hx("#A85B2C"),hx("#4E2410")
+    def d(c,t,v,u):
+        lay(c,f,8*math.sin(t*.8),-8*u); push=out(ramp(t,t1+.05,t1+.30)); y=Y-46*(1-push)+0*v; k=1+.03*u; c.save(); c.translate(W/2,y); c.scale(k,k); c.translate(-W/2,-y)
+        for a,cc in ((16,(.03,0,.1,.30)),(0,(*CREAM,1))): c.move_to(150-9+a,y-9+a); c.line_to(930+9+a,y-9+a); c.line_to(1030+11+a,y+230); c.line_to(1030+11+a,y+640+a); c.line_to(50-11+a,y+640+a); c.line_to(50-11+a,y+230); c.close_path(); c.set_source_rgba(*cc); c.fill()
+        c.move_to(150,y); c.line_to(930,y); c.line_to(1030,y+230); c.line_to(50,y+230); c.close_path(); g=cairo.LinearGradient(0,y,0,y+230); g.add_color_stop_rgb(0,*hx("#1E0C05")); g.add_color_stop_rgb(1,*hx("#3B1A0B")); c.set_source(g); c.fill()
+        for i,q0 in enumerate(T):   # they fall in and pile up
+            q=(t-q0)/.34
+            if q<=0: continue
+            a,b_,e,g_,h,m=R[i]; x1=250+580*a; y1=y+190-110*(i/n)-26*b_; x0=(-170 if i%2 else W+170); y0=max(x.bot+150,y-520)+90*(h-.5); w=min(1,q); X=x0+(x1-x0)*w; Yy=y0+(y1-y0)*w**2.1-120*math.sin(math.pi*w)*.35; rot=(g_-.5)*1.1+(1-w)*(h-.5)*5; sp[i%3].put(c,X,Yy,rot,1,1,sy=.45+.55*abs(math.cos((1-w)*7+m)) if w<1 else .72)
+        c.rectangle(50,y+230,980,410); g=cairo.LinearGradient(0,y+230,0,y+640); g.add_color_stop_rgb(0,*wl_); g.add_color_stop_rgb(1,*wd); c.set_source(g); c.fill(); c.set_line_width(5)
+        for j in range(9): yy=y+258+j*44; c.move_to(56,yy); c.curve_to(340,yy+16*math.sin(j*2.1),700,yy-18*math.cos(j*1.7),1024,yy+9*math.sin(j)); c.set_source_rgba(*wm,.26); c.stroke()
+        c.rectangle(92,y+270,896,330); c.set_line_width(9); c.set_source_rgba(*wm,.75); c.stroke(); c.rectangle(100,y+278,880,314); c.set_line_width(3); c.set_source_rgba(1,.86,.66,.35); c.stroke()
+        for dx,cc in ((8,(.03,0,.05,.45)),(0,(*GOLDT,1))): c.new_path(); c.arc(W/2+dx,y+436+dx,56,0,7); c.set_source_rgba(*cc); c.fill()
+        c.new_path(); c.arc(W/2-14,y+420,22,0,7); c.set_source_rgba(1,.96,.80,.75); c.fill(); p.get("plate") and label(c,p["plate"],W/2,y+560,30,NIGHT,CREAM,1); c.restore()
+    return d
+# ---------- sign: a painted board on a nail ("FOR RENT"), with lines that get filled in as he says them ----------
+def sign_(x):
+    p=x.p; f=x.field(); Lns=[dict(z,t=x.at(z.get("say",.3)),**({"x":x.at(z["strike"])} if "strike" in z else {})) for z in p.get("lines",[])]; [x.ev(z["x"],"rip",0,-3) for z in Lns if "x" in z]; [x.ev(z["t"],"pop",.1*(-1)**i) for i,z in enumerate(Lns)]; x.ev(x.t0,"hit",0,-3); w,h=p.get("w",900),p.get("h",760); top=max(x.bot+150,p.get("y",760)); tl=curve([(-120,top+h-10),(120,top+h+70),(420,top+h+22),(760,top+h+92),(1220,top+h-30)]); tt=p.get("title","FOR RENT")
+    def d(c,t,v,u):
+        lay(c,f,8*math.sin(t*.8),-10*u); rot=.022*math.sin(t*2.0)+.13*math.exp(-v*2.6)*math.sin(v*9); c.save(); c.translate(W/2,top-96); c.rotate(rot); k=1+.035*u; c.scale(k,k)
+        for a,cc,lw in ((7,(.03,0,.1,.3),9),(0,(*CREAM,1),7)): c.move_to(-w*.34+a,100+a); c.line_to(a,a); c.line_to(w*.34+a,100+a); c.set_line_width(lw); c.set_source_rgba(*cc); c.stroke()
+        for a,cc,g in ((18,(.03,0,.1,.34),0),(0,(*CREAM,1),14),(0,(*hx("#14101C"),1),0)):
+            c.new_path(); r=26; x0,y0,x1,y1=-w/2-g+a,96-g+a,w/2+g+a,96+h+g+a; c.arc(x0+r,y0+r,r,math.pi,1.5*math.pi); c.arc(x1-r,y0+r,r,1.5*math.pi,2*math.pi); c.arc(x1-r,y1-r,r,0,.5*math.pi); c.arc(x0+r,y1-r,r,.5*math.pi,math.pi); c.close_path(); c.set_source_rgba(*cc); c.fill()
+        c.rectangle(-w/2+20,116,w-40,h-40); c.set_line_width(6); c.set_source_rgb(*CREAM); c.stroke(); z=min(210,(w-110)/width(tt,1000,"big",-.01)*1000); text(c,tt,0,128+z*.86,z,"big",hx("#FF3B21"),1,track=-.01,align=.5); py=128+z*1.12; c.rectangle(-w/2+46,py,w-92,h+96-py-46); c.set_source_rgb(*CREAM); c.fill(); n=max(1,len(Lns)); st=(h+96-py-46)/n
+        for i,z_ in enumerate(Lns):
+            q=ramp(t,z_["t"],z_["t"]+.12)
+            if q>0: sz=min(z_.get("size",82),(w-150)/width(z_["text"],1000,"big",-.01)*1000,st*.80); yy=py+st*(i+.5)+sz*.35; c.save(); c.translate(0,yy-sz*.35); c.scale(1+.35*(1-q),1+.35*(1-q)); text(c,z_["text"],0,sz*.35,sz,"big",VERM if z_.get("hot") else DEEP,q,track=-.01,align=.5); sk=ramp(t,z_["x"],z_["x"]+.22) if "x" in z_ else 0; wd_=width(z_["text"],sz,"big",-.01)+44; sk>0 and (c.move_to(-wd_/2,6),c.line_to(-wd_/2+wd_*sk,-8*sk),c.set_line_width(max(9,sz*.13)),c.set_line_cap(cairo.LINE_CAP_ROUND),c.set_source_rgb(*VERM),c.stroke()); c.restore(); i and (c.rectangle(-w/2+80,py+st*i-2,w-160,4),c.set_source_rgba(*mixc(CREAM,DEEP,.22),1),c.fill())
+        for a,cc in ((5,(.03,0,.1,.4)),(0,(*GOLDT,1))): c.new_path(); c.arc(a,a,17,0,7); c.set_source_rgba(*cc); c.fill()
+        c.restore(); x.tape(c,tl,58,off=-t*160,t=t)
+    return d
+# ---------- clocks: the same time in two places, two different dates ----------
+def clocks(x):
+    """"faces": [{"name","top","day","sub"},{...}], "time":[7,30], "stop": word the hands stop on, "drop": word the dates drop on."""
+    p=x.p; f=x.field(); F=p["faces"]; hh,mm=p.get("time",[7,30]); ts=x.at(p.get("stop",.7)); td=x.at(p.get("drop",1.2)); R=226; Y=max(x.bot+350,p.get("y",900)); XS=(284,796); x.ev(ts,"hit",0,-3); [x.ev(td+.12*i,"flip",(-.3,.3)[i]) for i in (0,1)]; x.ev(x.t0,"whoosh",0,-4); tl=curve([(-120,Y+250),(160,Y+330),(540,Y+262),(880,Y+340),(1220,Y+270)])
+    def face(c,X,t):
+        m=hh*60+mm-760*(1-out(ramp(t,x.t0-.15,ts+.05))); c.save(); c.translate(X,Y)
+        for dx,r_,cc in ((16,R+16,(.03,0,.1,.34)),(0,R+16,(*CREAM,1)),(0,R+4,(*DEEP,1)),(0,R-12,(*CREAM,1))): c.new_path(); c.arc(dx,dx*1.2,r_,0,7); c.set_source_rgba(*cc); c.fill()
+        for i in range(60):
+            a=i*math.pi/30; k=i%5==0; r0=R-(52 if i%15==0 else 42 if k else 30); c.move_to(r0*math.sin(a),-r0*math.cos(a)); c.line_to((R-22)*math.sin(a),-(R-22)*math.cos(a)); c.set_line_width(13 if i%15==0 else 8 if k else 3); c.set_source_rgb(*DEEP); c.stroke()
+        for a,l_,w_,cc in ((m/720*2*math.pi,R*.50,19,DEEP),(m/60*2*math.pi,R*.74,13,DEEP),((t*1.0)*2*math.pi/8,R*.78,5,VERM)): c.save(); c.rotate(a); c.move_to(0,26); c.line_to(0,-l_); c.set_line_width(w_); c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_source_rgb(*cc); c.stroke(); c.restore()
+        c.new_path(); c.arc(0,0,17,0,7); c.set_source_rgb(*VERM); c.fill(); c.restore()
+    def page(c,X,z,i,t):
+        q=(t-td-.12*i)/.26
+        if q<=0: return
+        k=back(min(1,q),1.9); w,h=430,452; c.save(); c.translate(X,Y+R+74+h/2-260*(1-min(1,k))); c.rotate((-.035,.03)[i]+.010*math.sin(t*1.9+i)); c.scale(.55+.45*k,.55+.45*k)
+        for dx,cc in ((16,(.03,0,.1,.34)),(0,(*CREAM,1))): c.rectangle(-w/2+dx,-h/2+dx*1.2,w,h); c.set_source_rgba(*cc); c.fill()
+        c.rectangle(-w/2,-h/2,w,92); c.set_source_rgb(*(VERM if i==0 else COBALT)); c.fill(); text(c,z["top"],0,-h/2+66,min(56,(w-50)/width(z["top"],1000,"big",.02)*1000),"big",CREAM,1,track=.02,align=.5); text(c,z["day"],0,h/2-88,min(300,(w-60)/width(z["day"],1000,"big",-.05)*1000),"big",DEEP,1,track=-.05,align=.5); text(c,z["sub"],0,h/2-28,min(46,(w-50)/width(z["sub"],1000,"semi",.06)*1000),"semi",DEEP,1,track=.06,align=.5); c.restore()
+    def d(c,t,v,u):
+        lay(c,f,10*math.sin(t*.8),-10*u); x.tape(c,tl,56,off=-t*150,t=t); g=out(ramp(v,-.1,.35))
+        for i,z in enumerate(F):
+            X=XS[i]+(-700 if i==0 else 700)*(1-g); page(c,X,z,i,t); face(c,X,t); sz=min(50,440/width(z["name"],1000,"big",0)*1000); label(c,z["name"],X,Y-R-52,sz,DEEP,CREAM,1)
+    return d
+# ---------- week: two calendars side by side, and the rows where they don't match ----------
+def week(x):
+    """"cols": ["SAMOA","NEW ZEALAND"], "rows": [["MON","TUE"],...], "off": ["SAT","SUN"], "hit": [[row,word],...], "lost": what the hit rows are tagged with."""
+    p=x.p; f=x.field(); R=p["rows"]; n=len(R); off=set(p.get("off",["SAT","SUN"])); hit={int(a): x.at(b_) for a,b_ in p.get("hit",[])}; y0=max(x.bot+150,p.get("y",640)); rh=min(118,(1500-y0)/n); t0=x.at(p.get("from",.25)); x.ev(t0,"flips",0,0,n=n); [x.ev(q,"stamp",.1) for q in hit.values()]; first=min(hit.values()) if hit else 1e9; tl=curve([(-120,1660),(200,1612),(560,1668),(860,1606),(1220,1570)])
+    def cell(c,X,Y,w,h,tx,a,hot,dim):
+        o=tx in off; r=16
+        for dx,cc in ((8,(.03,0,.1,.26*a)),(0,(*(VERM if hot and not o else mixc(x.base,DEEP,.45) if o else CREAM),a))): c.new_path(); X0,Y0,X1,Y1=X+dx,Y+dx,X+w+dx,Y+h+dx; c.arc(X0+r,Y0+r,r,math.pi,1.5*math.pi); c.arc(X1-r,Y0+r,r,1.5*math.pi,2*math.pi); c.arc(X1-r,Y1-r,r,0,.5*math.pi); c.arc(X0+r,Y1-r,r,.5*math.pi,math.pi); c.close_path(); c.set_source_rgba(*cc); (o and dx) or c.fill(); c.new_path()
+        text(c,tx,X+30,Y+h*.5+h*.225,h*.64,"big",CREAM if (o or hot) else DEEP,a*(.62 if o else 1),align=0); text(c,"day off" if o else "open",X+w-28,Y+h*.5+h*.135,h*.38,"semi",CREAM if (o or hot) else DEEP,a*(.62 if o else .85),align=1)
+    def d(c,t,v,u):
+        lay(c,f,-10*u,8*math.sin(t*.8)); x.tape(c,tl,56,off=-t*160,t=t)
+        for i,nm in enumerate(p["cols"]): a=ramp(t,t0-.1,t0+.1); text(c,nm,(75,582)[i],y0-26,min(50,423/width(nm,1000,"big",0)*1000),"big",x.hot,a)
+        for k,(a_,b_) in enumerate(R):
+            q=out(ramp(t,t0+.06*k,t0+.06*k+.22))
+            if q<=0: continue
+            h_=hit.get(k,1e9); on=t>=h_; w_=math.exp(-max(0,t-h_)*7)*math.sin((t-h_)*60)*10 if on else 0; dim=1-.45*ramp(t,first,first+.3)*(k not in hit); Y=y0+rh*k
+            cell(c,75-500*(1-q)+w_,Y,423,rh-14,a_,q*dim,on,0); cell(c,582+500*(1-q)+w_,Y,423,rh-14,b_,q*dim,on,0)
+            if on and p.get("lost"): label(c,p["lost"],540+w_,Y+(rh-14)/2+13,38,CREAM,VERM,ramp(t,h_+.02,h_+.12),rot=-.05)
+    return d
+KIND=dict(clocks=clocks,week=week,sign=sign_,wide=wide,drawer=drawer,hero=hero,price=price,count=count,quote=quote_,paper=paper_,photo=photo,bars=bars,split=split,days=days,map=map_)
 # ---------- the whole reel ----------
 class Story:
     def __init__(s,f,only=None):
@@ -379,7 +481,7 @@ class Story:
         if k==0 and s.open:
             c.save(); lens(c,t,s.open,jolts=x.jolts)
             if x.p["kind"]!="map": c.set_source_rgb(*x.base); c.paint()
-            s.D[k](c,t,v,v/x.n); c.restore(); x.p["kind"]!="map" and band(c,x.base,x.bot-10,x.bot+130)
+            s.D[k](c,t,v,v/x.n); c.restore(); x.p["kind"] not in ("map","wide") and band(c,x.base,x.bot-10,x.bot+130)
         else: s.D[k](c,t,v,v/x.n)
         x.over(c,t,v); s.sign and k==len(s.P)-1 and t>s.sign[3] and put(c,s.sign[0],s.sign[1],s.sign[2],.10+.02*math.sin(t*2.2),back(min(1,(t-s.sign[3])/.24),2.2),1,sh=(10,16,.40)); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
         if k+1<len(s.P): (q<.17 and x.p.get("wipe",k>0)) and dotwipe(c,1-q/.17,col,.9 if k%2 else -.9)
@@ -387,7 +489,9 @@ class Story:
         finish(c)
 def cover(St,out_):
     """The picture on the grid: the opening object, with a shorter headline. Everything sits inside the 3:4 crop."""
-    z=St.J["cover"]; k=z.get("scene",0); x=St.C[k]; s=cairo.ImageSurface(cairo.FORMAT_RGB24,1080,1920); c=cairo.Context(s); x.words=[(w,0) for w,_ in x.words]; x.p={**x.p,**z.get("set",{}),"kind":"hero"}; x.bg=x.p.get("bg","violet"); x.base,x.dot,x.ink,x.hot=PAL[x.bg]; x.p.pop("heads",None); x.p.pop("strips",None); x.p.pop("labels",None); x.p.pop("hit",None); L=[]
+    z=St.J["cover"]
+    if z.get("photo"): return photocover(St,z,out_)
+    k=z.get("scene",0); x=St.C[k]; s=cairo.ImageSurface(cairo.FORMAT_RGB24,1080,1920); c=cairo.Context(s); x.words=[(w,0) for w,_ in x.words]; x.p={**x.p,**z.get("set",{}),"kind":"hero"}; x.bg=x.p.get("bg","violet"); x.base,x.dot,x.ink,x.hot=PAL[x.bg]; x.p.pop("heads",None); x.p.pop("strips",None); x.p.pop("labels",None); x.p.pop("hit",None); L=[]
     for r in z["head"]: L.append([(tk.rstrip("*").replace("_"," ").replace("'","’"),0)+((x.hot,) if tk.endswith("*") else ()) for tk in r.split()])
     f=1.
     while 1:
@@ -395,3 +499,15 @@ def cover(St,out_):
         if x.bot<=880: break
         f*=.95
     x.H=[]; x.t0,x.k=0.,0; d=hero(x); d(c,1.0,1.0,.3); slam(c,9,P,x.ink); finish(c); s.flush(); im=np.frombuffer(s.get_data(),np.uint8).reshape(1920,s.get_stride()//4,4)[:,:1080,:3].copy(); cv2.imwrite(out_,im,[1,92]); return im
+
+def photocover(St,z,out_):
+    """A cover made from a real photo: the picture fills it, the claim sits on top, the gold tape runs in front. All of it inside the 3:4 crop."""
+    bg=z.get("bg","night"); base,dot,ink,hot=PAL[bg]; s=cairo.ImageSurface(cairo.FORMAT_RGB24,1080,1920); c=cairo.Context(s); P_=z["photo"]; P_=dict(file=P_) if isinstance(P_,str) else P_; class_=type("X",(),dict(bad=lambda self,m: (_ for _ in ()).throw(SystemExit("cover: "+m)))); fill_(c,shot_({"from":[.5,.5,1.0],"to":[.5,.5,1.0],**P_},class_()),0.); L=[[(tk.rstrip("*").replace("_"," ").replace("'","’"),0)+((hot,) if tk.endswith("*") else ()) for tk in r.split()] for r in z["head"]]; f=1.; lo=z.get("limit",900)
+    while 1:
+        P=block([{"w":o,"width":920*f,"gap":32,"mx":420*f} for o in L],920*f,top=z.get("top",330)); bot=max(q[2] for q in P)
+        if bot<=lo: break
+        f*=.95
+    shade(c,DEEP if bg=="night" else base,bot+330,.94); g=cairo.LinearGradient(0,1250,0,1920); g.add_color_stop_rgba(0,*DEEP,0); g.add_color_stop_rgba(1,*DEEP,.85); c.set_source(g); c.rectangle(0,1250,W,700); c.fill(); ty=z.get("tape_y",1560); tape(c,curve([(-120,ty+60),(200,ty+10),(560,ty+62),(860,ty-6),(1220,ty-50)]),64,off=-40,t=.4,txt=St.txt)
+    if z.get("plane"): q=z["plane"]; put(c,Cut(q["cut"],q.get("w",980),edge=10,con=1.08,flip=q.get("flip",False)),q.get("x",W/2),q.get("y",1130),q.get("rot",-.06),1,sh=(30,60,.34))
+    for l in z.get("stamps",[]): rubber(c,9,0,l.get("x",W/2),l.get("y",1180),l["text"],COL[l.get("col","red")],l.get("size",150),l.get("rot",-.13))
+    slam(c,9,P,ink); finish(c); s.flush(); im=np.frombuffer(s.get_data(),np.uint8).reshape(1920,s.get_stride()//4,4)[:,:1080,:3].copy(); cv2.imwrite(out_,im,[1,92]); return im
