@@ -1,7 +1,8 @@
 # What the numbers say so far (keep this under 40 lines)
 Updated Dec 31, 2026 (the owner asked what works and whether to post more).
 ## Changed on Dec 31, at the owner's request: read these reels as their own group
-- New narrator (reads a whole scene in one breath, sounds less like a machine), three or more real photos a reel, full screen, and stamps. Three reels in one day: flight 2 PM, Guantanamo rent 6 PM, cosmonaut 8:30 PM.
+- New narrator (reads a whole scene in one breath), three or more real photos a reel, full screen, and stamps. Three reels in one day: flight 2 PM, Guantanamo rent 6 PM, cosmonaut 8:30 PM.
+- Nobody but the owner can judge the voice by ear. The automatic judge gives the new one 4.2 of 5 and the older one 4.5, but it rates how clean speech sounds and can't tell a person from a good machine. If he prefers the older voice, put `"narrator": "kokoro"` in every plan.
 - If they beat the 140 to 180 views of a normal reel, look at the share who stay past 3 seconds first, then at seconds watched. Three things changed at once, so no single one gets the credit yet.
 ## Read Dec 31: the kind of story now looks like the difference
 | New-opening reel, all 6 PM | Views | Stayed past 3 s | Seconds |

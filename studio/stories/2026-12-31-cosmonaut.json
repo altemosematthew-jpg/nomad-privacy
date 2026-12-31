@@ -293,13 +293,13 @@
   },
   {
    "say": [
-    "His *launchpad*? In **Kazakhstan** now. Russia still rents it. A hundred and fifteen *million* a year."
+    "The *spaceport*? In **Kazakhstan** now. Russia still rents it. A hundred and fifteen *million* a year."
    ],
    "kind": "wide",
    "bg": "night",
    "heads": [
     [
-     "HIS LAUNCHPAD?"
+     "THE SPACEPORT?"
     ],
     [
      "IN KAZAKHSTAN*",
@@ -509,7 +509,7 @@
   "day": "2026-12-31",
   "time": "8:30 PM",
   "type": "REEL",
-  "caption": "He went to space from the Soviet Union. When he got back, his country was gone.\n\nCosmonaut Sergei Krikalev lifted off on May 18, 1991, from Baikonur, then part of the Soviet Union. The trip to the space station Mir was planned to last five months. That summer he was told to stay. On December 26, 1991, 35 years ago this month, the Soviet Union was dissolved and became 15 countries. He was still in orbit.\n\nHe landed on March 25, 1992, after 311 days, in Kazakhstan, which had become independent while he was up there.\n\nSend this to someone who missed everything this year.",
+  "caption": "He went to space from the Soviet Union. When he got back, his country was gone.\n\nCosmonaut Sergei Krikalev lifted off on May 18, 1991, from Baikonur, then part of the Soviet Union. The trip to the space station Mir was planned to last five months. That summer he was told to stay. On December 26, 1991, 35 years ago this month, the Soviet Union was dissolved and became 15 countries. He was still in orbit.\n\nHe landed on March 25, 1992, after 311 days, in Kazakhstan, which had become independent while he was up there. His hometown, Leningrad, was St. Petersburg again. Baikonur is in Kazakhstan too, and Russia still pays $115 million a year to rent the spaceport, on a lease that runs to 2050.\n\nSend this to someone who missed everything this year.",
   "comment": "He kept going back up. By the end of his career he had spent 803 days in space."
  }
 }

@@ -21,7 +21,7 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - "Haiti had to pay France for its own freedom." 1804, 150 million francs in 1825, cut to 90 million later, loans paid off in 1947. January 1 is its independence day.
 - "Jordan traded desert for a coastline." The 1965 swap with Saudi Arabia, and Aqaba.
 - "Moldova misses the sea by a hair." Its few hundred meters of Danube at Giurgiulesti.
-- "Russia rents its own spaceport." Baikonur, $115 million a year since 1994, to 2050. Touched in the Dec 31 cosmonaut reel, so not before March 2027.
+- "Russia rents a spaceport from the neighbor." Baikonur, $115 million a year since 1994, to 2050. Touched in the Dec 31 cosmonaut reel, so not before March 2027.
 - "America gave this canal back at noon on New Year's Eve." Panama, December 31, 1999.
 - ~~"America pays Cuba rent. Cuba won't cash the checks."~~ ~~"This flight leaves in 2027 and lands in 2026."~~ ~~"He went to space. His country was gone when he got back."~~ All posted Dec 31, 2026.
 ## Pictures (6 to 9 slides)

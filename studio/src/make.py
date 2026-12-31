@@ -13,6 +13,14 @@ import sys,os,json,re,time,subprocess
 AU=ROOT+"work/audio/"; OUT=ROOT+"work/out/"; [os.makedirs(d,exist_ok=True) for d in (AU,OUT+"parts",ROOT+"work/takes")]; FPS=30
 says=lambda p: [p["say"]] if isinstance(p["say"],str) else p["say"]
 def plain(t): return [w for w in re.sub(r"[*~|“”\"]","",t).replace("-"," ").replace("…"," ").split() if any(c.isalnum() for c in w)]
+def pack(n):
+    """Joins the picture and the sound. Packing the sound can push a peak up by a decibel, so it is measured afterwards and, if needed, packed once more through a limiter."""
+    import re
+    def go(*af): subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",OUT+f"parts/{n}.txt","-i",AU+n+"_mix.wav","-map","0:v","-map","1:a","-c:v","copy",*af,"-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",OUT+n+".mp4"],check=True); return float(re.findall(r"Peak:\s+(-?[\d.]+)",subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",OUT+n+".mp4","-vn","-af","ebur128=peak=true","-f","null","-"],capture_output=True,text=True).stderr)[-1])
+    pk=go()
+    for lim in (.79,.71):
+        if pk<=-.6: break
+        pk=go("-af",f"alimiter=limit={lim}:level=false:attack=1:release=60")
 def draft(f):
     J=json.load(open(f)); B=60/96; S=[0]; L=[]
     for p in J["scenes"]:
@@ -43,7 +51,7 @@ def render(f):
     [q.join() for q in P]
     for i,q in enumerate(P):   # a half that was stopped (too little memory for two) is drawn again on its own
         if q.exitcode: q=X.Process(target=part,args=(f,i,*((0,h),(h,N))[i],O[i])); q.start(); q.join(); assert q.exitcode==0
-    open(OUT+f"parts/{n}.txt","w").write("".join(f"file '{o}'\n" for o in O)); subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",OUT+f"parts/{n}.txt","-i",AU+n+"_mix.wav","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",OUT+n+".mp4"],check=True); print("drawn",N,"frames in",round(time.time()-t),"s:",OUT+n+".mp4",round(os.path.getsize(OUT+n+".mp4")/1e6,1),"MB")
+    open(OUT+f"parts/{n}.txt","w").write("".join(f"file '{o}'\n" for o in O)); pack(n); print("drawn",N,"frames in",round(time.time()-t),"s:",OUT+n+".mp4",round(os.path.getsize(OUT+n+".mp4")/1e6,1),"MB")
 def docover(f):
     from story import Story,cover
     J=json.load(open(f)); St=Story(f,only=()); cover(St,OUT+J["id"]+"-cover.jpg"); print(OUT+J["id"]+"-cover.jpg")
