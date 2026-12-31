@@ -27,6 +27,6 @@ Updated Dec 31, 2026 (the owner asked what works and whether to post more).
 - Nothing on sends yet: 0 on all three reels, 1 save. Once the opening holds, the send line is the next thing to test.
 - Pictures: "7 gaps" (Dec 26) went out at 3:58 PM at the owner's request. Not read yet; leave it out when comparing hours.
 ## Rules until ten new-style posts are three days old
-- Don't change the hour (6 PM Central), the voice or the look. Keep the new opening on every reel: whole claim in the first frame, name first, two hard cuts before second three.
+- Don't change the 6 PM hour of the daily post, the voice or the look. Extras (11:10 AM on Tue, Wed, Fri from Jan 1) are read as their own group. Keep the new opening on every reel: whole claim in the first frame, name first, two hard cuts before second three.
 - Judge a reel by the share who stay, then seconds watched, then sends. Views come last.
 - Goals: 50% past 3 seconds (Bolivia: 60%), 15 seconds watched (12.8), 5 sends per 1,000 reached (0 so far), 3 follows per 1,000 reached.

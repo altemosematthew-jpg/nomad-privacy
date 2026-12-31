@@ -1,6 +1,6 @@
 # The Gilded Ticker: the daily post, start to finish
 
-One post a day on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
+One post a day at 6 PM, plus an extra on Tue, Wed and Fri (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
 The scheduled task's prompt wins where it differs from this file. `MANUAL.md` has the full style guide; this file has what a run needs.
 
 **Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads, 4 looks at a picture sheet, 45 tool calls. Never post twice to catch up.
@@ -13,11 +13,16 @@ The scheduled task's prompt wins where it differs from this file. `MANUAL.md` ha
 | Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
 | No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The ones already scheduled for Dec 31 and Jan 2 still go out | `cards.py` |
 
-All of them go out at **6:00 PM Central**. If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
+All of them go out at **6:00 PM Central** (extras: 11:10 AM). If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
 **No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
 Big news jumps the queue: swap it with the day's post. On a slow day make a Plate. Weak news is worse than an old story.
 
-**Still one post a day.** On Dec 31, 2026 the owner asked whether 2 or 3 a day is better. Metricool allows it, but two a day on Dec 1-10 did not lift reach (map reels: median 115 views). Look again at the Sunday review on Jan 10, 2027, and only suggest a second post to him; never start one yourself.
+**Two posts on Tue, Wed and Fri (the owner asked for more posting on Dec 31, 2026).** Those days also get an **extra**: a Plate at **11:10 AM Central**. The evening task "Gilded Ticker extra reel" builds it the night before (Mon, Tue, Thu). It is a trial until the Sunday review on Jan 17, 2027.
+- An extra has `"extra": true` and `"time": "11:10 AM"` in the log. It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
+- Only the evening task builds extras. The afternoon run leaves them alone: never move, replace or make up for one. No extra that day is fine.
+- The extra never uses the spare, and never the same place, object or colours as the other post that day.
+- Extras stay out of the calendar sheet, which has one row a day.
+- On Jan 10 and Jan 17 compare extras with 6 PM Plates, views per reel with the weeks before, and followers. Tell the owner whether to keep them; the change is his to make.
 
 ## 2. Look first (2 minutes)
 ```
