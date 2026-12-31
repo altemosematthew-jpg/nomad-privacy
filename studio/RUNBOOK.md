@@ -8,14 +8,16 @@ The scheduled task's prompt wins where it differs from this file. `MANUAL.md` ha
 ## 1. What to make today (America/Chicago)
 | Day | Post | Series value |
 |---|---|---|
-| Mon, Sun | **Plate**: a true story about a place and its money. Never goes stale | `plate` |
+| Mon, Thu, Sat, Sun | **Plate**: a true story about a place and its money. Never goes stale. First choice: a country that lost, sold or never had something you can see on a map (a coast, an island, a border) | `plate` |
 | Tue, Wed, Fri | **Dispatch**: one real world event from the last 48 hours, on a map: two named powers, and what it does to money, food, fuel or a border | `dispatch` |
 | Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
-| Thu, Sat | **Pictures**: 6 to 9 slides, a list or a ranking people want to keep | `cards.py` |
+| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The ones already scheduled for Dec 31 and Jan 2 still go out | `cards.py` |
 
 All of them go out at **6:00 PM Central**. If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
 **No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
 Big news jumps the queue: swap it with the day's post. On a slow day make a Plate. Weak news is worse than an old story.
+
+**Still one post a day.** On Dec 31, 2026 the owner asked whether 2 or 3 a day is better. Metricool allows it, but two a day on Dec 1-10 did not lift reach (map reels: median 115 views). Look again at the Sunday review on Jan 10, 2027, and only suggest a second post to him; never start one yourself.
 
 ## 2. Look first (2 minutes)
 ```
@@ -25,7 +27,7 @@ Then read what is really scheduled and published (`getScheduledPosts` from three
 
 **What this run does, one build at most:**
 1. **Today has nothing scheduled or published.** If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
-2. **Today is covered.** Work ahead: make the next Plate or Pictures post in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. If its story is still moving in the news, put the files on the media branch and log it as `READY` with a `recheck` note instead, so it's scheduled on its own day. Never build a Dispatch or a Tape ahead of its day.
+2. **Today is covered.** Work ahead: make the next Plate in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. If its story is still moving in the news, put the files on the media branch and log it as `READY` with a `recheck` note instead, so it's scheduled on its own day. Never build a Dispatch or a Tape ahead of its day.
 3. **Everything evergreen in the coming seven days exists.** Update the log and stop. That is a good day.
 
 A post that failed: read the message and fix the cause once. "You have reached your Metricool account limit" means his paid plan has ended: see section 8.

@@ -1,5 +1,16 @@
 # What the numbers say so far (keep this under 40 lines)
-Updated Dec 27, 2026 (Sunday review).
+Updated Dec 31, 2026 (the owner asked what works and whether to post more).
+## Read Dec 31: the kind of story now looks like the difference
+| New-opening reel, all 6 PM | Views | Stayed past 3 s | Seconds |
+|---|---|---|---|
+| Plate, Ethiopia lost its coast (Dec 28) | 1,264, the page's best | 63% | 13.6 |
+| Plate, Bolivia lost its coast (Dec 25) | 869 | 60% | 12.7 |
+| Plate, Panama Canal auction (Dec 27) | 176 | 43% | 13.1 |
+| Dispatch, Cuba cuts ties (Dec 29) | 150 | 55% | 10.5 |
+| Dispatch, Finland and Putin (Dec 30, under a day old) | 156 | 64% | 10.0 |
+- Same hour and opening, so those don't explain the gap. A country that lost something on a map does; news held viewers but wasn't spread. Five reels: a lead, not proof.
+- Pictures: 18 feed posts, 7 to 22 views each ("7 gaps": 7). Thursday and Saturday are Plates from now on.
+- Two a day (Dec 1-10): map reels median 115, stock reels 6 to 85. More posts didn't help. Followers 9 to 8, no sends on any reel.
 ## Holds so far
 - **The share who stay past 3 seconds decides the reach.** Across 24 world stories it moves with views (r = 0.70).
 - **Named powers against each other win.** "Russia's oil hit from two sides" 909 views, 62% stayed, 12 seconds watched. Next: Trump, Xi and Putin 413, Canada and Europe on tariffs 399 (59% stayed), Russian missiles in Poland 393.
