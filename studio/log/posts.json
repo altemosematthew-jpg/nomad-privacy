@@ -200,7 +200,9 @@
   "seconds": 38.7,
   "plan": "stories/2026-12-30-dispatch.json",
   "opening": "new: whole claim in frame one, two cuts in 3 s",
-  "note": "Built on Dec 30 from three news agencies (AP, Reuters, AFP), then rechecked at 4:05 PM CT with one search and two more pages: nothing quoted was withdrawn and no second incident was reported. The apology is the Finnish president's account (Reuters, AFP); the Kremlin's own wording was in none of the reports, so the reel and the caption say 'Finland says'. Scheduled at 4:30 PM CT after the spare had moved to Jan 1; Metricool shows it at 6:00 PM with video and cover attached and the AI label on. Listener: in line 0 the name Putin was heard wrong on three takes ('prudent', 'who didn't', 'houan') and right in line 5. It is a name, it is on screen from the first frame and no PROBLEMS line was left, so it went out; listen to the first second if this reel does badly. Left out, one source each: the first shot Finland fired at a hostile target since the Second World War (AP), the first Russian cruise missile downed by a NATO country since 2022 (Reuters), the 450 kg warhead (AP). Research: 6 searches and 8 page reads, plus 6 pages that would not open (3 of them were links copied from another page, which the reader refuses without an approval). 45 tool calls. Leads for coming days, not confirmed: Taiwan answering Trump's remarks about China (Dec 29); Trump saying he would let the chip bill become law without signing it; Mongolia's new Buddhist leader and China (Dec 29)."
+  "note": "Built on Dec 30 from three news agencies (AP, Reuters, AFP), then rechecked at 4:05 PM CT with one search and two more pages: nothing quoted was withdrawn and no second incident was reported. The apology is the Finnish president's account (Reuters, AFP); the Kremlin's own wording was in none of the reports, so the reel and the caption say 'Finland says'. Scheduled at 4:30 PM CT after the spare had moved to Jan 1; Metricool shows it at 6:00 PM with video and cover attached and the AI label on. Listener: in line 0 the name Putin was heard wrong on three takes ('prudent', 'who didn't', 'houan') and right in line 5. It is a name, it is on screen from the first frame and no PROBLEMS line was left, so it went out; listen to the first second if this reel does badly. Left out, one source each: the first shot Finland fired at a hostile target since the Second World War (AP), the first Russian cruise missile downed by a NATO country since 2022 (Reuters), the 450 kg warhead (AP). Research: 6 searches and 8 page reads, plus 6 pages that would not open (3 of them were links copied from another page, which the reader refuses without an approval). 45 tool calls. Leads for coming days, not confirmed: Taiwan answering Trump's remarks about China (Dec 29); Trump saying he would let the chip bill become law without signing it; Mongolia's new Buddhist leader and China (Dec 29).",
+  "url": "https://www.instagram.com/reel/Dhl5gq_xWMz/",
+  "checked": "2026-12-31 3:45 PM CT: Metricool shows it published."
  },
  {
   "id": "2026-12-31-pictures",
@@ -222,7 +224,7 @@
   "post_id": 496704252,
   "status": "PENDING",
   "plan": "stories/2026-12-31-pictures.json",
-  "note": "Built ahead on Dec 24. Moved on Dec 31 from 6 PM that day to Sunday Jan 3, 11:10 AM, to give the best hour to a reel. It is an extra: Jan 3 still needs its own 6 PM Plate. Moved on Dec 31 from 6 PM that day to Sunday Jan 3, 11:10 AM, to give the best hour to a reel. It is an extra: Jan 3 still needs its own 6 PM Plate. Moved on Dec 31 from 6 PM that day to Sunday Jan 3, 11:10 AM, to give the best hour to a reel. It is an extra: Jan 3 still needs its own 6 PM Plate. Moved on Dec 31 from 6 PM that day to Sunday Jan 3, 11:10 AM, to give the best hour to a reel. It is an extra: Jan 3 still needs its own 6 PM Plate.",
+  "note": "Built ahead on Dec 24. Moved on Dec 31 from 6 PM that day to Sunday Jan 3, 11:10 AM, to give the best hour to a reel. It is an extra. Jan 3's own 6 PM Plate (2027-01-03-plate) was built and scheduled on Dec 31.",
   "extra": true
  },
  {
@@ -252,7 +254,8 @@
   "seconds": 33.7,
   "plan": "stories/spare-alaska.json",
   "opening": "new: whole claim in frame one, two cuts in 3 s",
-  "note": "Moved from Dec 30 to Jan 1, 2027 on Dec 30, 4:30 PM CT, before the Finland dispatch was scheduled. Metricool shows it at 6:00 PM on Jan 1 with video and cover attached and the AI label on. Jan 1 is a Dispatch day with no post of its own yet: move it again before scheduling that day's post."
+  "note": "Moved from Dec 30 to Jan 1, 2027 on Dec 30, 4:30 PM CT, before the Finland dispatch was scheduled. Metricool shows it at 6:00 PM on Jan 1 with video and cover attached and the AI label on. Jan 1 is a Dispatch day with no post of its own yet: move it again before scheduling that day's post.",
+  "checked": "2026-12-31 3:45 PM CT: still scheduled for Jan 1, 6:00 PM, the first coming day with no 6 PM post of its own. Not moved."
  },
  {
   "id": "2027-01-02-pictures",
@@ -279,7 +282,8 @@
   "uuid": "1635601694997630338",
   "status": "PENDING",
   "plan": "stories/2027-01-02-pictures.json",
-  "note": "Built ahead on Dec 27. A dated snapshot: China at the end of November, Russia at the end of September, the others latest reported. China's December figure comes out about Jan 7, after this goes out. The calendar's idea for this day was an oil barrel; oil was posted on Dec 24 and 26, so it went to gold."
+  "note": "Built ahead on Dec 27. A dated snapshot: China at the end of November, Russia at the end of September, the others latest reported. China's December figure comes out about Jan 7, after this goes out. The calendar's idea for this day was an oil barrel; oil was posted on Dec 24 and 26, so it went to gold.",
+  "checked": "2026-12-31 3:45 PM CT: still scheduled for Jan 2, 6:00 PM."
  },
  {
   "id": "2026-12-31-flight",
@@ -336,7 +340,8 @@
   "seconds": 40.0,
   "plan": "stories/2026-12-31-rent.json",
   "opening": "new: map, two cuts, NOT CASHED stamp",
-  "note": "Second Cuba reel in three days, a different angle from the Dec 29 dispatch. Reuters in 2007 wrote $4,085 a month; official sources say a year. The small listener misheard Guantanamo Bay; a stronger one heard every word."
+  "note": "Second Cuba reel in three days, a different angle from the Dec 29 dispatch. Reuters in 2007 wrote $4,085 a month; official sources say a year. The small listener misheard Guantanamo Bay; a stronger one heard every word.",
+  "checked": "2026-12-31 3:45 PM CT: scheduled for 6:00 PM today with video, cover and AI label. Not out yet when this run ended."
  },
  {
   "id": "2026-12-31-cosmonaut",
@@ -365,6 +370,39 @@
   "seconds": 34.4,
   "plan": "stories/2026-12-31-cosmonaut.json",
   "opening": "new: rocket, Mir, then the Soviet Union on a map, USSR: GONE stamp",
-  "note": "Third post of the day, at the owner's request. Sources differ on 311 or 312 days (NASA-based ones say 311). He was told to stay and agreed, so the script says Moscow tells him to stay. First version said Russia still rents his launchpad: wrong, the Gagarin pad was handed back to Kazakhstan in 2025, so it became the spaceport before it was posted."
+  "note": "Third post of the day, at the owner's request. Sources differ on 311 or 312 days (NASA-based ones say 311). He was told to stay and agreed, so the script says Moscow tells him to stay. First version said Russia still rents his launchpad: wrong, the Gagarin pad was handed back to Kazakhstan in 2025, so it became the spaceport before it was posted.",
+  "checked": "2026-12-31 3:45 PM CT: scheduled for 8:30 PM today (extra)."
+ },
+ {
+  "id": "2027-01-03-plate",
+  "date": "2027-01-03",
+  "time": "6:00 PM",
+  "series": "plate",
+  "title": "Manhattan for a nutmeg island",
+  "first_line": "The Dutch gave up Manhattan for a nutmeg island.",
+  "bg": "blue map, sea map, green, lilac, turq, violet map, turq and blue; cover turq",
+  "object": "gold coin; Netherlands cut-out on the cover",
+  "topic": "Run island, Banda Islands, nutmeg, Treaty of Breda 1667, Manhattan, the Dutch and England",
+  "sources": [
+   "NASA JPL Photojournal PIA22133 (Run Island, Indonesia)",
+   "NBC News",
+   "The New York Times Upfront, Dec 9, 2024",
+   "Historic UK, Oct 27, 2025",
+   "HowStuffWorks",
+   "Everything Everywhere",
+   "Wikipedia, Run (island)"
+  ],
+  "poster": "metricool",
+  "post_id": 496932492,
+  "uuid": "3973308627281593313",
+  "status": "PENDING",
+  "seconds": 35.0,
+  "plan": "stories/2027-01-03-plate.json",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/94ffc04841ac128178ceeb8d69283dc56edcccda/31/2027-01-03-plate.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/94ffc04841ac128178ceeb8d69283dc56edcccda/31/2027-01-03-plate-cover.jpg"
+  ],
+  "opening": "new: map, two cuts, FOR NUTMEG stamp; first sentence 2.7 s, movement 5.7 2.6 2.8",
+  "note": "Built ahead on Dec 31, 2026, 3:45 to 4:30 PM CT: today's 6 PM post and the spare were both in place. Closed history, so it was scheduled at once; read back: Jan 3, 6:00 PM, video and cover attached, AI label on. NO REAL PHOTOS: this run had no browser, the shell can't reach Wikimedia or NASA (the proxy answers 403) and the page reader's picture downloads wait for an approval nobody gives. Maps and objects only, like the Dec 25 to 28 Plates. Free NASA pictures found for a later run that can download them: Run from space (PIA22133, ASTER, Jan 5 2016) and Manhattan from the space station (ISS039-E-18538, May 5 2014). The swap is the popular telling; the treaty let each side keep what it held, and the reel and caption say so. The listener missed a word in 'made it official', so the line became 'signed a treaty'; after that every line was heard as written. New objects: coin-gold (the coin, tinted) and netherlands. A route that runs west prints its tape text upside down, so this one is a thin line (w 16). The dark frame at 21.2 s on the check sheet is the cut into the world map: one tenth of a second, measured. Left out, one source each: the 6,000 percent markup, lights only at night, the street named Jalan Manhattan, the day July 31, Ceylon and Singapore. Research: 3 searches and 9 page reads."
  }
 ]

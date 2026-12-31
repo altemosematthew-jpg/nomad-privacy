@@ -1,0 +1,502 @@
+{
+ "id": "2027-01-03-plate",
+ "series": "plate",
+ "tape": "MANHATTAN FOR RUN   TREATY OF BREDA, 1667   RUN: ABOUT 2 MILES LONG   NUTMEG: WORTH ITS WEIGHT IN GOLD",
+ "sounds": {},
+ "scenes": [
+  {
+   "say": [
+    "The Dutch gave up *Manhattan* for a **nutmeg** island."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "fine": true,
+   "view": [
+    [
+     -77.0,
+     39.2,
+     30
+    ],
+    [
+     -74.6,
+     40.4,
+     95
+    ]
+   ],
+   "close_view": [
+    -73.9,
+    40.66,
+    340
+   ],
+   "far": 0.4,
+   "cuts": [
+    "manhattan",
+    "nutmeg"
+   ],
+   "fill": [
+    "United States of America"
+   ],
+   "head": [
+    "THE DUTCH GAVE UP",
+    "MANHATTAN*",
+    "FOR A NUTMEG ISLAND*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "manhattan"
+    },
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "name": "Manhattan",
+     "say": 0,
+     "dy": 74,
+     "size": 42
+    }
+   ],
+   "stamps": [
+    {
+     "text": "FOR NUTMEG",
+     "say": "nutmeg",
+     "x": 540,
+     "y": 1160,
+     "size": 140
+    }
+   ],
+   "push": 1.75
+  },
+  {
+   "say": [
+    "*This* one. It's called **Run**. About two miles long.",
+    "Back then, nutmeg grew *only* on these few islands."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "fine": true,
+   "view": [
+    [
+     122.5,
+     -2.5,
+     24
+    ],
+    [
+     129.55,
+     -4.45,
+     400
+    ]
+   ],
+   "arrive": "miles",
+   "fill": [
+    "Indonesia"
+   ],
+   "heads": [
+    [
+     "THIS ONE",
+     "RUN*",
+     "ABOUT 2@two MILES LONG"
+    ],
+    [
+     "NUTMEG GREW",
+     "ONLY HERE@only*"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      129.68,
+      -4.55
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "run"
+    },
+    {
+     "at": [
+      129.68,
+      -4.55
+     ],
+     "name": "Run",
+     "say": "run",
+     "dy": -74,
+     "size": 44
+    }
+   ],
+   "strips": [
+    {
+     "text": "THE BANDA ISLANDS, INDONESIA",
+     "say": "few",
+     "y": 1215
+    }
+   ]
+  },
+  {
+   "say": [
+    "And it was worth its weight in **gold**."
+   ],
+   "kind": "hero",
+   "bg": "green",
+   "cut": "coin-gold",
+   "hit": "gold",
+   "head": [
+    "WORTH ITS WEIGHT",
+    "IN GOLD*"
+   ]
+  },
+  {
+   "say": [
+    "England had already grabbed Manhattan. *No* battle."
+   ],
+   "kind": "sign",
+   "bg": "lilac",
+   "title": "MANHATTAN",
+   "lines": [
+    {
+     "text": "NEW AMSTERDAM",
+     "say": "england",
+     "strike": "grabbed",
+     "size": 80
+    },
+    {
+     "text": "NEW YORK",
+     "say": "manhattan",
+     "hot": 1,
+     "size": 96
+    },
+    {
+     "text": "1664. NO BATTLE",
+     "say": "battle",
+     "size": 66
+    }
+   ],
+   "head": [
+    "ENGLAND HAD ALREADY",
+    "GRABBED MANHATTAN*"
+   ],
+   "y": 600,
+   "h": 640
+  },
+  {
+   "say": [
+    "So in sixteen sixty-seven, they signed a treaty. England kept **Manhattan**. The Dutch kept *Run*."
+   ],
+   "kind": "paper",
+   "bg": "turq",
+   "title": "TREATY OF BREDA, 1667",
+   "tool": "pen2",
+   "stamp": {
+    "text": "SIGNED",
+    "say": "signed",
+    "col": "green"
+   },
+   "heads": [
+    [
+     "1667@sixteen*",
+     "THEY SIGNED A TREATY"
+    ],
+    [
+     "ENGLAND KEPT",
+     "MANHATTAN*"
+    ],
+    [
+     "THE DUTCH",
+     "KEPT RUN*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "In the eighteen hundreds, Britain seized the islands… and shipped nutmeg trees to its *own* colonies."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     118,
+     -6,
+     12
+    ],
+    [
+     -34,
+     2,
+     12
+    ]
+   ],
+   "go": "shipped",
+   "arrive": "colonies",
+   "fill": [
+    "Indonesia"
+   ],
+   "heads": [
+    [
+     "EARLY_1800s@eighteen",
+     "BRITAIN SEIZED",
+     "THE ISLANDS*"
+    ],
+    [
+     "AND SHIPPED",
+     "NUTMEG TREES",
+     "TO ITS OWN COLONIES*"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      129.7,
+      -4.5
+     ],
+     "look": "burst",
+     "r": 46,
+     "say": "seized"
+    },
+    {
+     "at": [
+      129.7,
+      -4.5
+     ],
+     "name": "Banda Islands",
+     "say": 0,
+     "dy": 66,
+     "size": 36
+    },
+    {
+     "at": [
+      -61.68,
+      12.1
+     ],
+     "look": "burst",
+     "r": 46,
+     "say": "colonies"
+    },
+    {
+     "at": [
+      -61.68,
+      12.1
+     ],
+     "name": "Grenada",
+     "say": "colonies",
+     "dy": 66,
+     "size": 40
+    }
+   ],
+   "route": {
+    "pts": [
+     [
+      129.7,
+      -4.5
+     ],
+     [
+      115,
+      -11
+     ],
+     [
+      95,
+      -15
+     ],
+     [
+      70,
+      -24
+     ],
+     [
+      45,
+      -34
+     ],
+     [
+      20,
+      -38
+     ],
+     [
+      5,
+      -28
+     ],
+     [
+      -12,
+      -10
+     ],
+     [
+      -35,
+      4
+     ],
+     [
+      -61.7,
+      12.1
+     ]
+    ],
+    "say": "shipped",
+    "to": "colonies",
+    "ride": "ship",
+    "one": true,
+    "w": 16
+   }
+  },
+  {
+   "say": [
+    "Today, Run has about two thousand people. Manhattan has **Wall Street**."
+   ],
+   "kind": "split",
+   "panels": [
+    {
+     "head": [
+      "RUN",
+      "ABOUT 2,000@two PEOPLE"
+     ],
+     "bg": "turq"
+    },
+    {
+     "head": [
+      "MANHATTAN",
+      "HAS WALL STREET*"
+     ],
+     "bg": "blue",
+     "cut": "coin-gold",
+     "w": 340
+    }
+   ],
+   "credit": "Run: N.Y. Times Upfront, 2024. A 2022 estimate: 1,572"
+  },
+  {
+   "say": [
+    "Send this to someone who lives in New *York*."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "fine": true,
+   "view": [
+    [
+     -74.5,
+     40.45,
+     110
+    ],
+    [
+     -73.9,
+     40.68,
+     330
+    ]
+   ],
+   "fill": [
+    "United States of America"
+   ],
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO LIVES IN",
+    "NEW YORK*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "york"
+    },
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "name": "Manhattan",
+     "say": 0,
+     "dy": 74,
+     "size": 42
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 2,
+  "head": [
+   "GAVE UP MANHATTAN",
+   "FOR NUTMEG*"
+  ],
+  "set": {
+   "cut": "netherlands",
+   "w": 760,
+   "bg": "turq"
+  }
+ },
+ "post": {
+  "day": "2027-01-03",
+  "time": "6:00 PM",
+  "type": "REEL",
+  "caption": "In 1667, the Dutch gave up their claim to Manhattan and kept Run, a nutmeg island about two miles long in what is now Indonesia.\n\nRun is one of the Banda Islands, then the only place where nutmeg grew. By several accounts the spice was worth its weight in gold, or more. England had taken New Amsterdam, on Manhattan, in 1664 without a battle and renamed it New York. The Treaty of Breda in 1667 let each side keep what it held: England kept Manhattan, and the Dutch kept Run. It was a wider peace deal, not a sale of one island for another.\n\nIn the early 1800s, during the Napoleonic Wars, Britain seized the Banda Islands and took nutmeg trees to its own colonies, Grenada among them. Run has about 2,000 people today (1,572 by a 2022 estimate) and still grows nutmeg.\n\nSend this to someone who lives in New York.\n\nSources: NASA Jet Propulsion Laboratory (notes to its satellite image of Run), NBC News, The New York Times Upfront (Dec. 9, 2024), Historic UK, HowStuffWorks, Everything Everywhere, Wikipedia. The arrow on the world map is a sketch, not a ship's route. Maps: Natural Earth and NOAA relief. Narrated by an AI voice. Not financial advice.\n\n#manhattan #nutmeg #history #newyork #geopolitics",
+  "comment": "England took Manhattan in 1664, three years before the treaty. The Dutch gave the town up without a battle.",
+  "facts": [
+   {
+    "claim": "In 1667 the Dutch gave up their claim to Manhattan (New Amsterdam) and kept Run",
+    "sources": [
+     "HowStuffWorks: 'In exchange for official control of Run, the Dutch relinquished their claims to New Amsterdam'",
+     "NASA JPL Photojournal PIA22133: 'In 1667, the Dutch exchanged Run Island ... with the British for Manhattan'",
+     "NYT Upfront, Dec 9 2024",
+     "Wikipedia, Run (island)"
+    ]
+   },
+   {
+    "claim": "The Treaty of Breda kept the status quo: each side kept what it held; the deal was wider than two islands",
+    "sources": [
+     "Wikipedia, Run (island)",
+     "Historic UK",
+     "Everything Everywhere"
+    ]
+   },
+   {
+    "claim": "Run is about two miles long",
+    "sources": [
+     "NYT Upfront: 2 miles long and a half-mile wide",
+     "Historic UK: less than two miles long",
+     "Wikipedia: 3 km (1.9 mi) by 1 km"
+    ]
+   },
+   {
+    "claim": "Nutmeg then grew only in the Banda Islands",
+    "sources": [
+     "NBC News",
+     "NYT Upfront",
+     "Historic UK",
+     "Everything Everywhere"
+    ]
+   },
+   {
+    "claim": "Nutmeg was worth its weight in gold (or more)",
+    "sources": [
+     "NBC News: 'worth more by weight than gold'",
+     "Everything Everywhere: 'literally worth its weight in gold'"
+    ]
+   },
+   {
+    "claim": "England took New Amsterdam in 1664, without a battle, and it became New York",
+    "sources": [
+     "HowStuffWorks (1664)",
+     "Wikipedia (1664)",
+     "Historic UK: 'almost no resistance'",
+     "Everything Everywhere: surrendered 'without a battle'",
+     "NASA JPL (renamed New York)"
+    ]
+   },
+   {
+    "claim": "In the early 1800s (Napoleonic Wars) Britain seized the Banda Islands and took nutmeg trees to its own colonies, Grenada among them",
+    "sources": [
+     "Wikipedia: captured 1810, trees to Ceylon, Grenada, Singapore and other British colonies, 1817",
+     "Everything Everywhere: retook the islands in the Napoleonic Wars, nutmeg to colonies including Penang; Grenada 1843"
+    ]
+   },
+   {
+    "claim": "Run has about 2,000 people and still grows nutmeg",
+    "sources": [
+     "NYT Upfront, 2024: 'Its 2,000 people'; nutmeg and tuna are the main income",
+     "Wikipedia: 1,572 (mid 2022); nutmeg trees still growing"
+    ]
+   }
+  ],
+  "left_out": "One source only: the markup of nearly 6,000 percent (HowStuffWorks), electricity only at night and no cars (NYT Upfront), the street named Jalan Manhattan (NBC), the exact day July 31 (NBC), Ceylon and Singapore as places the trees went (Wikipedia), Manhattan's population.",
+  "recheck": "Closed history: nothing to recheck."
+ }
+}
