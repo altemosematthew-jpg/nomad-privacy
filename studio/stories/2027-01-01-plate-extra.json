@@ -1,0 +1,435 @@
+{
+ "id": "2027-01-01-plate-extra",
+ "series": "plate",
+ "tape": "NAURU, PACIFIC OCEAN   PHOSPHATE = FERTILIZER   INDEPENDENT 1968   MINES TAKEN OVER 1970   SAVINGS: OVER A$1 BILLION",
+ "spell": {
+  "Nauru": "Nah-oo-roo"
+ },
+ "sounds": {
+  "Nauru": "nɑːˈuːɹuː"
+ },
+ "scenes": [
+  {
+   "say": [
+    "*Nauru* got rich selling its own **island**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "fine": true,
+   "view": [
+    [
+     152,
+     -18,
+     17
+    ],
+    [
+     163,
+     -5,
+     34
+    ]
+   ],
+   "close_view": [
+    166.932,
+    -0.505,
+    5200
+   ],
+   "far": 0.4,
+   "cuts": [
+    1.1,
+    2.1
+   ],
+   "fill": [
+    [
+     "Nauru",
+     "gold"
+    ],
+    [
+     "Australia",
+     "mint"
+    ],
+    [
+     "New Zealand",
+     "mint"
+    ]
+   ],
+   "head": [
+    "NAURU GOT RICH",
+    "SELLING",
+    "ITS OWN ISLAND*"
+   ],
+   "marks": [
+    {
+     "at": [
+      166.932,
+      -0.522
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": 0.1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "SOLD",
+     "say": "island",
+     "x": 560,
+     "y": 1190,
+     "size": 190,
+     "col": "red"
+    }
+   ],
+   "push": 3.0
+  },
+  {
+   "say": [
+    "It's a speck in the Pacific. About a *third* the size of **Manhattan**."
+   ],
+   "kind": "hero",
+   "bg": "aqua",
+   "cut": "nauru",
+   "w": 620,
+   "hit": "manhattan",
+   "heads": [
+    [
+     "A SPECK IN",
+     "THE PACIFIC*"
+    ],
+    [
+     "A THIRD",
+     "THE SIZE OF",
+     "MANHATTAN*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "But the ground was full of *phosphate*. And farms in Australia and New Zealand wanted it for **fertilizer**."
+   ],
+   "kind": "map",
+   "style": "red",
+   "view": [
+    [
+     166.5,
+     -3,
+     26
+    ],
+    [
+     158,
+     -24,
+     17
+    ]
+   ],
+   "go": "farms",
+   "arrive": "zealand",
+   "fill": [
+    [
+     "Nauru",
+     "gold"
+    ]
+   ],
+   "then": {
+    "say": "australia",
+    "fill": [
+     [
+      "Nauru",
+      "gold"
+     ],
+     [
+      "Australia",
+      "mint"
+     ],
+     [
+      "New Zealand",
+      "mint"
+     ]
+    ]
+   },
+   "heads": [
+    [
+     "THE GROUND WAS",
+     "FULL OF PHOSPHATE*"
+    ],
+    [
+     "FARMS WANTED IT",
+     "FOR FERTILIZER*"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      166.932,
+      -0.522
+     ],
+     "look": "burst",
+     "r": 46,
+     "say": 0.2
+    },
+    {
+     "at": [
+      166.932,
+      -0.522
+     ],
+     "name": "Nauru",
+     "say": 0.2,
+     "dy": 68,
+     "size": 42
+    },
+    {
+     "at": [
+      146,
+      -26
+     ],
+     "name": "Australia",
+     "say": "australia",
+     "dy": 0,
+     "size": 42
+    },
+    {
+     "at": [
+      172,
+      -43.5
+     ],
+     "name": "New Zealand",
+     "say": "zealand",
+     "dy": 70,
+     "size": 36
+    }
+   ],
+   "route": {
+    "pts": [
+     [
+      166.932,
+      -0.522
+     ],
+     [
+      163,
+      -10
+     ],
+     [
+      158,
+      -20
+     ],
+     [
+      153.5,
+      -28
+     ]
+    ],
+    "say": "farms",
+    "to": "fertilizer",
+    "ride": "ship",
+    "one": true,
+    "w": 16
+   }
+  },
+  {
+   "say": [
+    "Nauru became independent in nineteen sixty-eight. Two years later, it took over the *mines*."
+   ],
+   "kind": "paper",
+   "bg": "mint",
+   "title": "THE MINES OF NAURU",
+   "sign": "1970",
+   "tool": "pen2",
+   "stamp": {
+    "text": "OURS NOW",
+    "say": "mines",
+    "col": "green"
+   },
+   "heads": [
+    [
+     "INDEPENDENT",
+     "1968@nineteen*"
+    ],
+    [
+     "TWO YEARS LATER",
+     "IT TOOK OVER",
+     "THE MINES*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "And for a while, only *one* country on earth was richer, per **person**."
+   ],
+   "kind": "sign",
+   "bg": "blush",
+   "title": "RICHEST PER PERSON",
+   "lines": [
+    {
+     "text": "1. SOMEBODY ELSE",
+     "say": "one",
+     "size": 70
+    },
+    {
+     "text": "2. NAURU",
+     "say": "richer",
+     "hot": 1,
+     "size": 110
+    },
+    {
+     "text": "MID-1970s",
+     "say": "person",
+     "size": 60
+    }
+   ],
+   "head": [
+    "ONLY ONE COUNTRY",
+    "WAS RICHER*"
+   ],
+   "y": 600,
+   "h": 640
+  },
+  {
+   "say": [
+    "It saved more than a **billion** dollars."
+   ],
+   "kind": "count",
+   "bg": "green",
+   "n": 10,
+   "unit": "note",
+   "key": "1 note = 100 million Australian dollars",
+   "from": "saved",
+   "to": "billion",
+   "head": [
+    "IT SAVED",
+    "MORE THAN",
+    "A$1_BILLION@billion*"
+   ]
+  },
+  {
+   "say": [
+    "Then the phosphate boom *ended*. And by two thousand four… most of that money was **gone**."
+   ],
+   "kind": "hero",
+   "bg": "night",
+   "cut": "nauru",
+   "w": 600,
+   "hit": "gone",
+   "heads": [
+    [
+     "THE PHOSPHATE",
+     "BOOM ENDED*"
+    ],
+    [
+     "BY 2004@two",
+     "MOST OF THAT MONEY",
+     "WAS GONE*"
+    ]
+   ],
+   "stamps": [
+    {
+     "text": "SPENT",
+     "say": "gone",
+     "x": 560,
+     "y": 1180,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who's broke two days after *payday*."
+   ],
+   "kind": "hero",
+   "bg": "red",
+   "cut": "coin",
+   "fly": {
+    "kind": "note",
+    "how": "burst",
+    "say": "broke"
+   },
+   "hit": "payday",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO'S BROKE AFTER",
+    "PAYDAY*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 1,
+  "head": [
+   "NAURU SOLD",
+   "ITS OWN ISLAND*"
+  ],
+  "set": {
+   "cut": "nauru",
+   "w": 760,
+   "bg": "red"
+  }
+ },
+ "post": {
+  "day": "2027-01-01",
+  "time": "11:10 AM",
+  "type": "REEL",
+  "caption": "Nauru, a tiny Pacific island country, got rich by digging up its own land and selling it as fertilizer.\n\nNauru is about a third the size of Manhattan, and its ground was full of phosphate. For decades Australia, Britain and New Zealand ran the mines, and their farmers got the phosphate cheaply. Nauru became independent in 1968. In 1970 it took over the mines, and by the mid-1970s its output per person was the second highest in the world.\n\nIt put the money in a trust worth more than A$1 billion, and bought aircraft and property overseas. By 2004 the phosphate boom was over and most of the trust was gone. Estimates of what was left run from A$30 million to A$300 million.\n\nSend this to someone who's broke two days after payday.\n\nSources: MIT Press Reader (Peter Dauvergne), RNZ, Wikipedia (Nauru Phosphate Royalties Trust). Dollar figures are Australian dollars. The ship's path and the island's outline are simplified. Maps: Natural Earth and NOAA relief. Narrated by an AI voice. Not financial advice.\n\n#nauru #pacificislands #history #geography #geopolitics",
+  "comment": "Nauru took Australia to the International Court of Justice over the mining damage, and Australia settled for A$107 million.",
+  "facts": [
+   {
+    "claim": "Nauru's wealth came from phosphate dug from the island and sold as fertilizer to farmers in Australia, New Zealand (and Britain)",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019)",
+     "RNZ, Nauru: a brief history"
+    ]
+   },
+   {
+    "claim": "About a third the size of Manhattan",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019): 'one-third the size of Manhattan'",
+     "RNZ, Nauru: a brief history: about 4 km by 5 km"
+    ]
+   },
+   {
+    "claim": "Independent 1968",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019)",
+     "RNZ, Nauru: a brief history"
+    ]
+   },
+   {
+    "claim": "Took over the mines in 1970",
+    "sources": [
+     "RNZ, Nauru: a brief history",
+     "Wikipedia, Nauru Phosphate Royalties Trust"
+    ]
+   },
+   {
+    "claim": "Second highest GDP per person in the world for a short time, mid-1970s",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019): 1975, second only to Saudi Arabia",
+     "RNZ, Nauru: a brief history"
+    ]
+   },
+   {
+    "claim": "Trust worth more than A$1 billion",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019): well over A$1 billion, 1975",
+     "Wikipedia, Nauru Phosphate Royalties Trust: A$1.3 billion, 1991"
+    ]
+   },
+   {
+    "claim": "Aircraft and overseas property",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019)",
+     "Wikipedia, Nauru Phosphate Royalties Trust"
+    ]
+   },
+   {
+    "claim": "Boom over and most of the trust gone by 2004",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019): A$30 million at most",
+     "Wikipedia, Nauru Phosphate Royalties Trust: A$300 million; mines closed 2003"
+    ]
+   },
+   {
+    "claim": "Settlement with Australia, A$107 million",
+    "sources": [
+     "MIT Press Reader (Peter Dauvergne, 2019): A$57m plus A$50m, 1994",
+     "RNZ, Nauru: a brief history: A$107m, 1993"
+    ]
+   }
+  ],
+  "left_out": "80 percent mined (not confirmed), the Lamborghini, the plane seized in 2005, the musical. Also one source only: a third strip-mined by 1968, mismanagement and corruption, Nauru House sold in 2004.",
+  "recheck": "Closed history: nothing to recheck."
+ }
+}

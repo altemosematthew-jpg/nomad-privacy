@@ -3,7 +3,7 @@ Starting points, not facts. Check every number in two sources before it goes in 
 ## Plates
 - ~~"The Dutch kept this island. England kept Manhattan." Run, Indonesia, nutmeg, Treaty of Breda 1667.~~ Scheduled for Jan 3, 2027.
 - ~~"America bought this for less than two cents an acre." Alaska, 1867, $7.2 million.~~ Built as the spare, Dec 26, 2026.
-- "This country dug up most of itself and sold it." Nauru and its phosphate.
+- ~~"This country dug up most of itself and sold it." Nauru and its phosphate.~~ Extra for Jan 1, 2027.
 - "Five foreign armies have bases in this one small country." Djibouti: who they are, what they pay.
 - "One small country owns part of seven thousand companies." Norway's oil fund. Use the fund's own latest number.
 - "Most of the world's cobalt comes from one country." Dem. Rep. Congo, and who refines it. USGS.
@@ -19,7 +19,7 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - "One stuck ship blocked a tenth of the world's trade." Suez, March 2021.
 - "This country is completely inside another country." Lesotho, which sells its neighbor water.
 - "Haiti had to pay France for its own freedom." 1804, 150 million francs in 1825, cut to 90 million later, loans paid off in 1947. January 1 is its independence day.
-- "Jordan traded desert for a coastline." The 1965 swap with Saudi Arabia, and Aqaba.
+- "Jordan traded desert for a coastline." The 1965 swap with Saudi Arabia, and Aqaba. On hold: Iran fired missiles toward Aqaba in July 2026, so wait until it has been calm for a while.
 - "Moldova misses the sea by a hair." Its few hundred meters of Danube at Giurgiulesti.
 - "Russia rents a spaceport from the neighbor." Baikonur, $115 million a year since 1994, to 2050. Touched in the Dec 31 cosmonaut reel, so not before March 2027.
 - "America gave this canal back at noon on New Year's Eve." Panama, December 31, 1999.

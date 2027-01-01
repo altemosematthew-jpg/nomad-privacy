@@ -136,7 +136,7 @@ def burst(c,x,y,q,r=70,col=VERM,ring=CREAM):
     if q<0: return
     k=back(min(1,q/.2),2.6); 
     if q<1.1: z=out(min(1,q/1.1)); c.new_path(); c.arc(x,y,r*(.6+2.0*z),0,7); c.set_line_width(7*(1-z)+1); c.set_source_rgba(*ring,.9*(1-z)); c.stroke()
-    n=11; c.save(); c.translate(x,y); c.rotate(.2+.15*math.sin(q*3)); c.scale(k,k); 
+    n=11; c.save(); c.translate(x,y); c.rotate(.2+.15*math.sin(q*3)); c.scale(max(k,1e-3),max(k,1e-3)); 
     for g,cc in ((1.22,ring),(1.,col)):
         c.new_path()
         for i in range(2*n): rr=r*g*((1. if i%4==0 else .84) if i%2==0 else .54); an=math.pi*i/n; (c.move_to if i==0 else c.line_to)(rr*math.cos(an),rr*math.sin(an))

@@ -404,5 +404,34 @@
   ],
   "opening": "new: map, two cuts, FOR NUTMEG stamp; first sentence 2.7 s, movement 5.7 2.6 2.8",
   "note": "Built ahead on Dec 31, 2026, 3:45 to 4:30 PM CT: today's 6 PM post and the spare were both in place. Closed history, so it was scheduled at once; read back: Jan 3, 6:00 PM, video and cover attached, AI label on. NO REAL PHOTOS: this run had no browser, the shell can't reach Wikimedia or NASA (the proxy answers 403) and the page reader's picture downloads wait for an approval nobody gives. Maps and objects only, like the Dec 25 to 28 Plates. Free NASA pictures found for a later run that can download them: Run from space (PIA22133, ASTER, Jan 5 2016) and Manhattan from the space station (ISS039-E-18538, May 5 2014). The swap is the popular telling; the treaty let each side keep what it held, and the reel and caption say so. The listener missed a word in 'made it official', so the line became 'signed a treaty'; after that every line was heard as written. New objects: coin-gold (the coin, tinted) and netherlands. A route that runs west prints its tape text upside down, so this one is a thin line (w 16). The dark frame at 21.2 s on the check sheet is the cut into the world map: one tenth of a second, measured. Left out, one source each: the 6,000 percent markup, lights only at night, the street named Jalan Manhattan, the day July 31, Ceylon and Singapore. Research: 3 searches and 9 page reads."
+ },
+ {
+  "id": "2027-01-01-plate-extra",
+  "date": "2027-01-01",
+  "time": "11:10 AM",
+  "extra": true,
+  "series": "plate",
+  "title": "Nauru sold its own island",
+  "first_line": "Nauru got rich selling its own island.",
+  "bg": "sea map, aqua, red map, mint, blush, green, night, red; cover red",
+  "object": "gold Nauru cut-out",
+  "topic": "Nauru, phosphate, fertilizer, sovereign trust, Australia, New Zealand",
+  "sources": [
+   "MIT Press Reader (Peter Dauvergne)",
+   "RNZ, Nauru: a brief history",
+   "Wikipedia, Nauru Phosphate Royalties Trust"
+  ],
+  "poster": "metricool",
+  "post_id": 497150682,
+  "uuid": "7639109235843288570",
+  "status": "PENDING",
+  "seconds": 34.4,
+  "plan": "stories/2027-01-01-plate-extra.json",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/c18509ef9fe2b51d4d04b33e5cdb563a54347c0e/31/2027-01-01-plate-extra.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/c18509ef9fe2b51d4d04b33e5cdb563a54347c0e/31/2027-01-01-plate-extra-cover.jpg"
+  ],
+  "opening": "new: map, three cuts, SOLD stamp; first sentence 2.6 s, movement 3.6 1.9 3.2",
+  "note": "Read back: Jan 1, 11:10 AM, video and cover attached, AI label on. No real photos: no browser in this run. Jordan's land swap was dropped: Iran fired missiles toward Aqaba in July 2026. Sources disagree on the trust in 2004 (A$30 million or A$300 million), so the reel says 'most'. Nauru needs \"spell\" Nah-oo-roo or he says 'narrow'. pop.py: burst no longer crashes when a frame lands exactly on its start."
  }
 ]
