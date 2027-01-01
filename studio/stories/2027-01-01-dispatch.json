@@ -1,0 +1,701 @@
+{
+ "id": "2027-01-01-dispatch",
+ "series": "dispatch",
+ "tape": "EUROPE   RUSSIAN LNG BANNED JAN 1, 2027   45% OF GAS IMPORTS IN 2021   13% IN 2026   ▼",
+ "spell": {
+  "Yamal": "Yah-mahl"
+ },
+ "sounds": {
+  "Yamal": "jɑmˈɑːl"
+ },
+ "scenes": [
+  {
+   "say": [
+    "Europe just **shut** its ports to Russian *gas*."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     30.0,
+     58.0,
+     10
+    ],
+    [
+     14.0,
+     54.0,
+     17
+    ]
+   ],
+   "close_view": [
+    4.0,
+    49.5,
+    40
+   ],
+   "cuts": [
+    1.25,
+    2.2
+   ],
+   "far": 0.3,
+   "fill": [
+    [
+     "France",
+     "gold"
+    ],
+    [
+     "Germany",
+     "gold"
+    ],
+    [
+     "Belgium",
+     "gold"
+    ],
+    [
+     "Netherlands",
+     "gold"
+    ],
+    [
+     "Spain",
+     "gold"
+    ],
+    [
+     "Portugal",
+     "gold"
+    ],
+    [
+     "Italy",
+     "gold"
+    ],
+    [
+     "Poland",
+     "gold"
+    ],
+    [
+     "Sweden",
+     "gold"
+    ],
+    [
+     "Finland",
+     "gold"
+    ],
+    [
+     "Denmark",
+     "gold"
+    ],
+    [
+     "Ireland",
+     "gold"
+    ],
+    [
+     "Austria",
+     "gold"
+    ],
+    [
+     "Czechia",
+     "gold"
+    ],
+    [
+     "Slovakia",
+     "gold"
+    ],
+    [
+     "Hungary",
+     "gold"
+    ],
+    [
+     "Romania",
+     "gold"
+    ],
+    [
+     "Bulgaria",
+     "gold"
+    ],
+    [
+     "Greece",
+     "gold"
+    ],
+    [
+     "Croatia",
+     "gold"
+    ],
+    [
+     "Slovenia",
+     "gold"
+    ],
+    [
+     "Estonia",
+     "gold"
+    ],
+    [
+     "Latvia",
+     "gold"
+    ],
+    [
+     "Lithuania",
+     "gold"
+    ],
+    [
+     "Luxembourg",
+     "gold"
+    ],
+    [
+     "Malta",
+     "gold"
+    ],
+    [
+     "Cyprus",
+     "gold"
+    ],
+    [
+     "Russia",
+     "rose"
+    ]
+   ],
+   "head": [
+    "EUROPE JUST SHUT",
+    "ITS PORTS*",
+    "TO RUSSIAN GAS*"
+   ],
+   "marks": [
+    {
+     "at": [
+      11.0,
+      50.3
+     ],
+     "name": "European Union",
+     "say": 0,
+     "dy": 80,
+     "size": 40
+    },
+    {
+     "at": [
+      34.5,
+      56.5
+     ],
+     "name": "Russia",
+     "say": 0.6,
+     "dy": 0,
+     "size": 44
+    }
+   ],
+   "gate": {
+    "at": [
+     1.8,
+     50.3
+    ],
+    "say": "ports",
+    "text": "PORTS SHUT"
+   }
+  },
+  {
+   "say": [
+    "Since New Year's *Day*, Russian gas tankers can't **unload** in the European Union."
+   ],
+   "kind": "days",
+   "bg": "aqua",
+   "pages": [
+    [
+     "December",
+     31,
+     "Thursday"
+    ],
+    [
+     "January",
+     1,
+     "Friday"
+    ]
+   ],
+   "flip": "day",
+   "head": [
+    "SINCE NEW YEAR'S DAY",
+    "RUSSIAN GAS TANKERS",
+    "CAN'T UNLOAD* IN THE EU@european"
+   ]
+  },
+  {
+   "say": [
+    "Yamal is Russia's *Arctic* gas plant.",
+    "About four fifths of its exports went to **Europe**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     64.0,
+     70.5,
+     22
+    ],
+    [
+     33.0,
+     62.0,
+     10.5
+    ]
+   ],
+   "go": "about",
+   "arrive": "europe",
+   "fill": [
+    [
+     "France",
+     "gold"
+    ],
+    [
+     "Germany",
+     "gold"
+    ],
+    [
+     "Belgium",
+     "gold"
+    ],
+    [
+     "Netherlands",
+     "gold"
+    ],
+    [
+     "Spain",
+     "gold"
+    ],
+    [
+     "Portugal",
+     "gold"
+    ],
+    [
+     "Italy",
+     "gold"
+    ],
+    [
+     "Poland",
+     "gold"
+    ],
+    [
+     "Sweden",
+     "gold"
+    ],
+    [
+     "Finland",
+     "gold"
+    ],
+    [
+     "Denmark",
+     "gold"
+    ],
+    [
+     "Ireland",
+     "gold"
+    ],
+    [
+     "Austria",
+     "gold"
+    ],
+    [
+     "Czechia",
+     "gold"
+    ],
+    [
+     "Slovakia",
+     "gold"
+    ],
+    [
+     "Hungary",
+     "gold"
+    ],
+    [
+     "Romania",
+     "gold"
+    ],
+    [
+     "Bulgaria",
+     "gold"
+    ],
+    [
+     "Greece",
+     "gold"
+    ],
+    [
+     "Croatia",
+     "gold"
+    ],
+    [
+     "Slovenia",
+     "gold"
+    ],
+    [
+     "Estonia",
+     "gold"
+    ],
+    [
+     "Latvia",
+     "gold"
+    ],
+    [
+     "Lithuania",
+     "gold"
+    ],
+    [
+     "Luxembourg",
+     "gold"
+    ],
+    [
+     "Malta",
+     "gold"
+    ],
+    [
+     "Cyprus",
+     "gold"
+    ],
+    [
+     "Russia",
+     "rose"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      72.1,
+      71.3
+     ],
+     [
+      73.0,
+      72.9
+     ],
+     [
+      72.5,
+      73.8
+     ],
+     [
+      68.0,
+      73.9
+     ],
+     [
+      61.0,
+      71.6
+     ],
+     [
+      58.3,
+      70.45
+     ],
+     [
+      48.0,
+      70.6
+     ],
+     [
+      36.0,
+      71.9
+     ],
+     [
+      24.0,
+      71.9
+     ],
+     [
+      13.0,
+      69.8
+     ],
+     [
+      5.0,
+      65.0
+     ],
+     [
+      2.5,
+      60.5
+     ],
+     [
+      3.0,
+      56.0
+     ],
+     [
+      2.9,
+      52.0
+     ]
+    ],
+    "say": "about",
+    "to": "europe",
+    "ride": "tanker",
+    "one": 1,
+    "rw": 300,
+    "w": 44,
+    "up": 60
+   },
+   "marks": [
+    {
+     "at": [
+      72.1,
+      71.3
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": 0.1
+    },
+    {
+     "at": [
+      72.1,
+      71.3
+     ],
+     "name": "Yamal LNG",
+     "say": 0.1,
+     "dy": -74,
+     "dx": -50,
+     "size": 44
+    }
+   ],
+   "heads": [
+    [
+     "YAMAL*",
+     "RUSSIA'S ARCTIC",
+     "GAS PLANT"
+    ],
+    [
+     "ABOUT 80%@four*",
+     "OF ITS EXPORTS",
+     "WENT TO EUROPE*"
+    ]
+   ],
+   "credit": "Jan-Nov 2026: Urgewald, CREA. The route is a sketch."
+  },
+  {
+   "say": [
+    "*France* took the **most**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     1.5,
+     45.3,
+     34
+    ],
+    [
+     0.5,
+     44.5,
+     38
+    ]
+   ],
+   "fill": [
+    [
+     "France",
+     "gold"
+    ],
+    [
+     "Belgium",
+     "rose"
+    ],
+    [
+     "Spain",
+     "rose"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      2.4,
+      46.8
+     ],
+     "name": "France",
+     "say": 0,
+     "dy": 0,
+     "size": 44
+    },
+    {
+     "at": [
+      4.6,
+      50.7
+     ],
+     "name": "Belgium",
+     "say": 0.7,
+     "dy": 0,
+     "size": 36
+    },
+    {
+     "at": [
+      -3.7,
+      39.3
+     ],
+     "name": "Spain",
+     "say": 0.9,
+     "dy": 0,
+     "size": 40
+    }
+   ],
+   "head": [
+    "FRANCE*",
+    "TOOK THE MOST*"
+   ],
+   "credit": "Russian LNG in 2026. Next: Belgium, Spain. S&P Global, Urgewald"
+  },
+  {
+   "say": [
+    "Before the war, Russia sold Europe almost **half** its imported gas.",
+    "Last year, *thirteen* percent."
+   ],
+   "kind": "count",
+   "bg": "red",
+   "n": 45,
+   "unit": "dot",
+   "from": "before",
+   "to": "half",
+   "leave": "last",
+   "stay": 13,
+   "key": "1 dot = 1% of the EU's gas imports",
+   "heads": [
+    [
+     "BEFORE THE WAR",
+     "45%@almost* OF@half EUROPE'S@half",
+     "IMPORTED GAS"
+    ],
+    [
+     "LAST YEAR",
+     "13%@thirteen*"
+    ]
+   ],
+   "credit": "2021 and Jan-Nov 2026: DW, Reuters, S&P Global"
+  },
+  {
+   "say": [
+    "Most of Europe's shipped gas now comes from **America**."
+   ],
+   "kind": "bars",
+   "bg": "blush",
+   "suf": "%",
+   "items": [
+    [
+     "Russia",
+     15,
+     "most"
+    ],
+    [
+     "United States",
+     63,
+     "comes"
+    ]
+   ],
+   "hot": 1,
+   "head": [
+    "MOST OF EUROPE'S",
+    "SHIPPED GAS NOW",
+    "COMES FROM AMERICA*"
+   ],
+   "credit": "Share of EU LNG imports, Jan-Nov 2026: DW",
+   "cut": "tanker",
+   "w": 470
+  },
+  {
+   "say": [
+    "…But Russian gas still comes by **pipe**.",
+    "That's legal until September *thirtieth*."
+   ],
+   "kind": "sign",
+   "bg": "night",
+   "title": "RUSSIAN GAS",
+   "h": 600,
+   "lines": [
+    {
+     "text": "BY SHIP",
+     "say": 0.05,
+     "size": 120,
+     "strike": "but"
+    },
+    {
+     "text": "BY PIPE",
+     "say": "pipe",
+     "size": 120,
+     "hot": 1
+    }
+   ],
+   "heads": [
+    [
+     "BUT RUSSIAN GAS",
+     "STILL COMES BY PIPE*"
+    ],
+    [
+     "LEGAL UNTIL",
+     "SEPTEMBER 30@thirtieth*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who complains about the heating **bill**."
+   ],
+   "kind": "hero",
+   "bg": "sea",
+   "cut": "tanker",
+   "w": 660,
+   "hit": "bill",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO COMPLAINS ABOUT",
+    "THE HEATING BILL*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 7,
+  "head": [
+   "EUROPE'S PORTS SHUT",
+   "TO RUSSIAN GAS*"
+  ],
+  "set": {
+   "cut": "tanker",
+   "w": 900,
+   "bg": "sea"
+  }
+ },
+ "post": {
+  "day": "2027-01-01",
+  "time": "18:00",
+  "type": "reel",
+  "ai_label": true,
+  "caption": "The European Union's ban on Russian liquefied natural gas (LNG) took full effect on January 1, 2027. Gas that arrives from Russia by ship can no longer be imported into any of the 27 member states.\n\nThe ban came in steps under a law approved on January 26, 2026: short-term contracts ended on April 25, 2026, and long-term contracts on New Year's Day. Russia was the EU's second-biggest LNG supplier, with about 15% of imports in the first 11 months of 2026, against 63% for the United States. About 80% of the exports of Yamal LNG, Russia's Arctic plant, went to the EU in that time. France took the most, ahead of Belgium and Spain.\n\nRussia supplied 45% of the EU's imported gas in 2021 and 13% in 2026. A Reuters calculation puts it at about 6% now, because gas that comes by pipeline under long-term contracts stays legal until September 30, 2027 (November 1 if storage is running low). Hungary and Slovakia voted against the law and are challenging it at the EU's Court of Justice.\n\nSend this to someone who complains about the heating bill.\n\nSources: Council of the EU and S&P Global (Jan. 26, 2026); LB.ua, citing DW; EU Perspectives; EU Insider; Clash Report (all Jan. 1, 2027), with figures from the European Commission, Reuters, Urgewald, Kpler and CREA. The ship's route and the places on the map are approximate. Maps: Natural Earth and NOAA relief. Narrated by an AI voice. Not financial advice.\n\n#lng #europe #russia #naturalgas #geopolitics",
+  "comment": "Russia's deputy prime minister says the gas will be sent to other markets instead.",
+  "facts": [
+   [
+    "The EU's ban on imports of Russian LNG took full effect on Jan 1, 2027, in all 27 member states (the last step: long-term contracts)",
+    "Council of the EU press release of Jan 26, 2026, read on the EU diplomatic service's site ('A full ban will take effect for LNG imports from the beginning of 2027'); LB.ua citing DW, Jan 1, 2027 ('A complete ban ... took effect on 1 January 2027'); EU Perspectives, EU Insider and Clash Report, all Jan 1, 2027"
+   ],
+   [
+    "The law, Regulation (EU) 2026/261, was approved on Jan 26, 2026; short-term LNG contracts ended on Apr 25, 2026",
+    "S&P Global, Jan 26, 2026; EU Perspectives; EU Insider; Clash Report"
+   ],
+   [
+    "Yamal LNG is Russia's Arctic plant, and about 80% of its exports went to the EU in Jan-Nov 2026",
+    "Urgewald's analysis of Kpler data (in Clash Report and EU Insider); CREA (in EU Perspectives: the EU took 'about 80 per cent of Yamal output')"
+   ],
+   [
+    "France took the most Russian LNG in 2026, ahead of Belgium and Spain",
+    "S&P Global's count in EU Insider (France 6.4 million tonnes, Belgium 3.7, Spain 3.5); Urgewald and Kpler in EU Perspectives and Clash Report (France 6.10 million tons from Yamal in Jan-Nov; Belgium, Spain and the Netherlands followed)"
+   ],
+   [
+    "Russia supplied 45% of the EU's gas imports in 2021 and 13% in the first 11 months of 2026",
+    "DW figures in LB.ua ('13 per cent ... down from 45 per cent in 2021'); S&P Global citing the European Commission (about 45% before the 2022 invasion); Reuters in EU Perspectives and Clash Report ('from 13% in 2026'); the Council release gives 13% for 2025"
+   ],
+   [
+    "A Reuters calculation puts Russia's share near 6% after the LNG ban (caption only, named as Reuters')",
+    "Reuters calculation in EU Perspectives and in Clash Report; it fits DW's volumes (16 bcm by pipeline and 17 bcm as LNG in Jan-Nov 2026)"
+   ],
+   [
+    "The United States supplied 63% of EU LNG imports in Jan-Nov 2026 and Russia 15%, the second-biggest supplier",
+    "DW figures in LB.ua; EU Perspectives; Clash Report (15%, second after the U.S.); EU Insider ('about 60%' from the U.S.); S&P Global for 2025: U.S. 56.6%, Russia 13.9% and second-largest"
+   ],
+   [
+    "Russian pipeline gas under long-term contracts stays legal until Sept 30, 2027, or Nov 1 if storage targets are at risk",
+    "S&P Global; LB.ua; EU Perspectives; EU Insider; Clash Report; the Council release says 'from autumn 2027'"
+   ],
+   [
+    "Hungary and Slovakia voted against the law and are challenging it at the EU Court of Justice",
+    "S&P Global (both voted against; Hungary said it would sue); EU Insider; EU Perspectives; Clash Report citing The Kyiv Independent"
+   ],
+   [
+    "Russia's deputy prime minister, Alexander Novak, said the gas would be sent to other markets (first comment)",
+    "EU Perspectives (statement of Dec 28, 2026); Clash Report; EU Insider"
+   ]
+  ],
+  "left_out": "One source each, or the sources disagree, so not in the post: the tanker Nikolay Zubov in the English Channel on Dec 31 as the likely last cargo (S&P Global via EU Insider); Novak's 'energy suicide' quote (EU Insider); euro totals (the Commission's about 7.5 billion euros for ten months in EU Perspectives; Urgewald's 10.3 billion for Yamal through November); the Dutch gas price below 64 euros (EU Insider); storage near 55% in late December; fines of at least 3.5% of turnover (Council release, EU Insider). The regulation lets the Commission suspend the ban for up to four weeks in a declared emergency (Council release); DW reports the Commission saying the LNG ban has no exceptions, because it is also in the 19th sanctions package.",
+  "recheck": "Posted the day the ban took effect. Nothing to recheck.",
+  "video": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/07fe76bbdc87ab5b998778f4d0f895c73179a0e4/01/2027-01-01-dispatch.mp4",
+  "cover": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/07fe76bbdc87ab5b998778f4d0f895c73179a0e4/01/2027-01-01-dispatch-cover.jpg",
+  "scheduled": {
+   "when": "2027-01-01, 4:10 PM CT",
+   "post_id": 498453550,
+   "uuid": "-5577844503491752822",
+   "for": "2027-01-01 18:00 America/Chicago"
+  }
+ }
+}
