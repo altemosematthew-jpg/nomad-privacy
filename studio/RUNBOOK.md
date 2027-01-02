@@ -1,6 +1,6 @@
 # The Gilded Ticker: the daily post, start to finish
 
-Two reels a day, at 10:00 AM and 6:00 PM Central (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
+Two reels a day, at 10:00 AM and 6:00 PM Central (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`) and, once it is connected there, on the page's own TikTok of the same name (section 8), made and scheduled without the owner.
 The scheduled task's prompt wins where it differs from this file. `MANUAL.md` has the full style guide; this file has what a run needs.
 
 **Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads (the news check is 2 or 3 of them), 4 looks at a picture sheet, 45 tool calls. Twice that on the rare day a new spare is built too. Never post twice to catch up.
@@ -134,7 +134,7 @@ Any scene can also take `stamps` [{text,say,until,x,y,size,col,rot}] (a rubber s
 **The mark:** the tape carries the page's name in every scene, by itself. Never put the logo on a reel: Instagram's help page says it shows fewer reels that contain logos. Picture posts end on the large logo, also by itself. Never redraw or recolour it; the files are in `assets/brand/`.
 **Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"); "Soviet Union" also works. Crimea is drawn as Ukraine, the border the UN General Assembly recognises. Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.
 
-Put the words of the post in the plan too: `post` {day, time, type, caption, comment, facts, recheck}. `facts` lists every claim with its source.
+Put the words of the post in the plan too: `post` {day, time, type, caption, tiktok, comment, facts, recheck}. `facts` lists every claim with its source.
 
 `cover`: {"scene": index of a hero or map scene, "head": [two short rows], "set": {"cut": ..., "bg": ...}}. Six words or fewer. Covers sit side by side on the page, so never use the same object or colour as the three posts before it. For a story about a place, the country cut-out is usually the best object. A real photo works too: `cover`: {"photo": {file,from,to}, "plane": {cut,w,x,y,rot}, "stamps": [...], "head": [two short rows]}.
 
@@ -169,7 +169,17 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 3. Read it back (`getScheduledPosts`): right time, media attached, label on.
 
 **There is no monthly limit.** He is on Metricool's Starter plan (seen on his Plans and billing page on Dec 24, 2026), and Starter posting is unlimited. Its next payment is January 22, 2027. If posts start failing with "You have reached your Metricool account limit", that plan has ended and the free one publishes only 20 posts a calendar month. Then send the owner the finished video and cover with SendUserFile and tell him the plan ended. Never buy, change or cancel a plan, never delete a post to free a slot, never work around a limit.
-**Instagram only.** The YouTube channel connected in Metricool is his personal one. Nothing from this page goes there.
+**Instagram and the page's own TikTok, nothing else.** The YouTube channel connected in Metricool is his personal one. Nothing from this page goes there.
+
+### TikTok (the owner's yes on Jan 1, 2027, to "the same two reels there every day")
+Every reel also goes to the page's own TikTok, **@thegildedticker**: the same video at the same hour. Pictures stay on Instagram.
+1. Is it connected, and is it the page's? `getBrandSettings`, `networksData`: a TikTok entry whose value has "gildedticker" in it, or equals the id checked and written here: **none yet**. No TikTok entry: Instagram only. Another name or an id that isn't written here: Instagram only, and tell the owner what it shows. Nothing from this page ever goes to a personal TikTok of his.
+2. First the Instagram post, scheduled and read back. Then a separate `createScheduledPost` for TikTok, never a second network on the same post: the same `media`, `videoThumbnailUrl` and `publicationDate`, `"providers":[{"network":"tiktok"}]`, no first comment, no `instagramData`, and `"tiktokData":{"privacyOption":"PUBLIC_TO_EVERYONE","disableComment":false,"disableDuet":false,"disableStitch":false,"commercialContentThirdParty":false,"commercialContentOwnBrand":false,"autoAddMusic":false,"isAigc":true}`. `isAigc` is TikTok's AI label: always on.
+3. TikTok has its own short caption, `post.tiktok` in the plan, because line breaks get lost there: the claim with its place names, two or three sentences with the key numbers and dates, a question, `Sources: ...`, photo and map credits, `Narrated by an AI voice. Not financial advice.`, and the same five hashtags (five is TikTok's limit too). 600 characters or so, no line breaks. `stories/2027-01-02-gas.json` has one.
+4. Read it back (time, video, label) and log it in the reel's own entry: `"tiktok": {"post_id": ..., "uuid": ..., "status": "PENDING"}`.
+5. A reel that is still to come and has no `tiktok` in the log gets its TikTok post from the next run that sees it. Never one that is already out on Instagram. The spare gets one only on the day it is used.
+6. Moving, redrafting or replacing a reel on Instagram means doing the same with its TikTok post.
+7. TikTok refuses: try once more, then leave it and say so. The Instagram post never waits for it. Error 40131 or "token expired" means the connection has run out: he renews it in Metricool.
 
 ## 9. Pictures from outside
 Only public domain, CC0 or CC BY (credit it). Good places: Wikimedia Commons, NASA, US Navy and other US government sites, the Library of Congress. Never politicians or recognizable people, logos, AI pictures that look like photos, or a rival's art.
@@ -194,7 +204,7 @@ update  payload {"kind":"applyEdits","base":<revision>,"edits":[{"kind":"writeCe
    Find a row by the date in column A (row 4 is December 25, one row a day). Write only what changed: B the real title ("Plate 3: 130 million people, no coast"), C the series (Plates, Dispatch, The Tape, Pictures), D "New opening" for a reel or "Pictures", E "Ready to post" once scheduled and "Posted" once it's live, I the length in seconds. Never touch O to Q, they are formulas. After row 41, add a row and copy O to Q down with `{"kind":"copyCells","sheet":"Calendar","range":"O41:Q41","toSheet":"Calendar","toTopLeft":"O42"}`.
 4. Notify the owner in one or two plain sentences: what goes out and when, or what went wrong and the one thing he can do.
 
-**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, series, hours, and posts with and without a `peg`. Each change has its own number: the map opening moves the share who stay past 3 seconds, the send strip moves sends, the follow strip moves follows, the news peg moves people reached. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
+**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves; once TikTok is connected also network tiktok, connector posts, kept apart from Instagram's numbers). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, series, hours, and posts with and without a `peg`. Each change has its own number: the map opening moves the share who stay past 3 seconds, the send strip moves sends, the follow strip moves follows, the news peg moves people reached. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
 **Then improve one thing for the coming week**, the one whose number is weakest, write it in `LEARNINGS.md` under "This week's change" with the number it should move, and keep everything else the same, so next Sunday can tell whether it worked. Put the week's result and that one change in the Sunday notification.
 **On the 1st:** tell the owner he can delete last month's media branch on GitHub (deleting isn't possible from here).
 
