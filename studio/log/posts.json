@@ -65,9 +65,10 @@
   "tiktok": {
    "post_id": 498922798,
    "uuid": "-6685104685406273081",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 12:15 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027); the caption gives its date and what has happened since"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027); the caption gives its date and what has happened since",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726090038882225421"
   }
  },
  {
@@ -99,9 +100,10 @@
   "tiktok": {
    "post_id": 498922805,
    "uuid": "6425872557243713758",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 12:45 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726097760193219853"
   }
  },
  {
@@ -139,9 +141,10 @@
   "tiktok": {
    "post_id": 498922816,
    "uuid": "3989059310282033805",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 1:15 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726105401434934542"
   }
  },
  {
@@ -176,9 +179,10 @@
   "tiktok": {
    "post_id": 498922837,
    "uuid": "-4482902060425853552",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 1:45 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726113189116529934"
   }
  },
  {
@@ -213,9 +217,10 @@
   "tiktok": {
    "post_id": 498922854,
    "uuid": "-4999769651233927372",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 2:15 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726120878265732366"
   }
  },
  {
@@ -249,9 +254,10 @@
   "tiktok": {
    "post_id": 498922872,
    "uuid": "-811826673424381760",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 2:45 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726128564487081246"
   }
  },
  {
@@ -281,8 +287,8 @@
  },
  {
   "id": "spare-alaska",
-  "date": "2027-01-03",
-  "time": "6:00 PM",
+  "date": "2027-01-02",
+  "time": "10:00 AM",
   "series": "plate",
   "title": "Under two cents an acre",
   "first_line": "Russia sold Alaska for less than two cents an acre.",
@@ -299,21 +305,31 @@
    "Wikipedia"
   ],
   "poster": "metricool",
-  "post_id": 498832755,
+  "post_id": 498959037,
   "uuid": "7663233242730809414",
   "status": "PENDING",
   "seconds": 33.7,
   "plan": "stories/spare-alaska.json",
   "opening": "new: whole claim in frame one, two cuts in 3 s",
-  "note": "THE SPARE: it holds Sunday January 3, 6:00 PM, so that day is never empty. The Sunday afternoon run makes a fresh post and moves this one on. Made on Dec 26 with the older voice. Earlier moves: Dec 30 to Jan 1, Jan 1 to Jan 4, then Jan 2. On Jan 1 the two strips were laid over the finished picture (src/addcall.py, sound untouched). The caption has no date in it that can go stale.",
-  "checked": "2027-01-01 9:47 PM CT: moved from Sat Jan 2, 6:00 PM to Sun Jan 3, 6:00 PM, because Saturday evening went to gas prices and Iran. Read back: video, cover, first comment and AI label in place.",
+  "note": "No longer the spare (there is none since Jan 2, 2027). It holds today's 10:00 AM slot in case the morning news run fails; that run moves it to Sunday, Jan 3, 12:00 noon, the day Alaska became a state in 1959. First made on Dec 26; the long version of Jan 2 was read again by the newer narrator.",
+  "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label).",
   "ask": "SEND TO SOMEONE WHO SOLD TOO EARLY",
   "more": "FOLLOW FOR TOMORROW’S MAP STORY",
   "peg": null,
   "media": [
    "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/0a3c0174f3010cc91ee2555533fdcf10e01a0078/01/2027-01-02-alaska.mp4"
   ],
-  "spare": true
+  "slot": "history",
+  "seconds_long": 66.9,
+  "plan_long": "stories/spare-alaska-tt.json",
+  "tiktok": {
+   "post_id": 498985318,
+   "uuid": "-3063029422835088372",
+   "status": "PENDING",
+   "time": "2027-01-02 10:00 AM",
+   "note": "long version, 66.9 s; moves with its Instagram post",
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/526f9e111c8af0a4c517a7e23770ae478452fc0d/02/spare-alaska-tt.mp4"
+  }
  },
  {
   "id": "2027-01-02-pictures",
@@ -375,9 +391,10 @@
   "tiktok": {
    "post_id": 498923242,
    "uuid": "-879900165091605623",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 3:15 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726136329595112734"
   }
  },
  {
@@ -412,9 +429,10 @@
   "tiktok": {
    "post_id": 498923252,
    "uuid": "2071992080352822931",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "time": "2027-01-02 3:45 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726143915857890574"
   }
  },
  {
@@ -448,17 +466,17 @@
   "checked": "2027-01-01 3:45 PM CT: Metricool shows it published.",
   "url": "https://www.instagram.com/reel/Dhou_McBhoZ/",
   "tiktok": {
-   "post_id": 498923260,
+   "post_id": 498944340,
    "uuid": "7684423639521447282",
    "status": "PENDING",
-   "time": "2027-01-02 4:15 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "time": "2027-01-03 12:30 AM",
+   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours"
   }
  },
  {
   "id": "2027-01-03-plate",
-  "date": "2027-01-05",
-  "time": "10:00 AM",
+  "date": "2027-01-02",
+  "time": "4:00 PM",
   "series": "plate",
   "title": "Manhattan for a nutmeg island",
   "first_line": "The Dutch gave up Manhattan for a nutmeg island.",
@@ -475,7 +493,7 @@
    "Wikipedia, Run (island)"
   ],
   "poster": "metricool",
-  "post_id": 498832773,
+  "post_id": 498959023,
   "uuid": "3973308627281593313",
   "status": "PENDING",
   "seconds": 35.0,
@@ -486,11 +504,21 @@
   ],
   "opening": "new: map, two cuts, FOR NUTMEG stamp; first sentence 2.7 s, movement 5.7 2.6 2.8",
   "note": "Built ahead on Dec 31, 2026, 3:45 to 4:30 PM CT: today's 6 PM post and the spare were both in place. Closed history, so it was scheduled at once; read back: Jan 3, 6:00 PM, video and cover attached, AI label on. NO REAL PHOTOS: this run had no browser, the shell can't reach Wikimedia or NASA (the proxy answers 403) and the page reader's picture downloads wait for an approval nobody gives. Maps and objects only, like the Dec 25 to 28 Plates. Free NASA pictures found for a later run that can download them: Run from space (PIA22133, ASTER, Jan 5 2016) and Manhattan from the space station (ISS039-E-18538, May 5 2014). The swap is the popular telling; the treaty let each side keep what it held, and the reel and caption say so. The listener missed a word in 'made it official', so the line became 'signed a treaty'; after that every line was heard as written. New objects: coin-gold (the coin, tinted) and netherlands. A route that runs west prints its tape text upside down, so this one is a thin line (w 16). The dark frame at 21.2 s on the check sheet is the cut into the world map: one tenth of a second, measured. Left out, one source each: the 6,000 percent markup, lights only at night, the street named Jalan Manhattan, the day July 31, Ceylon and Singapore. Research: 3 searches and 9 page reads. On Jan 1 the two strips were laid over the finished picture (src/addcall.py, sound untouched), and the caption got the send line second, a reason to follow and new tags.",
-  "checked": "2027-01-01 9:47 PM CT: moved from Sun Jan 3 to Tue Jan 5, 10:00 AM, to leave the weekend to the Iran news. Read back: video, cover, first comment and AI label in place.",
+  "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label). Moved from Jan 5, 10:00 AM.",
   "ask": "SEND TO SOMEONE IN NEW YORK",
   "more": "FOLLOW FOR TOMORROW’S MAP STORY",
   "peg": null,
-  "extra": true
+  "slot": "history",
+  "seconds_long": 65.0,
+  "plan_long": "stories/2027-01-03-plate-tt.json",
+  "tiktok": {
+   "post_id": 498982819,
+   "uuid": "-9136680763931472188",
+   "status": "PENDING",
+   "time": "2027-01-02 4:00 PM",
+   "note": "long version, 65.0 s",
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/bf1f43db9233c8253abad32a1ea05cfb47dead43/02/2027-01-03-plate-tt.mp4"
+  }
  },
  {
   "id": "2027-01-01-plate-extra",
@@ -523,11 +551,11 @@
   "url": "https://www.instagram.com/reel/DhqUB8Jpjv9/",
   "checked": "2027-01-01 3:45 PM CT: Metricool shows it published (11:10 AM extra).",
   "tiktok": {
-   "post_id": 498923278,
+   "post_id": 498944354,
    "uuid": "-3944714754655436056",
    "status": "PENDING",
-   "time": "2027-01-02 4:45 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "time": "2027-01-03 1:00 AM",
+   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours"
   }
  },
  {
@@ -579,11 +607,11 @@
    }
   ],
   "tiktok": {
-   "post_id": 498923288,
+   "post_id": 498944369,
    "uuid": "3000553113718965969",
    "status": "PENDING",
-   "time": "2027-01-02 5:15 AM",
-   "note": "older reel, put on TikTok in order overnight (the owner, Jan 1, 2027)"
+   "time": "2027-01-03 1:30 AM",
+   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours"
   }
  },
  {
@@ -659,8 +687,7 @@
  {
   "id": "2027-01-02-iran-oil",
   "date": "2027-01-02",
-  "time": "10:00 AM",
-  "extra": true,
+  "time": "12:00 PM",
   "series": "plate",
   "title": "One man got Iran's oil",
   "first_line": "One man got Iran's oil for twenty thousand pounds.",
@@ -689,7 +716,7 @@
   "ask": "SEND TO SOMEONE WHO FILLS UP AT BP",
   "more": "FOLLOW FOR THE NEXT MAP STORY",
   "poster": "metricool",
-  "post_id": 498832789,
+  "post_id": 498958986,
   "uuid": "7236814314238724658",
   "status": "PENDING",
   "seconds": 35.6,
@@ -700,14 +727,18 @@
   ],
   "opening": "new: map, Iran in gold, 1901 stamp, two cuts (1.13 and 2.13 s); first sentence 3.0 s, movement 3.3 1.6 2.6",
   "note": "First reel of the two-a-day plan (10:00 AM and 6:00 PM), made in the chat on Jan 1. Four new public domain photos: london-tower-bridge-1890s, iran-first-well (small file, used as a print), gusher-texas-1901 (labelled as Texas), hms-queen-elizabeth-1915. Another photo of the well carried a Getty mark and was left out.",
-  "checked": "2027-01-01 9:47 PM CT: Sat Jan 2, 10:00 AM, follow line now says 'Follow for the next one.' It is the fallback for the Saturday morning news reel: that run moves it to Sunday Jan 3, 10:00 AM when its own reel is ready.",
+  "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label).",
   "tiktok": {
-   "post_id": 498923298,
+   "post_id": 499491642,
    "uuid": "-6828192030428674846",
    "status": "PENDING",
-   "time": "2027-01-02 10:00 AM",
-   "note": "moves with its Instagram post"
-  }
+   "time": "2027-01-02 12:00 PM",
+   "note": "long version, 67.5 s",
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/d7dbf15ae4c2483aed72d1e4c48eaaf8ba862671/02/2027-01-02-iran-oil-tt.mp4"
+  },
+  "slot": "history",
+  "seconds_long": 67.5,
+  "plan_long": "stories/2027-01-02-iran-oil-tt.json"
  },
  {
   "id": "2027-01-02-gas",
@@ -735,7 +766,7 @@
   "ask": "SEND TO SOMEONE WITH A LONG COMMUTE",
   "more": "FOLLOW: THE ANSWER IS OUT MONDAY",
   "poster": "metricool",
-  "post_id": 498849248,
+  "post_id": 498959071,
   "uuid": "-2330821043589462404",
   "status": "PENDING",
   "seconds": 32.5,
@@ -746,12 +777,16 @@
   ],
   "opening": "new: map, two cuts, +9 cents and +$1.00 bursts; first sentence 2.9 s, movement 3.2 1.5 2.2",
   "note": "Made in the chat on Friday night, at the owner's request ('super relevant news for the time and day'). It asks a question that Monday's 10:00 AM reel answers, once oil has traded. New objects from public-domain pictures: dime, dollar. The listening check hears 'iron' for Iran: measured, the narrator says ih-RAHN, as in Friday's reel, and a respelling made it no clearer, so the recording stayed.",
-  "checked": "2027-01-01 10:07 PM CT: scheduled for Sat Jan 2, 6:00 PM and read back: video, cover, first comment, AI label on, five hashtags. Saturday afternoon's run rechecks the facts (post.recheck in the plan).",
+  "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label). The afternoon run rechecks it before 5:30 PM.",
   "tiktok": {
    "post_id": 498875274,
    "uuid": "-5020395575525293376",
    "status": "PENDING",
-   "time": "2027-01-02 6:00 PM"
-  }
+   "time": "2027-01-02 6:00 PM",
+   "note": "long version, 62.5 s"
+  },
+  "slot": "news",
+  "seconds_long": 62.5,
+  "plan_long": "stories/2027-01-02-gas-tt.json"
  }
 ]
