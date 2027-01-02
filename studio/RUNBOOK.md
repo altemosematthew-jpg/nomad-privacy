@@ -67,11 +67,12 @@ Marks for the narrator: `*word*` lifts, `**word**` lifts more, `~word~` slows, `
 
 ### The first three seconds
 They decide how far a reel goes. "331 to nothing" opened with a number over one picture and kept 24% of its viewers past 3 seconds. The best reel this page ever made named Russia at once, kept 62%, and got six times the usual views. So scene 1 always does this:
+- **It opens on a map, every time** (the owner's yes on Jan 1, 2027). Since Dec 25 the reels that opened on a country's shape kept 63, 60, 59 and 55% of their viewers past 3 seconds; the ones that opened on a photo or an object kept 45, 43 and 39%. So scene 1 is a `map`, or a `hero` whose object is a country cut-out (`src/country.py`). The country he names first fills a third of the frame by second one, in a colour that jumps off the land and sea around it. A place too small to see on a map opens on its own cut-out. Photos, ships, planes and coins start in scene 2.
 - **The whole claim is on screen in the first frame**, as three short rows, name first. The studio does it by itself with scene 1's `head`, and lights up each word when it's spoken. A word he never says is allowed there; it just doesn't light up.
-- **Two hard cuts before second three**: `"cuts": ["people","no"]` on scene 1 names the two words they fall on. Scene 1 is a `map`, `hero` or `photo`; the other kinds can't cut.
+- **Two hard cuts before second three**: `"cuts": ["people","no"]` on scene 1 names the two words they fall on. Scene 1 is a `map` or a country `hero` (see above).
 - A `map` flies in from far away, then cuts close and closer: `"close_view": [lon,lat,zoom]` is the last shot, `"far": 0.4` how far out it starts. The others punch in on `"focus": [x,y]` (in pixels), `"close": 1.45` says how close.
 - **Something happens on a word**: a burst, a stamp, a piece that tears off, a price that lands.
-- Scene 1 can also be a `wide`: three real photos, cut in on the words that name them, with a cut-out flying through all three (`stories/2026-12-31-flight.json`).
+- Not for now: a `wide` or `photo` opening (`stories/2026-12-31-flight.json`). It kept 39 and 45%.
 - The last shot of a `map` opening keeps zooming: `"push"` 1.26 by itself, 1.75 when the third second is too still. `python3 -I src/opening.py $S` measures the opening in 15 seconds, before anything is rendered.
 - Still longer than 3 seconds? Cut words: he can't be hurried much. Years are long to say ("twenty twenty-seven" is five beats), so put them on screen and say "New Year's Day".
 - `check` measures all of it and prints `opening: ...`. A line starting with PROBLEMS means the reel doesn't go out until it's fixed.
@@ -103,7 +104,7 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 | `week` | two calendars side by side, and the rows that don't match | `cols`, `rows` [["MON","TUE"],...], `off`, `hit` [[row,word],...], `lost` |
 
 Any scene can also take `stamps` [{text,say,until,x,y,size,col,rot}] (a rubber stamp that lands on its word), `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
-**Real photos in every reel** (the owner asked for them on Dec 31, 2026): three or more, full screen in `wide` scenes, each with a `note` that says what it is, the year if it's a file photo, and whose it is. `assets/photos/` keeps the ones used so far.
+**Real photos in every reel** (the owner asked for them on Dec 31, 2026): three or more, full screen in `wide` scenes, never in scene 1, each with a `note` that says what it is, the year if it's a file photo, and whose it is. `assets/photos/` keeps the ones used so far.
 **Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Any country can be one: `python3 -I src/country.py "Ethiopia"` cuts it out of the relief map (add a colour name for a flat version). Make others from public-domain photos with `src/cutout.py` (section 9).
 **The mark:** the tape carries the page's name in every scene, by itself. Never put the logo on a reel: Instagram's help page says it shows fewer reels that contain logos. Picture posts end on the large logo, also by itself. Never redraw or recolour it; the files are in `assets/brand/`.
 **Rules:** at least 4 kinds in a reel, no kind twice in a row unless the maps look different. End on a colour that flows into the first scene. Countries use the names in `assets/data/countries-50m.json` ("United States of America", "Dem. Rep. Congo"); "Soviet Union" also works. Crimea is drawn as Ukraine, the border the UN General Assembly recognises. Taiwan, Palestine, Kosovo and Somaliland are drawn as in Natural Earth; if a border is the story, say in the caption that it is disputed.

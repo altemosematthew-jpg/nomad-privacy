@@ -230,8 +230,7 @@
  },
  {
   "id": "spare-alaska",
-  "spare": true,
-  "date": "2027-01-04",
+  "date": "2027-01-02",
   "time": "6:00 PM",
   "series": "plate",
   "title": "Under two cents an acre",
@@ -249,19 +248,19 @@
    "Wikipedia"
   ],
   "poster": "metricool",
-  "post_id": 498452718,
+  "post_id": 498608128,
   "uuid": "7663233242730809414",
   "status": "PENDING",
   "seconds": 33.7,
   "plan": "stories/spare-alaska.json",
   "opening": "new: whole claim in frame one, two cuts in 3 s",
-  "note": "Moved from Jan 1 to Mon Jan 4, 2027 on Jan 1, 4:10 PM CT, after the Jan 1 dispatch was finished, checked and uploaded and before it was scheduled. The update gave it a new Metricool id (498452718); the uuid is the same. Earlier move: Dec 30 to Jan 1.",
-  "checked": "2027-01-01 4:11 PM CT: read back, scheduled for Mon Jan 4, 6:00 PM, the first coming day with no 6 PM post of its own. Video, cover, first comment and AI label in place."
+  "note": "NOT A SPARE ANY MORE: this is January 2's own 6:00 PM post, at the owner's request on Jan 1, 2027. Do not move it. Made on Dec 26 with the older voice. Earlier moves: Dec 30 to Jan 1, Jan 1 to Jan 4.",
+  "checked": "2027-01-01 6:10 PM CT: moved to Sat Jan 2, 6:00 PM, read back with video, cover, first comment and AI label in place. There is no spare now: the next run builds one."
  },
  {
   "id": "2027-01-02-pictures",
   "date": "2027-01-02",
-  "time": "6:00 PM",
+  "time": "11:10 AM",
   "series": "pictures",
   "title": "Less than a third",
   "first_line": "China has less than a third of America's gold",
@@ -279,12 +278,13 @@
    "WorldStats (IMF data ranked by the World Gold Council)"
   ],
   "poster": "metricool",
-  "post_id": 488892077,
+  "post_id": 498608108,
   "uuid": "1635601694997630338",
   "status": "PENDING",
   "plan": "stories/2027-01-02-pictures.json",
-  "note": "Built ahead on Dec 27. A dated snapshot: China at the end of November, Russia at the end of September, the others latest reported. China's December figure comes out about Jan 7, after this goes out. The calendar's idea for this day was an oil barrel; oil was posted on Dec 24 and 26, so it went to gold.",
-  "checked": "2027-01-01 4:11 PM CT: still scheduled for Jan 2, 6:00 PM."
+  "note": "Built ahead on Dec 27. A dated snapshot: China at the end of November, Russia at the end of September, the others latest reported. China's December figure comes out about Jan 7, after this goes out. The calendar's idea for this day was an oil barrel; oil was posted on Dec 24 and 26, so it went to gold. Moved on Jan 1 from 6:00 PM to 11:10 AM, at the owner's request, to give the best hour to the Alaska reel. It counts as an extra.",
+  "checked": "2027-01-01 6:10 PM CT: read back, scheduled for Jan 2, 11:10 AM.",
+  "extra": true
  },
  {
   "id": "2026-12-31-flight",
