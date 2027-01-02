@@ -20,7 +20,7 @@ Big news jumps the queue: when one story about a border, a port, a strait, oil, 
 **Two posts on Tue, Wed and Fri (the owner asked for more posting on Dec 31, 2026).** Those days also get an **extra**: a Plate at **11:10 AM Central**. The evening task "Gilded Ticker extra reel" builds it the night before (Mon, Tue, Thu). It is a trial until the Sunday review on Jan 17, 2027.
 - An extra has `"extra": true` and `"time": "11:10 AM"` in the log. It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
 - Only the evening task builds extras. The afternoon run leaves them alone: never move, replace or make up for one. No extra that day is fine.
-- The extra never uses the spare, and never the same place, object or colours as the other post that day.
+- The extra never uses the spare. It takes the second or third story of the day and leaves the first to the 6:00 PM post, which is made later and never repeats the extra's country, object or colours.
 - Extras stay out of the calendar sheet, which has one row a day.
 - On Jan 10 and Jan 17 compare extras with 6 PM Plates, views per reel with the weeks before, and followers. Tell the owner whether to keep them; the change is his to make.
 
