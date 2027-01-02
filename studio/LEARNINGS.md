@@ -8,7 +8,7 @@ Updated Jan 1, 2027. The owner asked for the best possible, research first, alwa
 | Bolivia lost its coast (Dec 25, Plate) | 869 | 60% | 12.7 |
 - They are the only reels with 60% past 3 seconds AND 12 seconds watched. It takes both: Finland kept 59%, but for under 10 seconds, and got 190 views. Next: Trump, Xi and Putin 413, Canada and Europe on tariffs 399 (59% stayed), missiles in Poland 393.
 - What they share: a country named in the first breath, a map in the first frame, something lost that you can see. Ethiopia was also in that month's news.
-- **Speed on the day's biggest story (first sign, Jan 1):** "America just struck Iran. Now watch this strait." went out about an hour after the first reports and had 1,100 views in two and a half hours. The reel on Europe and Russian gas, an hour before it, had 334 in under four. Neither is three days old: read them again on Jan 4.
+- **Speed on the day's biggest story (first sign, Jan 1):** "America just struck Iran. Now watch this strait." went out less than two hours after the first reports and had 1,100 views in two and a half hours. The reel on Europe and Russian gas, an hour before it, had 334 in under four. Neither is three days old: read them again on Jan 4.
 - **Openings on a map or a country's shape kept 55 to 63%. Openings on a photo or an object kept 39 to 45%** (three reels, 120 to 176 views). The Guantanamo rent reel opened on a map too but reached only 20 people: too few to read.
 - Stock-only reels: 15 of them, median 20 views, 20% stayed. Never again. World stories: median 140.
 - Picture posts: 18, with 7 to 22 views each. Only when the owner asks.
