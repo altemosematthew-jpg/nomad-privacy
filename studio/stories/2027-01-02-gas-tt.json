@@ -403,7 +403,7 @@
   },
   {
    "say": [
-    "Today? *Eighty* percent fewer ships than before the **war**."
+    "By Christmas, still *eighty* percent fewer ships than before the **war**."
    ],
    "kind": "count",
    "bg": "lilac",
@@ -415,7 +415,7 @@
    "to": 0.5,
    "key": "1 ship = 1 a day",
    "head": [
-    "TODAY: 80%@eighty*",
+    "BY CHRISTMAS: 80%@eighty*",
     "FEWER SHIPS THAN",
     "BEFORE THE WAR"
    ],
@@ -452,7 +452,8 @@
   },
   {
    "say": [
-    "Friday night, America hit Iran *again*."
+    "Friday night, America hit Iran *again*.",
+    "By morning, shipowners were *stopping* their **tankers**."
    ],
    "kind": "map",
    "style": "red",
@@ -473,11 +474,6 @@
      "Iran",
      "gold"
     ]
-   ],
-   "head": [
-    "FRIDAY NIGHT",
-    "AMERICA HIT",
-    "IRAN AGAIN*"
    ],
    "marks": [
     {
@@ -519,12 +515,35 @@
      "look": "burst",
      "r": 54,
      "say": "again"
+    },
+    {
+     "at": [
+      56.45,
+      26.6
+     ],
+     "name": "Strait of Hormuz",
+     "look": "burst",
+     "r": 54,
+     "say": "stopping"
     }
-   ]
+   ],
+   "heads": [
+    [
+     "FRIDAY NIGHT",
+     "AMERICA HIT",
+     "IRAN AGAIN*"
+    ],
+    [
+     "BY MORNING",
+     "SHIPOWNERS WERE",
+     "STOPPING* TANKERS@tankers"
+    ]
+   ],
+   "credit": "January 2, 2027: Bloomberg, Reuters"
   },
   {
    "say": [
-    "The day before, oil had already jumped *seven* percent… to ninety dollars a **barrel**."
+    "Even before the strikes, oil had jumped *seven* percent… to **ninety** dollars a barrel."
    ],
    "kind": "hero",
    "bg": "blush",
@@ -532,7 +551,7 @@
    "w": 430,
    "hit": "seven",
    "head": [
-    "THE DAY BEFORE",
+    "BEFORE THE STRIKES",
     "OIL JUMPED 7%@seven*",
     "TO $90@ninety* A BARREL"
    ],
@@ -548,7 +567,7 @@
   },
   {
    "say": [
-    "And about *half* of what you pay at the pump… is **oil**."
+    "And oil is about *half* of what you pay at the **pump**."
    ],
    "kind": "bars",
    "bg": "lilac",
@@ -556,28 +575,28 @@
     [
      "Crude oil",
      52,
-     "half"
+     "oil"
     ],
     [
      "Refining",
      25,
-     "what"
+     "half"
     ],
     [
      "Taxes",
      12,
-     "pay"
+     "what"
     ],
     [
      "Delivery and stations",
      11,
-     "pump"
+     "pay"
     ]
    ],
    "suf": "%",
    "head": [
-    "ABOUT HALF@half* OF",
-    "WHAT YOU PAY IS OIL@oil*"
+    "OIL@oil IS@is ABOUT HALF*",
+    "OF WHAT YOU PAY"
    ],
    "credit": "A gallon of regular, September 2026: EIA",
    "long": true
@@ -690,7 +709,7 @@
   "time": "6:00 PM",
   "type": "TikTok, more than a minute; the scenes without \"long\" make Instagram's cut",
   "title": "Iran and your gas: a dime or a dollar?",
-  "tiktok": "Will gas prices jump after the new U.S. strikes on Iran? June 2025: up 9 cents, and falling again four days later. March 2026: up a dollar in four weeks, after Iran shut the Strait of Hormuz. September averaged $4.36. By January 1, 2027, regular gas was back at $3.33. Crude oil is about half of what you pay at the pump, and Brent rose 7.1% to $90.33 on Thursday, the day before the strikes. Oil trades again Sunday at 6 PM Eastern. What's your guess: a dime or a dollar? Sources: AAA, U.S. Energy Information Administration, UKMTO, CBS News, PBS, NPR, Yahoo Finance. Photo: NASA, 2020. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #gasprices #iran #oilprices #straitofhormuz #worldnews",
+  "tiktok": "Will gas prices jump after the new U.S. strikes on Iran? June 2025: up 9 cents, and falling again four days later. March 2026: up a dollar in four weeks, after Iran shut the Strait of Hormuz. September averaged $4.36. By January 1, 2027, regular gas was back at $3.33. That night the U.S. and Israel struck again, and by Saturday morning shipowners were halting tankers in the strait. Crude oil is about half of what you pay at the pump, and Brent rose 7.1% to $90.33 on Thursday, the day before the strikes. Oil trades again Sunday at 6 PM Eastern. What's your guess: a dime or a dollar? Sources: AAA, U.S. Energy Information Administration, UKMTO, CBS News, PBS, NPR, Yahoo Finance, Reuters, Bloomberg. Photo: NASA, 2020. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #gasprices #iran #oilprices #straitofhormuz #worldnews",
   "facts": [
    "The short version's facts are in stories/2027-01-02-gas.json. Only in this long one:",
    "$3.20 on June 27, 2025, four days after $3.22: AAA; Fox",
@@ -701,6 +720,6 @@
    "Brent crude rose 7.1% to $90.33 on Thursday, December 31: sources in stories/2027-01-01-iran.json",
    "What a gallon of regular pays for, September 2026: crude oil 52%, refining 25%, taxes 12%, delivery and stations 11%: EIA, Gasoline and Diesel Fuel Update, via Mansfield Energy"
   ],
-  "recheck": "Before it goes out: is oil trading still closed until Sunday 6 PM Eastern; has the Strait of Hormuz opened, closed or been hit since Friday; have the strikes stopped; AAA's average today. Fix the caption if a number moved. If a spoken line is no longer true, don't let it go out."
+  "recheck": "Before it goes out: is oil trading still closed until Sunday 6 PM Eastern; are tankers still halted in the Strait of Hormuz (the reel says that shipowners were stopping them by Saturday morning); have the strikes stopped; AAA's average today. Fix the caption if a number moved. If a spoken line is no longer true, don't let it go out."
  }
 }

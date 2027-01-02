@@ -309,7 +309,7 @@
   },
   {
    "say": [
-    "Today? *Eighty* percent fewer ships than before the **war**."
+    "By Christmas, still *eighty* percent fewer ships than before the **war**."
    ],
    "kind": "count",
    "bg": "lilac",
@@ -321,7 +321,7 @@
    "to": 0.5,
    "key": "1 ship = 1 a day",
    "head": [
-    "TODAY: 80%@eighty*",
+    "BY CHRISTMAS: 80%@eighty*",
     "FEWER SHIPS THAN",
     "BEFORE THE WAR"
    ],
@@ -329,7 +329,8 @@
   },
   {
    "say": [
-    "Friday night, America hit Iran *again*."
+    "Friday night, America hit Iran *again*.",
+    "By morning, shipowners were *stopping* their **tankers**."
    ],
    "kind": "map",
    "style": "red",
@@ -350,11 +351,6 @@
      "Iran",
      "gold"
     ]
-   ],
-   "head": [
-    "FRIDAY NIGHT",
-    "AMERICA HIT",
-    "IRAN AGAIN*"
    ],
    "marks": [
     {
@@ -396,8 +392,31 @@
      "look": "burst",
      "r": 54,
      "say": "again"
+    },
+    {
+     "at": [
+      56.45,
+      26.6
+     ],
+     "name": "Strait of Hormuz",
+     "look": "burst",
+     "r": 54,
+     "say": "stopping"
     }
-   ]
+   ],
+   "heads": [
+    [
+     "FRIDAY NIGHT",
+     "AMERICA HIT",
+     "IRAN AGAIN*"
+    ],
+    [
+     "BY MORNING",
+     "SHIPOWNERS WERE",
+     "STOPPING* TANKERS@tankers"
+    ]
+   ],
+   "credit": "January 2, 2027: Bloomberg, Reuters"
   },
   {
    "say": [
@@ -474,17 +493,18 @@
   "day": "2027-01-02",
   "time": "6:00 PM",
   "type": "REEL",
-  "caption": "Will gas prices jump after the new U.S. strikes on Iran? In 2025 they moved 9 cents. In 2026, a dollar in four weeks.\n\nSend this to someone with a long commute.\n\nJune 2025: Israel and the U.S. struck Iran, and ships kept sailing through the Strait of Hormuz. The U.S. average for regular gas went from $3.13 on June 13 to $3.22 on June 23, and was back at $3.20 four days later.\n\nFebruary 28, 2026: the U.S. and Israel struck again, and Iran shut the strait. The average went from $2.98 on February 26 to $3.98 on March 26.\n\nHormuz is just over 20 miles wide at its narrowest point. Before the war, about a fifth of the world's oil passed through it. In the week of December 17 to 23 the UK's shipping monitor, UKMTO, confirmed at least 176 crossings, about 80% below normal. The U.S. military says more ships get through.\n\nOn Friday night, January 1, the U.S. and Israel struck Iran again. Regular gas averaged $3.33 that day. Oil trading opens Sunday at 6 PM Eastern, so nobody knows the answer yet. Refineries, taxes and the season move gas prices too.\n\nWhat do you think it will be this time, a dime or a dollar?\n\nTwo new map stories every day, 10 AM and 6 PM Central. Follow for the answer on Monday.\n\nSources: AAA, AAA Northeast, U.S. Energy Information Administration, UKMTO via Iran International and Straits.live, CBS News, PBS, Yahoo Finance, NPR. The photo of the strait is from 2020 (NASA). Maps: Natural Earth and NOAA relief. Narrated by an AI voice. Not financial advice.\n\n#gasprices #iran #oilprices #straitofhormuz #worldnews",
-  "tiktok": "Will gas prices jump after the new U.S. strikes on Iran? June 2025: up 9 cents. March 2026: up a dollar in four weeks, after Iran shut the Strait of Hormuz. Regular gas averaged $3.33 on January 1, 2027. Oil trades again Sunday, 6 PM Eastern. What's your guess: a dime or a dollar? Sources: AAA, U.S. Energy Information Administration, UKMTO, CBS News, PBS, NPR. Photo: NASA, 2020. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #gasprices #iran #oilprices #straitofhormuz #worldnews",
+  "caption": "Will gas prices jump after the new U.S. strikes on Iran? In 2025 they moved 9 cents. In 2026, a dollar in four weeks.\n\nSend this to someone with a long commute.\n\nJune 2025: Israel and the U.S. struck Iran, and ships kept sailing through the Strait of Hormuz. The U.S. average for regular gas went from $3.13 on June 13 to $3.22 on June 23, and was back at $3.20 four days later.\n\nFebruary 28, 2026: the U.S. and Israel struck again, and Iran shut the strait. The average went from $2.98 on February 26 to $3.98 on March 26.\n\nHormuz is just over 20 miles wide at its narrowest point. Before the war, about a fifth of the world's oil passed through it. In the week of December 17 to 23 the UK's shipping monitor, UKMTO, confirmed at least 176 crossings, about 80% below normal. The U.S. military says more ships get through.\n\nRegular gas averaged $3.33 on Friday, January 1. That night the U.S. and Israel struck Iran again. By Saturday morning the U.S. military had paused its security support for ships in the strait, shipowners were halting tankers, and Qatar's state energy company had ordered ships out of two ports. Oil trading opens Sunday at 6 PM Eastern, so nobody knows the answer yet. Refineries, taxes and the season move gas prices too.\n\nWhat do you think it will be this time, a dime or a dollar?\n\nFour new map stories every day. Follow for the answer on Monday.\n\nSources: AAA, AAA Northeast, U.S. Energy Information Administration, UKMTO via Iran International and Straits.live, CBS News, PBS, Yahoo Finance, NPR, Reuters, Bloomberg. The photo of the strait is from 2020 (NASA). Maps: Natural Earth and NOAA relief. Narrated by an AI voice. Not financial advice.\n\n#gasprices #iran #oilprices #straitofhormuz #worldnews",
+  "tiktok": "see stories/2027-01-02-gas-tt.json: TikTok gets the long version",
   "comment": "On a 15-gallon tank, that dollar was $15 more for every fill-up.",
-  "recheck": "Before it goes out: is oil trading still closed until Sunday 6 PM Eastern; has the Strait of Hormuz opened, closed or been hit since Friday; have the strikes stopped; AAA's average today. Fix the caption if a number moved. If a spoken line is no longer true, don't let it go out.",
+  "recheck": "Before it goes out: is oil trading still closed until Sunday 6 PM Eastern; are tankers still halted in the Strait of Hormuz (the reel says that shipowners were stopping them by Saturday morning); have the strikes stopped; AAA's average today. Fix the caption if a number moved. If a spoken line is no longer true, don't let it go out.",
   "facts": [
    "June 2025: $3.13 on Fri June 13 (AAA via KOMO), $3.22 on June 23 (AAA Northeast survey; E&E News citing AAA; AAA Oregon/Idaho June 24), $3.20 on June 27 (Fox, AAA). No supply was disrupted and the risk of a closure dropped (Lipow Oil Associates via Fox 5)",
    "2026: $2.98 on Feb 26 and Feb 28 to $3.98 on Mar 26 (AAA newsroom, 'National Gas Average Jumps One Dollar in One Month'; AAA Oregon; Inquirer: $3.84 on Mar 18; PBS/AP: $4.02 on Mar 31)",
    "Iran shut the strait after Feb 28, 2026: Wikipedia (2026 Strait of Hormuz crisis: tanker traffic near zero); CBS (shipments stalled); Straits.live (day 305 since Iran closed it)",
    "About a fifth of the world's oil before the war: EIA; CBS. Narrowest point 21 nautical miles (about 24 miles): EIA; Wikipedia (39 km)",
    "At least 176 crossings Dec 17 to 23, about 80% below pre-war, pre-war about 124 a day: UKMTO via Straits.live; the week before 174, 80% below: UKMTO via Iran International. The U.S. counted 209 that week; CENTCOM says it is open and counts more",
-   "U.S. and Israel struck Iran Friday Jan 1, 2027: NPR, PBS, CNN. Regular gas $3.33 on Jan 1, 2027: AAA; The Center Square. Oil futures reopen Sunday Jan 3, 6 PM Eastern: Yahoo Finance; The Company Chronicle"
+   "U.S. and Israel struck Iran Friday Jan 1, 2027: NPR, PBS, CNN. Regular gas $3.33 on Jan 1, 2027: AAA; The Center Square. Oil futures reopen Sunday Jan 3, 6 PM Eastern: Yahoo Finance; The Company Chronicle",
+   "By the morning of Saturday, January 2, 2027: the U.S. military had suspended its security support for ships in the Strait of Hormuz and shipowners were halting tankers: Bloomberg (also in The Japan Times); Reuters via U.S. News and Investing.com. QatarEnergy ordered all vessels out of Ras Laffan and Mesaieed: Reuters via U.S. News; Arab News"
   ]
  }
 }

@@ -305,19 +305,20 @@
    "Wikipedia"
   ],
   "poster": "metricool",
-  "post_id": 498959037,
+  "post_id": 499501000,
   "uuid": "7663233242730809414",
   "status": "PENDING",
-  "seconds": 33.7,
+  "seconds": 33.1,
   "plan": "stories/spare-alaska.json",
   "opening": "new: whole claim in frame one, two cuts in 3 s",
-  "note": "No longer the spare (there is none since Jan 2, 2027). It holds today's 10:00 AM slot in case the morning news run fails; that run moves it to Sunday, Jan 3, 12:00 noon, the day Alaska became a state in 1959. First made on Dec 26; the long version of Jan 2 was read again by the newer narrator.",
+  "note": "No longer the spare (there is none since Jan 2, 2027). It holds today's 10:00 AM slot in case the morning news run fails; that run moves it to Sunday, Jan 3, 12:00 noon, the day Alaska became a state in 1959. First made on Dec 26; both versions were read again by the newer narrator on Jan 2.",
   "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label).",
   "ask": "SEND TO SOMEONE WHO SOLD TOO EARLY",
   "more": "FOLLOW FOR TOMORROW’S MAP STORY",
   "peg": null,
   "media": [
-   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/0a3c0174f3010cc91ee2555533fdcf10e01a0078/01/2027-01-02-alaska.mp4"
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/076561d7c6af8de4c03da4e46ca90c288db57f1d/02/spare-alaska-tt-ig.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/076561d7c6af8de4c03da4e46ca90c288db57f1d/02/spare-alaska-tt-ig-cover.jpg"
   ],
   "slot": "history",
   "seconds_long": 66.9,
@@ -766,27 +767,27 @@
   "ask": "SEND TO SOMEONE WITH A LONG COMMUTE",
   "more": "FOLLOW: THE ANSWER IS OUT MONDAY",
   "poster": "metricool",
-  "post_id": 498959071,
+  "post_id": 499511929,
   "uuid": "-2330821043589462404",
   "status": "PENDING",
-  "seconds": 32.5,
+  "seconds": 35.6,
   "plan": "stories/2027-01-02-gas.json",
   "media": [
-   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/2f4db9b2673c8b5d4bb212e5de4e984deebd4540/01/2027-01-02-gas.mp4",
-   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/2f4db9b2673c8b5d4bb212e5de4e984deebd4540/01/2027-01-02-gas-cover.jpg"
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/4febbee544b0fb787308c5a54113f5c2c8233d0e/02/2027-01-02-gas-tt-ig.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/4febbee544b0fb787308c5a54113f5c2c8233d0e/02/2027-01-02-gas-tt-ig-cover.jpg"
   ],
   "opening": "new: map, two cuts, +9 cents and +$1.00 bursts; first sentence 2.9 s, movement 3.2 1.5 2.2",
   "note": "Made in the chat on Friday night, at the owner's request ('super relevant news for the time and day'). It asks a question that Monday's 10:00 AM reel answers, once oil has traded. New objects from public-domain pictures: dime, dollar. The listening check hears 'iron' for Iran: measured, the narrator says ih-RAHN, as in Friday's reel, and a respelling made it no clearer, so the recording stayed.",
-  "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label). The afternoon run rechecks it before 5:30 PM.",
+  "checked": "2027-01-02 8:03 AM CT: two lines changed this morning, because tankers stopped overnight: 'By Christmas, still eighty percent fewer ships' and 'By morning, shipowners were stopping their tankers' (Bloomberg, Reuters). New video and caption on Instagram, read back. The afternoon run rechecks it before 5:30 PM.",
   "tiktok": {
    "post_id": 498875274,
    "uuid": "-5020395575525293376",
    "status": "PENDING",
    "time": "2027-01-02 6:00 PM",
-   "note": "long version, 62.5 s"
+   "note": "long version, 66.3 s"
   },
   "slot": "news",
-  "seconds_long": 62.5,
+  "seconds_long": 66.3,
   "plan_long": "stories/2027-01-02-gas-tt.json"
  }
 ]
