@@ -324,12 +324,13 @@
   "seconds_long": 66.9,
   "plan_long": "stories/spare-alaska-tt.json",
   "tiktok": {
-   "post_id": 499583093,
+   "post_id": 499596724,
    "uuid": "-3063029422835088372",
    "status": "PENDING",
    "time": "2027-01-03 12:00 PM",
    "note": "long version, 66.9 s; moves with its Instagram post",
-   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/526f9e111c8af0a4c517a7e23770ae478452fc0d/02/spare-alaska-tt.mp4"
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/526f9e111c8af0a4c517a7e23770ae478452fc0d/02/spare-alaska-tt.mp4",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   },
   "moved": "Jan 2, 8:50 AM CT: from Saturday 10:00 AM to Sunday noon, both apps, when the morning news reel was ready"
  },
@@ -468,11 +469,12 @@
   "checked": "2027-01-01 3:45 PM CT: Metricool shows it published.",
   "url": "https://www.instagram.com/reel/Dhou_McBhoZ/",
   "tiktok": {
-   "post_id": 498944340,
+   "post_id": 499596436,
    "uuid": "7684423639521447282",
    "status": "PENDING",
    "time": "2027-01-03 12:30 AM",
-   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours"
+   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   }
  },
  {
@@ -514,12 +516,13 @@
   "seconds_long": 65.0,
   "plan_long": "stories/2027-01-03-plate-tt.json",
   "tiktok": {
-   "post_id": 499538505,
+   "post_id": 499596392,
    "uuid": "-9136680763931472188",
    "status": "PENDING",
    "time": "2027-01-02 4:00 PM",
    "note": "long version, 65.0 s; replaced at 8:20 AM: the gold strip no longer covers the headline",
-   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/c248519b46f6309a6cf82a7cc1220b4e8d8a4dba/02/2027-01-03-plate-tt.mp4"
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/c248519b46f6309a6cf82a7cc1220b4e8d8a4dba/02/2027-01-03-plate-tt.mp4",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   }
  },
  {
@@ -553,11 +556,12 @@
   "url": "https://www.instagram.com/reel/DhqUB8Jpjv9/",
   "checked": "2027-01-01 3:45 PM CT: Metricool shows it published (11:10 AM extra).",
   "tiktok": {
-   "post_id": 498944354,
+   "post_id": 499596467,
    "uuid": "-3944714754655436056",
    "status": "PENDING",
    "time": "2027-01-03 1:00 AM",
-   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours"
+   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   }
  },
  {
@@ -609,11 +613,12 @@
    }
   ],
   "tiktok": {
-   "post_id": 498944369,
+   "post_id": 499596492,
    "uuid": "3000553113718965969",
    "status": "PENDING",
    "time": "2027-01-03 1:30 AM",
-   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours"
+   "note": "older reel; moved from Jan 2 to leave room for the four new ones under TikTok's limit of about 15 posts in 24 hours",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   }
  },
  {
@@ -731,12 +736,13 @@
   "note": "First reel of the two-a-day plan (10:00 AM and 6:00 PM), made in the chat on Jan 1. Four new public domain photos: london-tower-bridge-1890s, iran-first-well (small file, used as a print), gusher-texas-1901 (labelled as Texas), hms-queen-elizabeth-1915. Another photo of the well carried a Getty mark and was left out.",
   "checked": "2027-01-02 8:00 AM CT: read back on both apps (time, video, cover, AI label).",
   "tiktok": {
-   "post_id": 499491642,
+   "post_id": 499596373,
    "uuid": "-6828192030428674846",
    "status": "PENDING",
    "time": "2027-01-02 12:00 PM",
    "note": "long version, 67.5 s",
-   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/d7dbf15ae4c2483aed72d1e4c48eaaf8ba862671/02/2027-01-02-iran-oil-tt.mp4"
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/d7dbf15ae4c2483aed72d1e4c48eaaf8ba862671/02/2027-01-02-iran-oil-tt.mp4",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   },
   "slot": "history",
   "seconds_long": 67.5,
@@ -781,12 +787,13 @@
   "note": "Made in the chat on Friday night, at the owner's request ('super relevant news for the time and day'). It asks a question that Monday's 10:00 AM reel answers, once oil has traded. New objects from public-domain pictures: dime, dollar. The listening check hears 'iron' for Iran: measured, the narrator says ih-RAHN, as in Friday's reel, and a respelling made it no clearer, so the recording stayed.",
   "checked": "2027-01-02 8:03 AM CT: two lines changed this morning, because tankers stopped overnight: 'By Christmas, still eighty percent fewer ships' and 'By morning, shipowners were stopping their tankers' (Bloomberg, Reuters). New video and caption on Instagram, read back. The afternoon run rechecks it before 5:30 PM.",
   "tiktok": {
-   "post_id": 499518145,
+   "post_id": 499596416,
    "uuid": "-5020395575525293376",
    "status": "PENDING",
    "time": "2027-01-02 6:00 PM",
    "note": "long version, 66.3 s",
-   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8e83c1076ec580099d9834bdbdfbad0f074f2109/02/2027-01-02-gas-tt.mp4"
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8e83c1076ec580099d9834bdbdfbad0f074f2109/02/2027-01-02-gas-tt.mp4",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   },
   "slot": "news",
   "seconds_long": 66.3,
@@ -840,12 +847,13 @@
   "checked": "2027-01-02 8:37 AM CT, ABC News live page",
   "note": "No new photos: no browser in this run. Pages that open for the news check: PBS (AP's live updates), ABC News live, ABC Australia, 24 News HD (AFP), The Economic Times live. CNN and The Hill refuse the reader. A name in 'spell' also needs its sounds in 'sounds' (Natanz stopped the recording). Notes fly in a 'price' scene even when it isn't about money.",
   "tiktok": {
-   "post_id": 499584237,
+   "post_id": 499594758,
    "uuid": "-4509277260866040324",
    "status": "PENDING",
    "time": "2027-01-02 10:00 AM",
    "note": "long version, 70.6 s",
-   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/486800e43436612410275c6f8ae36afaa1185d8c/02/2027-01-02-overnight.mp4"
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/486800e43436612410275c6f8ae36afaa1185d8c/02/2027-01-02-overnight.mp4",
+   "first_comment": "general hashtags, added Jan 2, 9:00 AM"
   }
  }
 ]
