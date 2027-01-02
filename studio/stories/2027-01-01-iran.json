@@ -1,0 +1,572 @@
+{
+ "id": "2027-01-01-iran",
+ "series": "dispatch",
+ "tape": "IRAN   U.S. AND ISRAEL STRIKE JAN 1, 2027   BRENT $90.33   +7.1% ON DEC 31   ▲",
+ "spell": {
+  "Tabriz": "Tabreez",
+  "Mashhad": "Mash-had",
+  "Hormuz": "Hor-mooz"
+ },
+ "ask": "SEND TO SOMEONE WITH AN EMPTY TANK",
+ "more": "FOLLOW FOR TOMORROW’S MAP STORY",
+ "scenes": [
+  {
+   "say": [
+    "America just **struck** Iran. Now watch this *strait*."
+   ],
+   "kind": "map",
+   "style": "red",
+   "view": [
+    [
+     49.0,
+     32.8,
+     22
+    ],
+    [
+     53.4,
+     31.4,
+     54
+    ]
+   ],
+   "close_view": [
+    56.4,
+    26.6,
+    125
+   ],
+   "cuts": [
+    "iran",
+    "strait"
+   ],
+   "far": 0.5,
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "AMERICA JUST",
+    "STRUCK IRAN*",
+    "WATCH THIS STRAIT*"
+   ],
+   "marks": [
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "look": "burst",
+     "r": 74,
+     "say": "iran"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "look": "burst",
+     "r": 60,
+     "say": 1.42
+    },
+    {
+     "at": [
+      59.61,
+      36.3
+     ],
+     "look": "burst",
+     "r": 60,
+     "say": 1.6
+    },
+    {
+     "at": [
+      51.67,
+      32.65
+     ],
+     "look": "burst",
+     "r": 60,
+     "say": 1.78
+    },
+    {
+     "at": [
+      56.4,
+      29.7
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    },
+    {
+     "at": [
+      56.5,
+      26.5
+     ],
+     "look": "burst",
+     "r": 70,
+     "say": "strait"
+    },
+    {
+     "at": [
+      56.5,
+      26.5
+     ],
+     "name": "Strait of Hormuz",
+     "say": "strait",
+     "dy": -92,
+     "size": 44
+    }
+   ],
+   "push": 1.5
+  },
+  {
+   "say": [
+    "On New Year's *night*, with missiles and **drones**. And *Israel* joined in."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "ON NEW YEAR'S NIGHT*",
+     "WITH MISSILES",
+     "AND DRONES*"
+    ],
+    [
+     "ISRAEL*",
+     "JOINED IN"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "tomahawk-2017.jpg",
+     "from": [
+      0.5,
+      0.52,
+      1.0
+     ],
+     "to": [
+      0.56,
+      0.62,
+      1.28
+     ],
+     "note": "A U.S. Navy missile launch. File photo, 2017: U.S. Navy"
+    },
+    {
+     "file": "f35.jpg",
+     "say": "israel",
+     "from": [
+      0.26,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.6,
+      0.5,
+      1.08
+     ],
+     "note": "An F-35, a jet Israel flies too. File photo: U.S. Air Force"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Blasts were reported from Tabriz to **Mashhad**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     49.0,
+     36.4,
+     58
+    ],
+    [
+     53.4,
+     34.6,
+     49
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "rose"
+    ]
+   ],
+   "head": [
+    "BLASTS REPORTED",
+    "FROM TABRIZ*",
+    "TO MASHHAD*"
+   ],
+   "marks": [
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "name": "Tehran",
+     "look": "burst",
+     "r": 54,
+     "say": "reported"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "name": "Tabriz",
+     "look": "burst",
+     "r": 54,
+     "say": "tabriz"
+    },
+    {
+     "at": [
+      51.67,
+      32.65
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "to"
+    },
+    {
+     "at": [
+      59.61,
+      36.3
+     ],
+     "name": "Mashhad",
+     "look": "burst",
+     "r": 54,
+     "say": "mashhad"
+    }
+   ],
+   "credit": "Reported by Iranian media, via NPR and Iran International"
+  },
+  {
+   "say": [
+    "Iran fired missiles back at **Israel**. American *bases* too, it says."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     44.5,
+     32.0,
+     42
+    ],
+    [
+     42.9,
+     31.2,
+     45
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ],
+    [
+     "Israel",
+     "rose"
+    ]
+   ],
+   "heads": [
+    [
+     "IRAN FIRED",
+     "MISSILES BACK",
+     "AT ISRAEL*"
+    ],
+    [
+     "AMERICAN BASES*",
+     "TOO, IT SAYS"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      50.9,
+      34.4
+     ],
+     [
+      46.5,
+      35.0
+     ],
+     [
+      41.5,
+      34.4
+     ],
+     [
+      37.6,
+      33.1
+     ],
+     [
+      35.0,
+      31.9
+     ]
+    ],
+    "say": "fired",
+    "to": "israel",
+    "w": 18
+   },
+   "marks": [
+    {
+     "at": [
+      50.6,
+      33.3
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    },
+    {
+     "at": [
+      34.95,
+      31.3
+     ],
+     "name": "Israel",
+     "say": "israel",
+     "dy": 96,
+     "size": 46
+    },
+    {
+     "at": [
+      48.4,
+      25.1
+     ],
+     "name": "U.S. bases in the Gulf",
+     "say": "bases",
+     "dy": 0,
+     "size": 40
+    }
+   ],
+   "credit": "Claims by Israel's and Iran's militaries. The path is a sketch."
+  },
+  {
+   "say": [
+    "Trump's *warning*? Hit the region's energy, and Iran's gets “simultaneously **obliterated**.”"
+   ],
+   "kind": "quote",
+   "bg": "blush",
+   "who": "Donald Trump, Truth Social, Jan 1",
+   "heads": [
+    [
+     "TRUMP'S WARNING?",
+     "HIT THE REGION'S",
+     "ENERGY"
+    ],
+    [
+     "AND IRAN'S GETS",
+     "“SIMULTANEOUSLY",
+     "OBLITERATED”"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "That energy leaves through *here*. The Strait of **Hormuz**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "THAT ENERGY",
+     "LEAVES THROUGH HERE*"
+    ],
+    [
+     "THE STRAIT",
+     "OF HORMUZ*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "hormuz-night.jpg",
+     "from": [
+      0.5,
+      0.45,
+      1.0
+     ],
+     "to": [
+      0.66,
+      0.34,
+      1.5
+     ],
+     "note": "The Gulf at night from the space station, 2016: NASA"
+    },
+    {
+     "file": "hormuz-space.jpg",
+     "say": "the",
+     "from": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.56,
+      0.3,
+      1.75
+     ],
+     "note": "The strait from space, 2020: NASA"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Before the war, a *fifth* of the world's **oil** passed here."
+   ],
+   "kind": "count",
+   "bg": "aqua",
+   "n": 100,
+   "unit": "drum",
+   "from": "before",
+   "to": "war",
+   "leave": "fifth",
+   "stay": 20,
+   "key": "1 barrel = 1% of the oil the world uses",
+   "heads": [
+    [
+     "BEFORE THE WAR"
+    ],
+    [
+     "A FIFTH* OF",
+     "THE WORLD'S OIL"
+    ]
+   ],
+   "credit": "2024: U.S. Energy Information Administration"
+  },
+  {
+   "say": [
+    "Oil jumped *seven* percent Thursday, to **ninety** dollars. *Before* the strikes."
+   ],
+   "kind": "price",
+   "bg": "red",
+   "points": [
+    [
+     "Dec 22",
+     91.34
+    ],
+    [
+     "Dec 30",
+     84.32
+    ],
+    [
+     "Dec 31",
+     90.33
+    ]
+   ],
+   "pre": "$",
+   "dec": 2,
+   "heads": [
+    [
+     "OIL JUMPED 7%@seven*",
+     "THURSDAY",
+     "TO $90@ninety*"
+    ],
+    [
+     "BEFORE*",
+     "THE STRIKES"
+    ]
+   ],
+   "from": "oil",
+   "to": "ninety",
+   "ride": "drum",
+   "w": 170,
+   "unit": "Brent crude, a barrel"
+  },
+  {
+   "say": [
+    "And oil markets are **closed** until Sunday *night*."
+   ],
+   "kind": "days",
+   "bg": "sea",
+   "pages": [
+    [
+     "January",
+     1,
+     "Friday"
+    ],
+    [
+     "January",
+     2,
+     "Saturday"
+    ],
+    [
+     "January",
+     3,
+     "Sunday"
+    ]
+   ],
+   "flip": "sunday",
+   "head": [
+    "OIL MARKETS",
+    "ARE CLOSED*",
+    "UNTIL SUNDAY NIGHT*"
+   ],
+   "stamps": [
+    {
+     "text": "CLOSED",
+     "say": "closed",
+     "until": "sunday",
+     "x": 540,
+     "y": 1330,
+     "size": 170,
+     "rot": -0.1
+    },
+    {
+     "text": "6 PM EASTERN",
+     "say": "night",
+     "x": 540,
+     "y": 1475,
+     "size": 112,
+     "col": "blue",
+     "rot": -0.06
+    }
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone with an *empty* **tank**."
+   ],
+   "kind": "hero",
+   "bg": "blush",
+   "cut": "drum",
+   "w": 430,
+   "hit": "tank",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WITH AN EMPTY TANK*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 9,
+  "head": [
+   "AMERICA STRUCK IRAN*",
+   "WATCH THIS STRAIT"
+  ],
+  "set": {
+   "cut": "iran",
+   "w": 820,
+   "bg": "night"
+  }
+ },
+ "post": {
+  "day": "2027-01-01",
+  "time": "as soon as it is ready",
+  "type": "REEL",
+  "caption": "The U.S. and Israel struck Iran on Friday night, January 1, 2027. Oil markets can't react until Sunday night, because they're closed.\n\nSend this to someone with an empty tank.\n\nPresident Trump announced the attack himself, and Israel said it joined in. Iranian media reported explosions in Tehran, Mashhad, Tabriz and other cities. Iran fired missiles at Israel, and its military says U.S. bases in the region are targets too. It restarts heavy fighting in a war that began on February 28, 2026.\n\nWhy this strait matters: the Gulf's oil leaves by ship through the Strait of Hormuz, between Iran and Oman. In 2024 that was about 20 million barrels a day, a fifth of all the oil the world uses. Trump warned that if Iran hits the region's energy, its own will be \"simultaneously obliterated.\"\n\nBrent crude closed at $90.33 a barrel on Thursday, up 7.1% in a day, on reports that new strikes were being weighed. That was before the attack. Regular gas averaged $3.33 a gallon in the U.S. on January 1, 50 cents more than a year ago. Oil futures trade again Sunday at 6 PM Eastern.\n\nThis story is still moving. Everything here was reported by 7 PM Central on Friday.\n\nA new map story every day at 6 PM Central. Follow for tomorrow's.\n\nSources: NPR, Reuters, The New Arab, Iran International, Middle East Forum, Yahoo Finance, IntelliNews, U.S. Energy Information Administration, AAA. Maps: Natural Earth and NOAA relief. The missile path is a sketch. Photos are file photos, not from this attack: U.S. Navy (2017), U.S. Air Force, NASA. Narrated by an AI voice. Not financial advice.\n\n#iran #straitofhormuz #oilprices #geopolitics #worldnews",
+  "comment": "Most of the crude that goes through Hormuz heads to Asia: 83% in 2023, led by China, India, Japan and South Korea. (U.S. Energy Information Administration)",
+  "facts": [
+   "U.S. and Israel struck Iran on Friday, Jan 1, 2027: NPR (Jan 1, updated 7:33 PM ET); Reuters via U.S. News (Jan 1, 6:31 PM ET); Washington Times",
+   "Trump announced it on Truth Social as a missile, aerial and drone attack: NPR; Reuters via U.S. News",
+   "Israel joined: NPR; VOA; Israel's military via Middle East Forum's brief",
+   "Blasts reported in Tehran, Mashhad, Tabriz, Isfahan: NPR (Tehran, Mashhad); Iran International live page (Tehran, Mashhad, Karaj, Tabriz); Middle East Forum's brief (12 cities)",
+   "Iran fired missiles at Israel: NPR; The New Arab; Iran International",
+   "Iran says U.S. bases are targets too: APA (Jan 2, Iran's Khatam al-Anbiya headquarters); UNN; Daily News Egypt citing Mehr",
+   "Trump's warning, simultaneously obliterated: Reuters via U.S. News; IntelliNews",
+   "Hormuz about a fifth of the world's oil, 20 million barrels a day in 2024: EIA; Fortune citing EIA",
+   "Brent $90.33 on Dec 31, up 7.1%: IntelliNews; Startup Fortune citing Reuters; Global Oil Shock (Dec 30 $84.32, Dec 22 $91.34, March contract)",
+   "Oil markets closed until Sunday 6 PM Eastern: Yahoo Finance; The Company Chronicle; El Fondo",
+   "U.S. gas $3.33 on Jan 1, 2027, $2.83 a year earlier: AAA; The Center Square; WFRV",
+   "War began Feb 28, 2026: NPR (Feb 28, 2026); VOA; Yahoo Finance",
+   "83% of Hormuz crude went to Asia in 2023: EIA via Statista"
+  ]
+ }
+}

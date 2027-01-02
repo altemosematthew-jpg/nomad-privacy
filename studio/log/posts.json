@@ -485,5 +485,52 @@
    "date": "2027-01-01",
    "countries": null
   }
+ },
+ {
+  "id": "2027-01-01-iran",
+  "date": "2027-01-01",
+  "time": "7:13 PM",
+  "extra": true,
+  "series": "dispatch",
+  "title": "America struck Iran, watch this strait",
+  "first_line": "America just struck Iran. Now watch this strait.",
+  "bg": "red map, night (photos), violet map, sea map, blush, night, aqua, red, sea, blush; cover night",
+  "object": "Iran cut-out (cover), oil drum",
+  "topic": "U.S. and Israeli strikes on Iran Jan 1 2027, Strait of Hormuz, Brent $90.33, oil markets closed until Sunday Jan 3",
+  "sources": [
+   "U.S. and Israel struck Iran on Friday, Jan 1, 2027: NPR (Jan 1, updated 7:33 PM ET); Reuters via U.S. News (Jan 1, 6:31 PM ET); Washington Times",
+   "Trump announced it on Truth Social as a missile, aerial and drone attack: NPR; Reuters via U.S. News",
+   "Israel joined: NPR; VOA; Israel's military via Middle East Forum's brief",
+   "Blasts reported in Tehran, Mashhad, Tabriz, Isfahan: NPR (Tehran, Mashhad); Iran International live page (Tehran, Mashhad, Karaj, Tabriz); Middle East Forum's brief (12 cities)",
+   "Iran fired missiles at Israel: NPR; The New Arab; Iran International",
+   "Iran says U.S. bases are targets too: APA (Jan 2, Iran's Khatam al-Anbiya headquarters); UNN; Daily News Egypt citing Mehr",
+   "Trump's warning, simultaneously obliterated: Reuters via U.S. News; IntelliNews",
+   "Hormuz about a fifth of the world's oil, 20 million barrels a day in 2024: EIA; Fortune citing EIA",
+   "Brent $90.33 on Dec 31, up 7.1%: IntelliNews; Startup Fortune citing Reuters; Global Oil Shock (Dec 30 $84.32, Dec 22 $91.34, March contract)",
+   "Oil markets closed until Sunday 6 PM Eastern: Yahoo Finance; The Company Chronicle; El Fondo",
+   "U.S. gas $3.33 on Jan 1, 2027, $2.83 a year earlier: AAA; The Center Square; WFRV",
+   "War began Feb 28, 2026: NPR (Feb 28, 2026); VOA; Yahoo Finance",
+   "83% of Hormuz crude went to Asia in 2023: EIA via Statista"
+  ],
+  "peg": {
+   "news": "U.S. and Israel strike Iran",
+   "date": "2027-01-01",
+   "countries": null
+  },
+  "ask": "SEND TO SOMEONE WITH AN EMPTY TANK",
+  "more": "FOLLOW FOR TOMORROW’S MAP STORY",
+  "poster": "metricool",
+  "post_id": 498679915,
+  "uuid": "2390880964580034229",
+  "status": "PENDING",
+  "seconds": 38.7,
+  "plan": "stories/2027-01-01-iran.json",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/0b52185a633d4d9569019e2d14a45d94b73478de/01/2027-01-01-iran.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/0b52185a633d4d9569019e2d14a45d94b73478de/01/2027-01-01-iran-cover.jpg"
+  ],
+  "opening": "new: map, Iran lights up with four reported blasts, two cuts (1.23 and 2.47 s), then the strait; movement 4.0 1.7 2.9",
+  "note": "Asked for by the owner at 6:52 PM CT, about 90 minutes after the strikes began: 'Make a post and post it asap that's high quality about u.s. bombing iran'. Third reel of the day, so it's an extra and read on its own. Built in 18 minutes. Three new public domain photos: tomahawk-2017 (U.S. Navy, USS Ross), hormuz-night and hormuz-space (NASA). Claims by each military are labelled. No deaths mentioned. Words avoided: 'bombed' (the U.S. didn't say whether bombers took part). First reel made with the new send and follow strips built in.",
+  "checked": "2027-01-01 7:08 PM CT: facts rechecked against CNN, PBS/AP and ABC just before scheduling."
  }
 ]
