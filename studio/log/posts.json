@@ -522,7 +522,7 @@
   "poster": "metricool",
   "post_id": 498679915,
   "uuid": "2390880964580034229",
-  "status": "PENDING",
+  "status": "PUBLISHED",
   "seconds": 38.7,
   "plan": "stories/2027-01-01-iran.json",
   "media": [
@@ -531,6 +531,7 @@
   ],
   "opening": "new: map, Iran lights up with four reported blasts, two cuts (1.23 and 2.47 s), then the strait; movement 4.0 1.7 2.9",
   "note": "Asked for by the owner at 6:52 PM CT, about 90 minutes after the strikes began: 'Make a post and post it asap that's high quality about u.s. bombing iran'. Third reel of the day, so it's an extra and read on its own. Built in 18 minutes. Three new public domain photos: tomahawk-2017 (U.S. Navy, USS Ross), hormuz-night and hormuz-space (NASA). Claims by each military are labelled. No deaths mentioned. Words avoided: 'bombed' (the U.S. didn't say whether bombers took part). First reel made with the new send and follow strips built in.",
-  "checked": "2027-01-01 7:08 PM CT: facts rechecked against CNN, PBS/AP and ABC just before scheduling."
+  "checked": "2027-01-01 7:08 PM CT: facts rechecked against CNN, PBS/AP and ABC just before scheduling. 7:15 PM CT: published, with cover, first comment and AI label.",
+  "url": "https://www.instagram.com/reel/DhrK6iZiMFs/"
  }
 ]

@@ -53,7 +53,8 @@ The owner asked on Jan 1, 2027 to stay "super relevant" to what's going on. Inst
 **A date works too.** `BANK.md` has the anniversaries coming up. On that day people are already talking about it.
 - Nothing fits? Take the best idea in `BANK.md`. A forced link is worse than none.
 - Leave alone, however big: celebrities, sports, elections and party politics, a disaster with people still missing, crime. Of a war, only the map or the money, never the fighting.
-- One country twice in seven days at most, and never the same story.
+- One country twice in seven days at most, and never the same story. Exception: while a country leads the news in ten or more countries' papers (Iran since Jan 1, 2027), it may be the subject of every second post, each time a different story: the event, the old deal behind it, the price afterwards.
+- When the owner asks for a post on breaking news, make it the same hour: two sources for every claim, each side's claims labelled, `File photo` and the year on every photo, the time of the facts in the caption. `stories/2027-01-01-iran.json` took 20 minutes from his message to the schedule.
 - Log it: `"peg": {"news": "U.S. car tariff on Canada to 35%", "date": "2027-01-01", "countries": 16}`, or `"peg": null`. Sundays compare the two groups.
 
 ### Then score it
