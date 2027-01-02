@@ -579,8 +579,10 @@
   "tiktok": {
    "post_id": 498883195,
    "uuid": "-9188537007578001471",
-   "status": "PENDING",
-   "time": "2027-01-01 10:56 PM"
+   "status": "PUBLISHED",
+   "time": "2027-01-01 10:56 PM",
+   "url": "https://www.tiktok.com/@the.gilded.ticker/video/7726069587933924621",
+   "checked": "2027-01-01 10:58 PM CT: published at 10:56 PM, the account's first video"
   }
  },
  {
