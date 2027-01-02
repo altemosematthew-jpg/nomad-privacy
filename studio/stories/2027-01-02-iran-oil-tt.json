@@ -1,0 +1,603 @@
+{
+ "id": "2027-01-02-iran-oil-tt",
+ "series": "plate",
+ "tape": "IRAN'S OIL   MAY 28, 1901   £20,000 CASH   £20,000 IN SHARES   16% OF PROFITS   ▼",
+ "ask": "SEND TO SOMEONE WHO FILLS UP AT BP",
+ "more": "FOLLOW FOR THE NEXT MAP STORY",
+ "scenes": [
+  {
+   "say": [
+    "One man got Iran's *oil* for twenty thousand **pounds**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     47.0,
+     32.0,
+     21
+    ],
+    [
+     53.4,
+     31.4,
+     54
+    ]
+   ],
+   "close_view": [
+    50.4,
+    32.0,
+    118
+   ],
+   "cuts": [
+    1.15,
+    2.15
+   ],
+   "far": 0.4,
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "ONE MAN GOT",
+    "IRAN'S OIL*",
+    "FOR £20,000@twenty*"
+   ],
+   "stamps": [
+    {
+     "text": "1901",
+     "say": "oil",
+     "x": 560,
+     "y": 1010,
+     "size": 210,
+     "col": "red",
+     "rot": -0.1
+    }
+   ]
+  },
+  {
+   "say": [
+    "A *London* millionaire, in nineteen oh one. He never even **went** there."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "A LONDON*",
+     "MILLIONAIRE",
+     "IN 1901@nineteen*"
+    ],
+    [
+     "HE NEVER EVEN",
+     "WENT* THERE"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "london-tower-bridge-1890s.jpg",
+     "from": [
+      0.34,
+      0.42,
+      1.18
+     ],
+     "to": [
+      0.52,
+      0.44,
+      1.06
+     ],
+     "note": "London in the 1890s. Library of Congress"
+    }
+   ]
+  },
+  {
+   "say": [
+    "He'd made his money from an *Australian* **gold** mine."
+   ],
+   "kind": "hero",
+   "bg": "green",
+   "cut": "coin-gold",
+   "w": 430,
+   "hit": "gold",
+   "head": [
+    "HE'D MADE HIS MONEY",
+    "FROM AN AUSTRALIAN",
+    "GOLD* MINE"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "He got *sixty* years, and most of the **country**."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     53.6,
+     31.6,
+     42
+    ],
+    [
+     53.6,
+     32.2,
+     50
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "HE GOT 60@sixty* YEARS",
+    "AND MOST OF",
+    "THE COUNTRY*"
+   ],
+   "labels": [
+    {
+     "text": "£20,000 in cash and £20,000 in shares",
+     "say": 0.5,
+     "y": 1226,
+     "size": 33
+    }
+   ]
+  },
+  {
+   "say": [
+    "That's an area almost *twice* the size of **Texas**."
+   ],
+   "kind": "bars",
+   "bg": "lilac",
+   "items": [
+    [
+     "Texas",
+     268597,
+     0.1
+    ],
+    [
+     "His deal",
+     480000,
+     "twice"
+    ]
+   ],
+   "suf": " sq mi",
+   "head": [
+    "ALMOST TWICE*",
+    "THE SIZE OF TEXAS"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "And Iran's share? *Sixteen* percent of the **profits**."
+   ],
+   "kind": "count",
+   "bg": "green",
+   "n": 100,
+   "unit": "note",
+   "leave": "sixteen",
+   "stay": 16,
+   "from": 0.0,
+   "to": 0.6,
+   "key": "1 note = 1% of the profits",
+   "head": [
+    "IRAN'S SHARE?",
+    "16%@sixteen* OF",
+    "THE PROFITS"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Seven years later, the money was running **out**."
+   ],
+   "kind": "photo",
+   "bg": "turq",
+   "head": [
+    "7@seven* YEARS LATER",
+    "THE MONEY WAS",
+    "RUNNING OUT*"
+   ],
+   "photos": [
+    {
+     "file": "iran-first-well.jpg",
+     "w": 800
+    }
+   ],
+   "labels": [
+    {
+     "text": "Iran's first oil well, 1910s",
+     "x": 128,
+     "y": 830,
+     "align": 0,
+     "say": 0.3,
+     "size": 29
+    }
+   ]
+  },
+  {
+   "say": [
+    "A telegram said: **stop**. The driller kept *going*."
+   ],
+   "kind": "paper",
+   "bg": "blue",
+   "title": "Telegram",
+   "sign": "Persia, 1908",
+   "tool": "pen2",
+   "stamp": {
+    "text": "STOP WORK",
+    "say": "stop"
+   },
+   "heads": [
+    [
+     "A TELEGRAM SAID",
+     "STOP*"
+    ],
+    [
+     "THE DRILLER",
+     "KEPT GOING*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "Then, at *four* in the morning, he struck **oil**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "AT 4@four IN THE MORNING",
+    "HE STRUCK OIL*"
+   ],
+   "pics": [
+    {
+     "file": "gusher-texas-1901.jpg",
+     "from": [
+      0.55,
+      0.86,
+      1.9
+     ],
+     "to": [
+      0.55,
+      0.8,
+      1.75
+     ],
+     "note": "A gusher like it: Texas, 1901"
+    },
+    {
+     "file": "gusher-texas-1901.jpg",
+     "say": "struck",
+     "from": [
+      0.52,
+      0.55,
+      1.25
+     ],
+     "to": [
+      0.5,
+      0.45,
+      1.0
+     ],
+     "note": "A gusher like it: Texas, 1901"
+    }
+   ]
+  },
+  {
+   "say": [
+    "It was the first *big* oil field in the whole Middle **East**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     50.0,
+     30.5,
+     24
+    ],
+    [
+     49.3,
+     31.9,
+     80
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "THE FIRST BIG*",
+    "OIL FIELD IN",
+    "THE MIDDLE EAST*"
+   ],
+   "marks": [
+    {
+     "at": [
+      49.3,
+      31.94
+     ],
+     "name": "Masjed Soleyman",
+     "look": "burst",
+     "r": 62,
+     "say": "field"
+    }
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Britain bought *half* the company, to fuel its **navy**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "head": [
+    "BRITAIN BOUGHT HALF*",
+    "THE COMPANY TO",
+    "FUEL ITS NAVY*"
+   ],
+   "pics": [
+    {
+     "file": "hms-queen-elizabeth-1915.jpg",
+     "from": [
+      0.5,
+      0.72,
+      1.45
+     ],
+     "to": [
+      0.5,
+      0.55,
+      1.05
+     ],
+     "note": "HMS Queen Elizabeth, 1915. It burned oil"
+    }
+   ],
+   "labels": [
+    {
+     "text": "51%, in 1914",
+     "say": "half",
+     "x": 1005,
+     "y": 1140,
+     "align": 1,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": [
+    "You know it today as **BP**."
+   ],
+   "kind": "sign",
+   "bg": "lilac",
+   "title": "SAME COMPANY",
+   "h": 760,
+   "lines": [
+    {
+     "text": "ANGLO-PERSIAN",
+     "say": 0.05,
+     "size": 84,
+     "strike": "know"
+    },
+    {
+     "text": "ANGLO-IRANIAN",
+     "say": "know",
+     "size": 84,
+     "strike": "today"
+    },
+    {
+     "text": "BP",
+     "say": "bp",
+     "size": 190,
+     "hot": 1
+    }
+   ],
+   "head": [
+    "YOU KNOW IT",
+    "TODAY AS BP*"
+   ]
+  },
+  {
+   "say": [
+    "But Iran wanted it *back*. In nineteen fifty-one, it **took** it."
+   ],
+   "kind": "hero",
+   "bg": "aqua",
+   "cut": "iran",
+   "w": 800,
+   "hit": "took",
+   "heads": [
+    [
+     "BUT IRAN",
+     "WANTED IT BACK*"
+    ],
+    [
+     "IN 1951@nineteen",
+     "IT TOOK IT*"
+    ]
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Two years later, the CIA and Britain's spies helped *overthrow* the man who **did** it."
+   ],
+   "kind": "paper",
+   "bg": "blue",
+   "title": "Tehran, August 1953",
+   "tool": "pen2",
+   "stamp": {
+    "text": "TOP SECRET",
+    "say": "overthrow"
+   },
+   "heads": [
+    [
+     "2@two YEARS LATER",
+     "THE CIA* AND",
+     "BRITAIN'S SPIES"
+    ],
+    [
+     "HELPED OVERTHROW*",
+     "THE MAN WHO DID IT"
+    ]
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "The CIA *admitted* it… sixty years **later**."
+   ],
+   "kind": "days",
+   "bg": "turq",
+   "pages": [
+    [
+     "AUGUST",
+     "1953",
+     "THE COUP"
+    ],
+    [
+     "AUGUST",
+     "2013",
+     "THE CIA ADMITS IT"
+    ]
+   ],
+   "flip": "admitted",
+   "head": [
+    "THE CIA ADMITTED IT*",
+    "60@sixty YEARS LATER"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "And BP? It came *back*. With **forty** percent."
+   ],
+   "kind": "count",
+   "bg": "lilac",
+   "n": 10,
+   "unit": "drum",
+   "leave": "forty",
+   "stay": 4,
+   "from": 0.0,
+   "to": 0.5,
+   "key": "1 drum = 10% of the new company",
+   "head": [
+    "BP CAME BACK*",
+    "WITH 40%@forty*"
+   ],
+   "credit": "The 1954 consortium: BP 40%, U.S. companies 40%",
+   "long": true
+  },
+  {
+   "say": [
+    "Today, Iran sits on some of the *biggest* oil reserves on **Earth**."
+   ],
+   "kind": "bars",
+   "bg": "green",
+   "items": [
+    [
+     "Venezuela",
+     303,
+     "iran"
+    ],
+    [
+     "Saudi Arabia",
+     267,
+     "biggest"
+    ],
+    [
+     "Iran",
+     209,
+     "reserves"
+    ]
+   ],
+   "suf": " bn",
+   "head": [
+    "SOME OF THE BIGGEST*",
+    "OIL RESERVES",
+    "ON EARTH"
+   ],
+   "credit": "Proven reserves, billion barrels: OPEC",
+   "long": true
+  },
+  {
+   "say": [
+    "And on Friday, America struck Iran **again**."
+   ],
+   "kind": "map",
+   "style": "red",
+   "view": [
+    [
+     53.6,
+     31.8,
+     40
+    ],
+    [
+     53.6,
+     32.2,
+     49
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "ON FRIDAY",
+    "AMERICA STRUCK",
+    "IRAN AGAIN*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Send this to someone who fills up at *BP*."
+   ],
+   "kind": "hero",
+   "bg": "green",
+   "cut": "drum",
+   "w": 430,
+   "hit": "bp",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO FILLS UP AT BP*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 18,
+  "head": [
+   "ONE MAN GOT",
+   "IRAN'S OIL*"
+  ],
+  "set": {
+   "cut": "drum",
+   "w": 470,
+   "bg": "green"
+  }
+ },
+ "minute": true,
+ "spell": {
+  "CIA": "C.I.A."
+ },
+ "post": {
+  "day": "2027-01-02",
+  "time": "12:00 PM",
+  "type": "TikTok, more than a minute; the scenes without \"long\" make Instagram's cut",
+  "title": "One man got Iran's oil",
+  "tiktok": "In 1901, one man got the rights to most of Iran's oil for 60 years: £20,000 in cash, £20,000 in shares and 16% of the profits. William Knox D'Arcy never set foot there. His driller struck oil in 1908, Britain bought 51% of the company in 1914, and today it's BP. Iran took its oil back in 1951. In 1953 a coup backed by the CIA and Britain's MI6 removed the prime minister behind that; the CIA acknowledged its role in 2013. BP was back in 1954, with 40% of a new consortium. Who do you know who fills up at BP? Sources: Encyclopaedia Iranica, AAPG Explorer, BP's history, National Security Archive, OPEC, Wikipedia. Photos: Library of Congress, Ernest Brooks, Wikimedia Commons; the gusher is in Texas, 1901. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #iran #persia #oilhistory #geography #maps",
+  "facts": [
+   "The short version's facts are in stories/2027-01-02-iran-oil.json. Only in this long one:",
+   "D'Arcy's fortune came from the Mount Morgan gold mine in Queensland, Australia: Encyclopaedia Iranica; Australian Dictionary of Biography",
+   "480,000 square miles against 268,597 for Texas: Encyclopaedia Iranica and AAPG Explorer; U.S. Census Bureau",
+   "First big oil field in the Middle East, Masjed Soleyman 1908: BP via Hydrocarbon Processing; AAPG Explorer",
+   "1951 nationalization; Aug 1953 coup by the CIA and MI6 against Prime Minister Mossadegh; CIA acknowledged it in Aug 2013: National Security Archive; Al Jazeera; Dawn",
+   "BP had 40% of the 1954 consortium, U.S. companies 40%: Wikipedia (Consortium Agreement of 1954); BP's history",
+   "Proven reserves, billion barrels: Venezuela 303, Saudi Arabia 267, Iran 209: OPEC figures in Gulf News, Statista and the World Economic Forum (read Jan 1, 2027)",
+   "U.S. and Israel struck Iran on Friday, Jan 1, 2027: NPR; AP via PBS; CNN"
+  ],
+  "recheck": "Closed history except the last line: still true as long as the strikes of Jan 1 were on a Friday."
+ }
+}

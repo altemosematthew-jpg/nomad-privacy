@@ -7,7 +7,8 @@
   render  draw every frame and join picture and sound
   cover   the picture for the grid
   check   length, loudness, and what a listener would hear, against the script
-  all     sound, render, cover, check"""
+  all     sound, render, cover, check
+  short   the Instagram cut of a TikTok reel: the same recordings without the scenes marked "long": true (then sound to check, like all)"""
 import os,sys; ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/"; sys.path.insert(0,ROOT+"src")
 import sys,os,json,re,time,subprocess
 AU=ROOT+"work/audio/"; OUT=ROOT+"work/out/"; [os.makedirs(d,exist_ok=True) for d in (AU,OUT+"parts",ROOT+"work/takes")]; FPS=30
@@ -52,6 +53,12 @@ def render(f):
     for i,q in enumerate(P):   # a half that was stopped (too little memory for two) is drawn again on its own
         if q.exitcode: q=X.Process(target=part,args=(f,i,*((0,h),(h,N))[i],O[i])); q.start(); q.join(); assert q.exitcode==0
     open(OUT+f"parts/{n}.txt","w").write("".join(f"file '{o}'\n" for o in O)); pack(n); print("drawn",N,"frames in",round(time.time()-t),"s:",OUT+n+".mp4",round(os.path.getsize(OUT+n+".mp4")/1e6,1),"MB")
+def short(f):
+    """Instagram gets the tighter cut. Nothing is recorded again: the lines are found by their words in the takes of the long one."""
+    import shutil; from narrate import voice
+    J=json.load(open(f)); n=J["id"]; keep=[i for i,s in enumerate(J["scenes"]) if not s.get("long")]; assert len(keep)<len(J["scenes"]),'no scene is marked "long": true'
+    if "cover" in J and "scene" in J["cover"]: c=J["cover"]["scene"]; J["cover"]["scene"]=keep.index(c) if c in keep else len(keep)-1
+    J["scenes"]=[J["scenes"][i] for i in keep]; J.pop("minute",None); J["id"]=n+"-ig"; o=ROOT+f"work/{n}-ig.json"; json.dump(J,open(o,"w"),indent=1,ensure_ascii=False); shutil.copy(ROOT+f"work/takes/{n}.pkl",ROOT+f"work/takes/{n}-ig.pkl"); voice(o,[-1]); return o
 def docover(f):
     from story import Story,cover
     J=json.load(open(f)); St=Story(f,only=()); cover(St,OUT+J["id"]+"-cover.jpg"); print(OUT+J["id"]+"-cover.jpg")
@@ -66,5 +73,6 @@ if __name__=="__main__":
     elif st=="render": render(f)
     elif st=="cover": docover(f)
     elif st=="check": from narrate import check; check(f)
+    elif st=="short": from sound import sound; from narrate import check; f=short(f); sound(f); render(f); docover(f); check(f)
     elif st=="all": from sound import sound; from narrate import check; sound(f); render(f); docover(f); check(f)
     else: raise SystemExit(__doc__)

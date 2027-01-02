@@ -1,28 +1,31 @@
-# The Gilded Ticker: the daily post, start to finish
+# The Gilded Ticker: the daily posts, start to finish
 
-Two reels a day, at 10:00 AM and 6:00 PM Central (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`) and on the page's own TikTok **@the.gilded.ticker** (section 8), made and scheduled without the owner.
+Four reels a day, at 10:00 AM, noon, 4:00 PM and 6:00 PM Central (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`) and on the page's own TikTok **@the.gilded.ticker** (section 8), made and scheduled without the owner. TikTok gets each reel at a little over a minute, Instagram a tighter cut of the same one (sections 5 and 7).
 The scheduled task's prompt wins where it differs from this file. `MANUAL.md` has the full style guide; this file has what a run needs.
 
-**Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads (the news check is 2 or 3 of them), 4 looks at a picture sheet, 45 tool calls. Twice that on the rare day a new spare is built too. Never post twice to catch up.
+**Budget for one reel, both lengths:** about 50 minutes, at most 15 web searches or page reads (the news check is 2 or 3 of them), 4 looks at a picture sheet, 50 tool calls. The evening run makes two reels. Never post twice to catch up.
 
-## 1. What to make today (America/Chicago)
-| Day | Post | Series value |
-|---|---|---|
-| Mon, Thu, Sat, Sun | **Plate**: a true, old story about a place and its money. First choice: a country that lost, sold, swapped or never had something you can see on a map (a coast, an island, a border), **and that is in the news today** (section 3) | `plate` |
-| Tue, Wed, Fri | **Dispatch**: one real world event from the last 48 hours, out of the day's biggest (section 3), on a map: two named powers, and what it does to money, food, fuel or a border | `dispatch` |
-| Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
-| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The two already scheduled (Jan 2 and Jan 3, now 2:00 PM) still go out | `cards.py` |
+## 1. What to make, and for when (America/Chicago)
+| Slot | Reel | Series value | Made by |
+|---|---|---|---|
+| **10:00 AM** | **News**: what happened while people slept, or the morning's biggest story on a map | `dispatch` | "Gilded Ticker 10 AM news reel", 7:37 AM the same day |
+| **12:00 noon** | **History** (a Plate): a true, old story about a place and its money. First choice: a country that lost, sold, swapped or never had something you can see on a map (a coast, an island, a border), **and that is in the news** (section 3) | `plate` | "Gilded Ticker history reels", 7:43 PM the evening before |
+| **4:00 PM** | **History** again: another country, another idea, another colour | `plate` | the same evening run |
+| **6:00 PM** | **The day's biggest story**, at its newest turn: two named powers, and what it does to money, food, fuel or a border. When a world event moved a market that day, the event opens the reel and the price is the result | `dispatch`, or `tape` | "Gilded Ticker daily post", 3:43 PM the same day |
+| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The two already scheduled (Jan 2 and Jan 3, 2:00 PM) still go out | `cards.py` | |
 
-This table is for the day's own post, at **6:00 PM Central**. The morning reel, at **10:00 AM Central**, is a Plate, unless a one-time morning task makes a news reel for it (the first one: Jan 2, 2027). If the afternoon run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
+**Each run looks after its own slots and leaves the others alone.** It never moves, replaces or makes up for another run's reel, and never repeats the country, object or colours of the reels next to its own.
+**A weak story is worse than an empty slot.** Under 11 of 16 (section 3), or facts that don't hold: nothing goes out in that slot. There is no spare any more (since Jan 2, 2027): the history reels are made the evening before, so a day has posts even when a news run fails.
+**Late?** Schedule 20 minutes from now, but never less than an hour before the next slot, and never after 9:30 PM. A news reel that isn't ready by then is dropped.
 **No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
-**Big news jumps the queue.** When one story leads the news everywhere (papers in ten or more countries: a strike, a border, a port, a strait, oil, gold, trade, a deal), the 6:00 PM post is that story's newest turn, whatever the weekday says, made the same afternoon. Speed is the point: the Iran reel of Jan 1, 2027 went out less than two hours after the first reports and had 1,100 views in two and a half hours, against a usual 150. The owner that evening: "need you to do the same thing for tomorrow super relevant news for the time and day". Each new reel on the same story starts from what is new since the last one, and answers a question people have ("A dime or a dollar?" on gas prices, `stories/2027-01-02-gas.json`). On a slow day make a Plate. Weak news is worse than an old story.
+**Big news jumps the queue.** When one story leads the news everywhere (papers in ten or more countries: a strike, a border, a port, a strait, oil, gold, trade, a deal), both news slots follow it, each at its newest turn. Speed is the point: the Iran reel of Jan 1, 2027 went out less than two hours after the first reports and had 1,100 views in two and a half hours, against a usual 150. The owner that evening: "need you to do the same thing for tomorrow super relevant news for the time and day". Each new reel on the same story starts from what is new since the last one, and answers a question people have ("A dime or a dollar?" on gas prices, `stories/2027-01-02-gas.json`). On a slow day a news slot may take a second history story, if one is good enough. Weak news is worse than an old story.
 
-**Two reels every day, 10:00 AM and 6:00 PM** (the owner's decision on Jan 1, 2027: "can you analyze peak times for traffic and post at these times can you do two reels per day spread out?"). Why these hours: in Metricool's hours for this time zone 10 AM comes first on all seven days and 6 PM is the second peak (66 to 97% of it; 2 PM has 56 to 68%). Metricool doesn't say whether those are his own followers. His own world stories agree: posted from 9 to 10:30 AM they had a median of 257 views (7 reels), from 11 AM to noon 123 (15), at 6 PM 183 (6). His five biggest reels all went out between 9:21 and 10:11 AM or just after 6 PM. Two big studies (Iconosquare, Buffer) call weekday mornings weak for reels and evenings strong, so the morning slot still has to prove itself.
-- The evening task "Gilded Ticker 10 AM reel" builds the morning reel the night before, every night. It has `"extra": true` and `"time": "10:00 AM"` in the log (11:10 AM and other times are from before Jan 2, 2027). It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
-- Only the evening task builds morning reels. The afternoon run leaves them alone: never move, replace or make up for one. No morning reel that day is fine: a weak one costs more than a missing one.
-- The morning reel never uses the spare. It takes the second or third story of the day and leaves the first to the 6:00 PM post, which is made later and never repeats the morning's country, object or colours.
-- Morning reels stay out of the calendar sheet, which has one row a day.
-- On Jan 10 and Jan 17 compare 10 AM with 6 PM (median views a reel), views a day with the one-reel days before (median 190), and follows. Tell the owner plainly whether two a day beat one, and whether the morning reel should move to another hour or stop. The change is his to make.
+**Why four, and why these hours.** The owner, Jan 1, 2027: first "can you check to see if you could post 2 videos relevant to the day with important stuff to hit the algorithm and 2 of whatever so 4 per day on TikTok and instagram", then, just before midnight: "let's do 4 on each platform tomorrow and make sure the length will be good to get monetized [...] Make sure to pick the top peak hours for the platforms".
+- The hours are the four busiest in Metricool's list for this time zone, the same on both apps and on nearly every day: 10 AM, noon, 6 PM, 4 PM (on a Saturday TikTok shows 852, 815, 709 and 620, Instagram 3409, 2822, 2393 and 2091). Metricool doesn't say whether those are his own followers.
+- His own world stories on Instagram: posted from 9 to 10:30 AM a median of 257 views (7 reels), 11 AM to noon 123 (15), 6 PM 183 (6). Noon and 4 PM still have to prove themselves.
+- Does posting more help? TikTok suggests one to four a day. In Buffer's 11.4 million TikToks the busiest accounts got up to 34% more views a post, while the typical video did about the same. His own weeks: 12 reels had 1,068 views, 4 reels 1,286. So four only helps when all four are good.
+- **On Sundays, January 10 and 17:** compare the four hours (median views a reel), news with history, and views and follows a day with the weeks before, Instagram and TikTok apart. On January 17 tell the owner plainly whether four a day beats two, and which slot to drop if one lags. The change is his to make.
+- In the log a reel has `"time"` ("10:00 AM", "12:00 PM", "4:00 PM", "6:00 PM") and `"slot"` ("news" or "history"). `"extra"` and `"spare"` are from before Jan 2, 2027.
 
 ## 2. Look first (2 minutes)
 ```
@@ -30,10 +33,10 @@ cat studio/log/posts.json | tail -60 ; cat studio/LEARNINGS.md
 ```
 Then read what is really scheduled and published (`getScheduledPosts` from three days ago to eight days ahead) and put the real status in the log. `PUBLISHED` with a warning usually means the first comment is missing.
 
-**What this run does:**
-1. **Today's 6:00 PM slot is empty** (a morning reel doesn't count). If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
-2. **No spare exists** (the task's prompt says what it is) once today is covered: build it. This is the only second build a run may do.
-3. **Today is covered and the spare exists.** Update the log and stop. That is a good day. Nothing else is built ahead any more (since Jan 1, 2027): a post made on its own day can follow that day's news.
+**What a run does:**
+1. **Its slot already holds a finished reel:** do what `post.recheck` in its plan says, look for fresh news on its subject (5 reads at most), correct what changed on both apps, update the log and stop. That is a good day.
+2. **Its slot is empty:** make the reel.
+3. A reel that is on one app and not on the other gets its missing half (section 8).
 
 A post that failed: read the message and fix the cause once. "You have reached your Metricool account limit" means his paid plan has ended: see section 8.
 
@@ -48,12 +51,12 @@ The owner asked on Jan 1, 2027 to stay "super relevant" to what's going on. Inst
 4. Write down five places or things that more than one outlet leads with: Iran, Canada, Cuba, copper.
 5. For each one ask: **which true story about a map and money sits behind this?** What did this country lose, sell, swap, buy or never have? `BANK.md` starts with a list by country.
 
-**Plate days: the old story is the reel, the news is one line.** Open on the old story ("France gave up Canada to keep a sugar island"). The news gets one sentence of ten words or fewer, second or second to last, that will still be true tomorrow ("This week America raised its tax on Canadian cars"), from two sources dated in the last three days. The same place is link enough: never say the old story caused today's news unless a source does.
-**Dispatch days: the event is the reel**, and the first line is what it changed on the map or in somebody's wallet, with a name in it, not the headline everybody has read already.
+**History reels: the old story is the reel, the news is one line.** Open on the old story ("France gave up Canada to keep a sugar island"). The news gets one sentence of ten words or fewer, second or second to last, that will still be true tomorrow ("This week America raised its tax on Canadian cars"), from two sources dated in the last three days. The same place is link enough: never say the old story caused today's news unless a source does.
+**News reels: the event is the reel**, and the first line is what it changed on the map or in somebody's wallet, with a name in it, not the headline everybody has read already.
 **A date works too.** `BANK.md` has the anniversaries coming up. On that day people are already talking about it.
 - Nothing fits? Take the best idea in `BANK.md`. A forced link is worse than none.
 - Leave alone, however big: celebrities, sports, elections and party politics, a disaster with people still missing, crime. Of a war, only the map or the money, never the fighting.
-- One country twice in seven days at most, and never the same story. Exception: while a country leads the news in ten or more countries' papers (Iran since Jan 1, 2027), it may be the subject of every second post, each time a different story: the event, the old deal behind it, the price afterwards.
+- One country three times in seven days at most, and never the same story. Exception: while a country leads the news in ten or more countries' papers (Iran since Jan 1, 2027), it may be in both news reels every day, each time a different part of it, and in two history reels a week.
 - When the owner asks for a post on breaking news, make it the same hour: two sources for every claim, each side's claims labelled, `File photo` and the year on every photo, the time of the facts in the caption. `stories/2027-01-01-iran.json` took 20 minutes from his message to the schedule.
 - Log it: `"peg": {"news": "U.S. car tariff on Canada to 35%", "date": "2027-01-01", "countries": 16}`, or `"peg": null`. Sundays compare the two groups.
 
@@ -73,7 +76,12 @@ Write a fact sheet before a word of script: claim, number, date, source 1, sourc
 **Wars and politics:** neutral words, both sides' claims labelled, no deaths as a hook, no opinion.
 
 ## 5. Write the script
-70 to 100 words, 7 to 10 scenes, 30 to 42 seconds.
+**One script, two lengths** (since Jan 2, 2027: TikTok only pays for videos longer than a minute, and on Instagram people leave after 7 to 14 seconds, so a tighter cut does better there).
+- **Instagram's cut first:** 75 to 105 words, 8 to 10 scenes, 30 to 42 seconds. It has to tell the whole story by itself.
+- **Then the scenes only TikTok gets**, each with `"long": true`: 6 to 9 more, until the whole script has 165 to 185 words in 14 to 19 scenes. That is 62 to 72 seconds. Each one is something people would stay for: who did it, what it costs today, the step between two events, a picture nobody expects, a second twist. Never padding, never the same fact in other words.
+- Long scenes sit in the middle, none before scene 3. The first two scenes, the twist and the send line are in both. No other scene may lean on a long one ("the second time", "that island"): read the cut aloud without them.
+- `stories/2027-01-02-gas-tt.json` and `stories/2027-01-02-iran-oil-tt.json` are finished ones.
+
 1. **The claim** in one breath: 11 words or fewer, 3 seconds or less, and the name in it (Chile, Russia, the Panama Canal). "Chile took Bolivia's entire coast over a ten-cent tax." Never only a number, never "did you know" or "here's why". If the name isn't spoken, it goes on screen.
 2. What it was before. 3. What happened. 4. It escalates. 5. The result. 6. **The twist**, after a pause.
 7. **The send**: "Send this to someone who ..." names one person. He never says "follow" or "like": the strips below do that.
@@ -103,7 +111,7 @@ They decide how far a reel goes. "331 to nothing" opened with a number over one 
 - A reel that is already finished gets them with `src/addcall.py`, without touching its sound.
 
 ## 6. Plan the scenes (`work/<date>-<series>.json`)
-`stories/example-plate.json` is a finished one: copy its shape. Top level: `id` (date-series), `series`, `tape` (the real prices or facts printed on the gold tape), `sounds`, `ask`, `more`, `scenes`, `cover`.
+`stories/example-plate.json` is a finished one: copy its shape. Top level: `id` (date-series), `series`, `tape` (the real prices or facts printed on the gold tape), `sounds`, `ask`, `more`, `scenes`, `cover`, and `"minute": true`, which makes `check` ask for 61.5 to 80 seconds.
 
 Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 **Headlines** (`head`: up to 3 rows): a word appears when it is spoken. `WORD@said` waits for another spoken word (`$157@hundred`, or `@0` for at once), `WORD*` takes the accent colour (with both, the star goes last: `$3.22@nine*`), `_` joins (`S&P_500@five`). For a long sentence use `heads`, a list of headlines that replace each other. Scene 1 is different: its headline is all there from the first frame.
@@ -128,7 +136,7 @@ Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 | `clocks` | two clocks with the same time and two dates | `faces` [{name,top,day,sub},{...}], `time` [7,30], `stop`, `drop` |
 | `week` | two calendars side by side, and the rows that don't match | `cols`, `rows` [["MON","TUE"],...], `off`, `hit` [[row,word],...], `lost` |
 
-Any scene can also take `stamps` [{text,say,until,x,y,size,col,rot}] (a rubber stamp that lands on its word), `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
+Any scene can take `"long": true` (only in TikTok's version, section 5). Any scene can also take `stamps` [{text,say,until,x,y,size,col,rot}] (a rubber stamp that lands on its word), `labels` [{text,say,x,y}], `strips` [{text,say,y,col,on}], `cards` [{file,say,note,x,y,w}] and `credit` (a source line).
 **Real photos in every reel** (the owner asked for them on Dec 31, 2026): three or more, full screen in `wide` scenes, never in scene 1, each with a `note` that says what it is, the year if it's a file photo, and whose it is. `assets/photos/` keeps the ones used so far.
 **Objects** (`cut`, `ride`, `look`): the PNG names in `assets/cut/`. Any country can be one: `python3 -I src/country.py "Ethiopia"` cuts it out of the relief map (add a colour name for a flat version). Make others from public-domain photos with `src/cutout.py` (section 9).
 **The mark:** the tape carries the page's name in every scene, by itself. Never put the logo on a reel: Instagram's help page says it shows fewer reels that contain logos. Picture posts end on the large logo, also by itself. Never redraw or recolour it; the files are in `assets/brand/`.
@@ -143,10 +151,13 @@ Put the words of the post in the plan too: `post` {day, time, type, caption, tik
 cd studio && S=$PWD/work/<file>.json
 python3 -I src/make.py draft $S            # guessed timing
 python3 -I src/make.py look  $S            # one frame per scene; or: look $S 1.0,4.2,9.5
-(python3 -I src/make.py voice $S > work/voice.log 2>&1 &)     # 4 to 6 minutes: write the caption meanwhile
+(python3 -I src/make.py voice $S > work/voice.log 2>&1 &)     # 4 to 7 minutes: write the captions meanwhile
 python3 -I src/make.py look  $S            # again with the real timing
-python3 -I src/make.py all   $S            # music, picture, cover, checks: 3 minutes
+python3 -I src/make.py short $S            # Instagram's cut: work/out/<id>-ig.mp4 and its cover, 2 to 3 minutes
+python3 -I src/make.py all   $S            # TikTok's version: work/out/<id>.mp4 and its cover, 3 to 4 minutes
 ```
+Both come from one recording: `short` leaves out the scenes marked `long` and records nothing again. Its own plan is `work/<id>-ig.json`, for a `look` at the cut.
+**One thing at a time.** Never look or render while the voice records, and never render two at once: together they run the machine out of memory, and something gets stopped (Jan 2, 2027).
 Open the sheet (`work/out/<id> - sheet.jpg`) and look for: words over words, a label on top of a face or number, an empty scene, anything important below 1,250 pixels. Fix the plan, not the code.
 `check` must say every line is heard as written (a foreign name spelled oddly is fine). If a real word is wrong, `fix $S 3,5` records those lines again, and `fix $S` alone records only the lines whose words changed; then run `all` again.
 
@@ -157,33 +168,34 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 1. The claim in plain words people would type into the search box, with the place names. Put the names in the first 125 characters or so: that is all they see before "more". A news peg is named here too.
 2. The send line, by itself: "Send this to someone who ...".
 3. Two or three short paragraphs with exact numbers, dates and the other causes.
-4. One reason to follow: "Two new map stories every day, 10 AM and 6 PM Central. Follow for tonight's: Russia, Alaska and two cents an acre." If the next post doesn't exist yet, the second sentence is "Follow for the next one."
+4. One reason to follow: "Four new map stories every day. Next: Russia, Alaska and two cents an acre." If the next reel doesn't exist yet, the second sentence is "Follow for the next one."
 5. `Sources: ...` with photo and map credits (`Maps: Natural Earth and NOAA relief.`), `Narrated by an AI voice.` on narrated reels, `Not financial advice.` whenever money or markets appear.
 6. **Five hashtags, never more** (Instagram's own limit). They are labels, not fuel: the words in the caption and on screen matter more. Two or three for the places or things in the reel, one that its fans follow (#nychistory, #alaskahistory, #oilprices), then `#geography #maps` for a Plate, `#geopolitics #worldnews` for a Dispatch, `#geopolitics #economics` when money is the story. On the day's biggest story, its own names come first (#iran, #straitofhormuz), then #worldnews. Never #viral, #fyp, #news, #politics or #stocks. **The five count for the whole post, comments included:** its help page says a comment won't post when there are more than five tags on a photo or video. It doesn't spell out how caption and comment are added up, so treat five as the total (looked up Jan 1, 2027). So no hashtags in the first comment, and no lists for the owner to paste under a post.
 
 **First comment:** one extra fact, no link, no hashtags.
 
 1. Upload to the month's media branch, plain push, never `main`, never force:
-   `bash studio/src/host.sh work/out/<id>.mp4 work/out/<id>-cover.jpg` prints the public links.
-2. Schedule it for its slot, 10:00 AM or 6:00 PM America/Chicago, with Metricool's `createScheduledPost`: `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoThumbnailUrl` = the cover link, `firstCommentText`, provider instagram, `autoPublish` true. Pictures: `{"type":"POST"}` and up to 10 links.
+   `bash studio/src/host.sh work/out/<id>-ig.mp4 work/out/<id>.mp4 work/out/<id>-cover.jpg` prints the public links. One cover does for both.
+2. Schedule Instagram's cut (`<id>-ig.mp4`) for its slot, America/Chicago, with Metricool's `createScheduledPost`: `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoThumbnailUrl` = the cover link, `firstCommentText`, provider instagram, `autoPublish` true. Pictures: `{"type":"POST"}` and up to 10 links.
 3. Read it back (`getScheduledPosts`): right time, media attached, label on.
 
 **There is no monthly limit.** He is on Metricool's Starter plan (seen on his Plans and billing page on Dec 24, 2026), and Starter posting is unlimited. Its next payment is January 22, 2027. If posts start failing with "You have reached your Metricool account limit", that plan has ended and the free one publishes only 20 posts a calendar month. Then send the owner the finished video and cover with SendUserFile and tell him the plan ended. Never buy, change or cancel a plan, never delete a post to free a slot, never work around a limit.
 **Instagram and the page's own TikTok, nothing else.** The YouTube channel connected in Metricool is his personal one. Nothing from this page goes there.
 
-### TikTok (the owner's yes on Jan 1, 2027, to "the same two reels there every day")
-Every reel also goes to the page's own TikTok, **@the.gilded.ticker** (with dots; connected on Jan 1, 2027, 10:35 PM): the same video at the same hour. Pictures stay on Instagram.
+### TikTok (the owner's yes on Jan 1, 2027, to "the same two reels there every day", then four a day)
+Every reel also goes to the page's own TikTok, **@the.gilded.ticker** (with dots; connected on Jan 1, 2027, 10:35 PM), at the same hour, in its long version (`<id>.mp4`, more than a minute). Pictures stay on Instagram.
 1. Is it connected, and is it the page's? `getBrandSettings`, `networksData`: `"tiktokData":"the.gilded.ticker"` is the page's own (checked with the owner's set-up on Jan 1, 2027). No TikTok entry: Instagram only. Any other name or id: Instagram only, and tell the owner what it shows. Nothing from this page ever goes to a personal TikTok of his.
-2. First the Instagram post, scheduled and read back. Then a separate `createScheduledPost` for TikTok, never a second network on the same post: the same `media`, `videoThumbnailUrl` and `publicationDate`, `"providers":[{"network":"tiktok"}]`, no first comment, no `instagramData`, and `"tiktokData":{"title":"Iran and your gas: a dime or a dollar?","privacyOption":"PUBLIC_TO_EVERYONE","disableComment":false,"disableDuet":false,"disableStitch":false,"commercialContentThirdParty":false,"commercialContentOwnBrand":false,"autoAddMusic":false,"isAigc":true}`. `isAigc` is TikTok's AI label: always on. `title` is the cover's words as a sentence, under 90 characters; without it Metricool answers "TikTok title is required".
-3. TikTok has its own short caption, `post.tiktok` in the plan, because line breaks get lost there: the claim with its place names, two or three sentences with the key numbers and dates, a question, `Sources: ...`, photo and map credits, `Narrated by an AI voice. Not financial advice.`, and the same five hashtags (five is TikTok's limit too). 600 characters or so, no line breaks. `stories/2027-01-02-gas.json` has one.
+2. First the Instagram post, scheduled and read back. Then a separate `createScheduledPost` for TikTok, never a second network on the same post: the long version as `media`, the same `videoThumbnailUrl` and `publicationDate`, `"providers":[{"network":"tiktok"}]`, no first comment, no `instagramData`, and `"tiktokData":{"title":"Iran and your gas: a dime or a dollar?","privacyOption":"PUBLIC_TO_EVERYONE","disableComment":false,"disableDuet":false,"disableStitch":false,"commercialContentThirdParty":false,"commercialContentOwnBrand":false,"autoAddMusic":false,"isAigc":true}`. `isAigc` is TikTok's AI label: always on. `title` is the cover's words as a sentence, under 90 characters; without it Metricool answers "TikTok title is required".
+3. TikTok has its own short caption, `post.tiktok` in the plan, because line breaks get lost there: the claim with its place names, two or three sentences with the key numbers and dates, a question, `Sources: ...`, photo and map credits, `Narrated by an AI voice. Not financial advice.`, and the same five hashtags (five is TikTok's limit too). 600 to 850 characters, no line breaks, and the sources of the facts that only the long version has. `stories/2027-01-02-gas-tt.json` has one.
 4. Read it back (time, video, label) and log it in the reel's own entry: `"tiktok": {"post_id": ..., "uuid": ..., "status": "PENDING"}`.
-5. A reel that is still to come and has no `tiktok` in the log gets its TikTok post from the next run that sees it. Never one that is already out on Instagram: those have their own queue (below). The spare gets one only on the day it is used.
+5. A reel that is still to come and has no `tiktok` in the log gets its TikTok post from the next run that sees it. Never one that is already out on Instagram: those had their own queue (below).
 6. Moving, redrafting or replacing a reel on Instagram means doing the same with its TikTok post.
-7. TikTok refuses: try once more, then leave it and say so. The Instagram post never waits for it. Error 40131 or "token expired" means the connection has run out: he renews it in Metricool. TikTok takes about 15 posts in 24 hours from Metricool: refused for too many posts means the next free noon a day later, never a second try the same day.
+7. TikTok refuses: try once more, then leave it and say so. The Instagram post never waits for it. Error 40131 or "token expired" means the connection has run out: he renews it in Metricool. TikTok takes about 15 posts in 24 hours from Metricool: refused for too many posts means the same hour a day later, next to that day's own, never a second try the same day.
+8. The long version failed twice but Instagram's cut is fine: TikTok gets the cut. A short reel beats none.
 
-**The older reels, in order** (the owner, Jan 1, 2027: "Can you upload all instagram videos in order to TikTok", then "Can you upload the ones already on instagram and then can you start posting the same new ones tomorrow"). The twelve that were on Instagram from Dec 24 to Jan 1 are due there one by one in that order, every half hour or so from 11:39 PM on Jan 1 to 5:15 AM on Jan 2 (`tiktok` with a `note` in the log); Iran was already up. They are extras: they never count as the 10 AM or 6 PM post. Saturday's morning run looks them up once and logs the links. One that failed goes up once more, same file and caption, on Sunday at noon, 4 PM or 8 PM. The captions of the two from Dec 24 give their date and what has happened since.
+**The older reels, in order** (the owner, Jan 1, 2027: "Can you upload all instagram videos in order to TikTok", then "Can you upload the ones already on instagram and then can you start posting the same new ones tomorrow"). Iran went up on Jan 1. Of the other twelve that were on Instagram from Dec 24 to Jan 1, nine are due there one by one from 11:39 PM on Jan 1 to 3:45 AM on Jan 2, and the last three (cosmonaut, Nauru, Russian gas) on Sunday, Jan 3, at 12:30, 1:00 and 1:30 AM: moved there so the four new reels of Jan 2 fit under TikTok's daily limit (`tiktok` with a `note` in the log). They are extras: they never count as a slot. Each morning run looks up the night's ones once and logs the links. One that failed goes up once more, same file and caption, between 8 and 10 PM on Sunday. The captions of the two from Dec 24 give their date and what has happened since.
 
-**Getting paid there** (he asked on Jan 1, 2027; check again before telling him anything). TikTok pays for views through its Creator Rewards Program: 18 or older, a personal account (not a business one), 10,000 followers, 100,000 views in the last 30 days, and only original videos of a minute or more that were posted after joining. Creators report $0.40 to $1.00 per 1,000 counted views. Its pages don't list AI as banned, but some AI accounts say they were turned down. These reels run 33 to 41 seconds, so they can't earn there yet. Followers come first: no longer versions until the account nears 10,000 followers, or the owner asks.
+**Getting paid there** (he asked on Jan 1, 2027; check again before telling him anything). TikTok pays for views through its Creator Rewards Program: 18 or older, a personal account (not a business one), 10,000 followers, 100,000 views in the last 30 days, and only original videos of more than a minute that were posted after joining. Creators report $0.40 to $1.00 per 1,000 counted views. Its pages don't list AI as banned, but some AI accounts say they were turned down. Since Jan 2, 2027 every new reel runs longer than a minute there, because he asked for it. They don't earn yet: he hasn't 10,000 followers, and what was posted before joining never counts. They show whether people stay for a minute. Look at seconds watched and the share who finish on Jan 10 and 17: if the long ones hold far fewer people than the short ones of Jan 1 and 2 did, tell him. Instagram doesn't pay by length, so the cut there stays short.
 
 ## 9. Pictures from outside
 Only public domain, CC0 or CC BY (credit it). Good places: Wikimedia Commons, NASA, US Navy and other US government sites, the Library of Congress. Never politicians or recognizable people, logos, AI pictures that look like photos, or a rival's art.
@@ -197,7 +209,7 @@ A Getty, AP or other agency mark on a picture means it isn't free, whatever the 
 - New object: `python3 -I src/cutout.py <picture> <name> [x0,y0,x1,y1]`, then look at the preview it writes.
 
 ## 10. Finish
-1. Add an entry to `studio/log/posts.json` (id, date, series, title, first line, colours, object, sources, `peg`, `ask`, post id, status) and copy the plan to `studio/stories/`.
+1. Add an entry to `studio/log/posts.json` (id, date, time, slot, series, title, first line, colours, object, sources, `peg`, `ask`, post id, status, `seconds` of Instagram's cut and `seconds_long`) and copy the plan, with its `long` scenes, to `studio/stories/`.
 2. Commit to `gilded-ticker` and push. Never commit `models/`, `cache/` or `work/`.
 3. Bring his calendar sheet up to date. Two calls to the Claude Docs connector; if they fail, skip it, a post never waits for it:
 ```
@@ -205,12 +217,12 @@ every call:  ref {"object":"node","id":"3bafdff4-0a5b"}  container {"kind":"proj
 read    payload {"kind":"readCells","sheet":"Calendar","range":"A2:N12"}      gives "revision" and the rows; pick the rows around today
 update  payload {"kind":"applyEdits","base":<revision>,"edits":[{"kind":"writeCells","sheet":"Calendar","topLeft":"E4","rows":[["Posted"]]}]}
 ```
-   Find a row by the date in column A (row 4 is December 25, one row a day). Write only what changed: B the real title ("Plate 3: 130 million people, no coast"), C the series (Plates, Dispatch, The Tape, Pictures), D "New opening" for a reel or "Pictures", E "Ready to post" once scheduled and "Posted" once it's live, I the length in seconds. Never touch O to Q, they are formulas. After row 41, add a row and copy O to Q down with `{"kind":"copyCells","sheet":"Calendar","range":"O41:Q41","toSheet":"Calendar","toTopLeft":"O42"}`.
+   Find a row by the date in column A (row 4 is December 25, one row a day: it holds the 6:00 PM reel, the others stay out of it, and only the afternoon run touches the sheet). Write only what changed: B the real title ("Plate 3: 130 million people, no coast"), C the series (Plates, Dispatch, The Tape, Pictures), D "New opening" for a reel or "Pictures", E "Ready to post" once scheduled and "Posted" once it's live, I the length in seconds. Never touch O to Q, they are formulas. After row 41, add a row and copy O to Q down with `{"kind":"copyCells","sheet":"Calendar","range":"O41:Q41","toSheet":"Calendar","toTopLeft":"O42"}`.
 4. Notify the owner in one or two plain sentences: what goes out and when, or what went wrong and the one thing he can do.
 
-**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves; once TikTok is connected also network tiktok, connector posts, kept apart from Instagram's numbers). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, series, hours, and posts with and without a `peg`. Each change has its own number: the map opening moves the share who stay past 3 seconds, the send strip moves sends, the follow strip moves follows, the news peg moves people reached. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
+**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves; network tiktok, connector posts, kept apart from Instagram's numbers). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, news with history, the four hours, and posts with and without a `peg`. Each change has its own number: the map opening moves the share who stay past 3 seconds, the send strip moves sends, the follow strip moves follows, the news peg moves people reached. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
 **Then improve one thing for the coming week**, the one whose number is weakest, write it in `LEARNINGS.md` under "This week's change" with the number it should move, and keep everything else the same, so next Sunday can tell whether it worked. Put the week's result and that one change in the Sunday notification.
-**The month test** (the owner, Jan 1, 2027: "see if Gilded ticker is working and if we should change art style or keep it and keep doing it for a month"). From Jan 2 to Jan 31 the look stays as it is: colours, dots, cut-outs, gold tape, lettering, covers, narrator. Two reels a day, same hours, both apps. One other thing at most changes each week. On Sunday, January 31, give him the verdict in plain words, from reels at least three days old, Instagram and TikTok apart:
+**The month test** (the owner, Jan 1, 2027: "see if Gilded ticker is working and if we should change art style or keep it and keep doing it for a month"). From Jan 2 to Jan 31 the look stays as it is: colours, dots, cut-outs, gold tape, lettering, covers, narrator. Four reels a day, same hours, both apps, long on TikTok and short on Instagram. One other thing at most changes each week. On Sunday, January 31, give him the verdict in plain words, from reels at least three days old, Instagram and TikTok apart:
 - **Keep the look** when the typical reel is watched 9 seconds or more and at least 1 in 5 passes 800 views (on Jan 1: 10.5 seconds, 3 of 11).
 - **Change the look** only when the typical reel is watched under 8.5 seconds, the average for Instagram in Metricool's 2026 study, two Sundays in a row. Then show him two new looks on one finished reel, side by side, before anything goes out.
 - **Under 50 followers on Instagram by then: the look isn't the problem.** Change what people are promised: the last line, the bio, a series they wait for.

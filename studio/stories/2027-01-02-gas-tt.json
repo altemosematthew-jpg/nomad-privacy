@@ -1,0 +1,706 @@
+{
+ "id": "2027-01-02-gas-tt",
+ "series": "tape",
+ "tape": "REGULAR GAS   JUNE 2025: +9¢   MARCH 2026: +$1.00   JAN 1, 2027: $3.33   OIL TRADES SUNDAY 6 PM ET   ▼",
+ "ask": {
+  "text": "SEND TO SOMEONE WITH A LONG COMMUTE",
+  "from": 4.5,
+  "to": 7.5
+ },
+ "more": {
+  "text": "FOLLOW: THE ANSWER IS OUT MONDAY",
+  "y": 1215
+ },
+ "scenes": [
+  {
+   "say": [
+    "One *Iran* strike moved gas a dime. The next, a **dollar**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     47.0,
+     32.0,
+     22
+    ],
+    [
+     53.4,
+     31.4,
+     60
+    ]
+   ],
+   "close_view": [
+    -97.0,
+    39.5,
+    15
+   ],
+   "cuts": [
+    1.15,
+    2.2
+   ],
+   "far": 0.33,
+   "fill": [
+    [
+     "Iran",
+     "rose"
+    ],
+    [
+     "United States of America",
+     "gold"
+    ]
+   ],
+   "head": [
+    "ONE IRAN STRIKE*",
+    "MOVED GAS A DIME*",
+    "THE NEXT, A DOLLAR*"
+   ],
+   "marks": [
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": "iran"
+    },
+    {
+     "at": [
+      59.61,
+      36.3
+     ],
+     "look": "burst",
+     "r": 74,
+     "say": "strike"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": 1.16
+    },
+    {
+     "at": [
+      51.67,
+      32.65
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": 1.32
+    }
+   ],
+   "stamps": [
+    {
+     "text": "+9¢",
+     "say": "gas",
+     "until": "dollar",
+     "x": 540,
+     "y": 1010,
+     "size": 190,
+     "col": "blue",
+     "rot": -0.08
+    },
+    {
+     "text": "+$1",
+     "say": "dollar",
+     "x": 540,
+     "y": 1010,
+     "size": 250,
+     "col": "red",
+     "rot": 0.07
+    }
+   ]
+  },
+  {
+   "say": [
+    "June of twenty twenty-five? *Nine* cents."
+   ],
+   "kind": "hero",
+   "bg": "mint",
+   "cut": "dime",
+   "w": 430,
+   "hit": "nine",
+   "head": [
+    "JUNE 2025@twenty:2",
+    "$3.13@nine TO@nine $3.22@nine*"
+   ],
+   "labels": [
+    {
+     "text": "U.S. average, regular gas, June 13 to 23, 2025: AAA",
+     "say": 0.5,
+     "y": 770,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "say": [
+    "And four days later, it was *falling* **again**."
+   ],
+   "kind": "sign",
+   "bg": "lilac",
+   "title": "JUNE 2025",
+   "h": 560,
+   "lines": [
+    {
+     "text": "JUNE 23: $3.22",
+     "say": 0.05,
+     "size": 92
+    },
+    {
+     "text": "JUNE 27: $3.20",
+     "say": "falling",
+     "size": 92,
+     "hot": 1
+    }
+   ],
+   "head": [
+    "4@four DAYS LATER",
+    "IT WAS FALLING*",
+    "AGAIN"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Last *March*? A **dollar**, in four weeks."
+   ],
+   "kind": "price",
+   "bg": "green",
+   "points": [
+    [
+     "Feb 26",
+     2.98
+    ],
+    [
+     "Mar 26",
+     3.98
+    ]
+   ],
+   "pre": "$",
+   "dec": 2,
+   "from": "last",
+   "to": "four",
+   "ride": "dollar",
+   "w": 300,
+   "unit": "Regular gas, a gallon, 2026: AAA",
+   "head": [
+    "LAST MARCH",
+    "A DOLLAR*",
+    "IN 4@four WEEKS"
+   ]
+  },
+  {
+   "say": [
+    "On a fifteen-gallon tank, that's *fifteen* bucks more. **Every** fill-up."
+   ],
+   "kind": "count",
+   "bg": "aqua",
+   "n": 15,
+   "unit": "note",
+   "key": "1 note = $1 more",
+   "from": 0.4,
+   "to": "bucks",
+   "head": [
+    "$15@fifteen:2* MORE",
+    "EVERY FILL-UP@fill*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "And it kept *climbing*. By September, it was four **thirty-six**."
+   ],
+   "kind": "price",
+   "bg": "violet",
+   "points": [
+    [
+     "Mar 26",
+     3.98
+    ],
+    [
+     "September",
+     4.36
+    ]
+   ],
+   "pre": "$",
+   "dec": 2,
+   "from": "kept",
+   "to": "thirty",
+   "ride": "dollar",
+   "w": 300,
+   "unit": "Regular gas, average: EIA",
+   "head": [
+    "IT KEPT CLIMBING*",
+    "BY SEPTEMBER: $4.36@four*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "The difference? This *gap*. Just over twenty miles **wide**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "THE DIFFERENCE?*"
+    ],
+    [
+     "THIS GAP*",
+     "JUST OVER",
+     "20@twenty MILES WIDE"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "hormuz-space.jpg",
+     "from": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.56,
+      0.3,
+      1.75
+     ],
+     "note": "The Strait of Hormuz from space, 2020: NASA"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Iran",
+     "say": "gap",
+     "x": 700,
+     "y": 772,
+     "size": 40
+    },
+    {
+     "text": "Oman",
+     "say": "gap",
+     "x": 560,
+     "y": 1330,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "say": [
+    "Before the war, a *fifth* of the world's oil sailed right **through** it."
+   ],
+   "kind": "count",
+   "bg": "turq",
+   "n": 5,
+   "unit": "drum",
+   "leave": "fifth",
+   "stay": 1,
+   "from": 0.0,
+   "to": 0.5,
+   "key": "1 drum = 20% of the world's oil",
+   "head": [
+    "BEFORE THE WAR",
+    "1_IN_5@fifth* BARRELS@world's",
+    "WENT@right THROUGH IT"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "The first time, ships kept *sailing*. The second time, Iran shut it **down**."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     55.9,
+     26.0,
+     120
+    ],
+    [
+     56.3,
+     26.3,
+     150
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "heads": [
+    [
+     "THE FIRST TIME",
+     "SHIPS KEPT",
+     "SAILING*"
+    ],
+    [
+     "THE SECOND TIME",
+     "IRAN SHUT",
+     "IT DOWN*"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      54.3,
+      25.9
+     ],
+     [
+      55.4,
+      26.1
+     ],
+     [
+      56.1,
+      26.45
+     ],
+     [
+      56.5,
+      26.5
+     ],
+     [
+      56.8,
+      26.0
+     ],
+     [
+      57.1,
+      25.3
+     ]
+    ],
+    "say": "ships",
+    "to": "sailing",
+    "ride": "tanker",
+    "w": 30
+   },
+   "stamps": [
+    {
+     "text": "SHUT",
+     "say": "shut",
+     "x": 600,
+     "y": 1060,
+     "size": 220,
+     "col": "red",
+     "rot": -0.08
+    }
+   ],
+   "marks": [
+    {
+     "at": [
+      56.4,
+      27.6
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": [
+    "Today? *Eighty* percent fewer ships than before the **war**."
+   ],
+   "kind": "count",
+   "bg": "lilac",
+   "n": 124,
+   "unit": "ship",
+   "leave": "eighty",
+   "stay": 25,
+   "from": 0.0,
+   "to": 0.5,
+   "key": "1 ship = 1 a day",
+   "head": [
+    "TODAY: 80%@eighty*",
+    "FEWER SHIPS THAN",
+    "BEFORE THE WAR"
+   ],
+   "credit": "At least 25 ships a day, Dec 17 to 23: UKMTO. The U.S. military counts more"
+  },
+  {
+   "say": [
+    "Gas did come back *down*. On New Year's Day, it was three **thirty-three**."
+   ],
+   "kind": "price",
+   "bg": "green",
+   "points": [
+    [
+     "September",
+     4.36
+    ],
+    [
+     "Jan 1",
+     3.33
+    ]
+   ],
+   "pre": "$",
+   "dec": 2,
+   "from": "come",
+   "to": "thirty",
+   "ride": "dollar",
+   "w": 300,
+   "unit": "Regular gas, a gallon: EIA and AAA",
+   "head": [
+    "GAS CAME@come BACK DOWN*",
+    "NEW YEAR'S DAY: $3.33@three*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Friday night, America hit Iran *again*."
+   ],
+   "kind": "map",
+   "style": "red",
+   "view": [
+    [
+     53.4,
+     32.6,
+     42
+    ],
+    [
+     53.4,
+     32.2,
+     50
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "FRIDAY NIGHT",
+    "AMERICA HIT",
+    "IRAN AGAIN*"
+   ],
+   "marks": [
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "name": "Tehran",
+     "look": "burst",
+     "r": 54,
+     "say": "hit"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "name": "Tabriz",
+     "look": "burst",
+     "r": 54,
+     "say": "iran"
+    },
+    {
+     "at": [
+      51.67,
+      32.65
+     ],
+     "name": "Isfahan",
+     "look": "burst",
+     "r": 54,
+     "say": "iran"
+    },
+    {
+     "at": [
+      59.61,
+      36.3
+     ],
+     "name": "Mashhad",
+     "look": "burst",
+     "r": 54,
+     "say": "again"
+    }
+   ]
+  },
+  {
+   "say": [
+    "The day before, oil had already jumped *seven* percent… to ninety dollars a **barrel**."
+   ],
+   "kind": "hero",
+   "bg": "blush",
+   "cut": "drum",
+   "w": 430,
+   "hit": "seven",
+   "head": [
+    "THE DAY BEFORE",
+    "OIL JUMPED 7%@seven*",
+    "TO $90@ninety* A BARREL"
+   ],
+   "labels": [
+    {
+     "text": "Brent crude, Thursday, December 31: $90.33",
+     "say": 0.5,
+     "y": 770,
+     "size": 30
+    }
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "And about *half* of what you pay at the pump… is **oil**."
+   ],
+   "kind": "bars",
+   "bg": "lilac",
+   "items": [
+    [
+     "Crude oil",
+     52,
+     "half"
+    ],
+    [
+     "Refining",
+     25,
+     "what"
+    ],
+    [
+     "Taxes",
+     12,
+     "pay"
+    ],
+    [
+     "Delivery and stations",
+     11,
+     "pump"
+    ]
+   ],
+   "suf": "%",
+   "head": [
+    "ABOUT HALF@half* OF",
+    "WHAT YOU PAY IS OIL@oil*"
+   ],
+   "credit": "A gallon of regular, September 2026: EIA",
+   "long": true
+  },
+  {
+   "say": [
+    "Oil trades again **Sunday** night."
+   ],
+   "kind": "sign",
+   "bg": "aqua",
+   "title": "OIL MARKET",
+   "h": 760,
+   "lines": [
+    {
+     "text": "CLOSED",
+     "say": 0.05,
+     "size": 120,
+     "strike": "again"
+    },
+    {
+     "text": "SUNDAY",
+     "say": "sunday",
+     "size": 130,
+     "hot": 1
+    },
+    {
+     "text": "6 PM EASTERN",
+     "say": "night",
+     "size": 92
+    }
+   ],
+   "head": [
+    "OIL TRADES AGAIN",
+    "SUNDAY* NIGHT"
+   ]
+  },
+  {
+   "say": [
+    "What will it be *this* time? A dime, or a **dollar**?"
+   ],
+   "kind": "split",
+   "panels": [
+    {
+     "head": [
+      "THIS TIME:",
+      "A DIME?*"
+     ],
+     "bg": "mint",
+     "cut": "dime",
+     "w": 300
+    },
+    {
+     "head": [
+      "OR A DOLLAR?*"
+     ],
+     "bg": "green",
+     "cut": "dollar",
+     "w": 760,
+     "x": 540
+    }
+   ]
+  },
+  {
+   "say": [
+    "Follow this page… for the answer on **Monday**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     -97,
+     39.5,
+     12.5
+    ],
+    [
+     -97,
+     39.5,
+     16.5
+    ]
+   ],
+   "fill": [
+    [
+     "United States of America",
+     "gold"
+    ]
+   ],
+   "head": [
+    "FOLLOW* FOR",
+    "THE ANSWER",
+    "ON MONDAY*"
+   ],
+   "long": true
+  }
+ ],
+ "cover": {
+  "scene": 1,
+  "head": [
+   "IRAN AND YOUR GAS*",
+   "DIME OR DOLLAR?"
+  ],
+  "set": {
+   "cut": "dollar",
+   "w": 820,
+   "bg": "violet"
+  }
+ },
+ "minute": true,
+ "post": {
+  "day": "2027-01-02",
+  "time": "6:00 PM",
+  "type": "TikTok, more than a minute; the scenes without \"long\" make Instagram's cut",
+  "title": "Iran and your gas: a dime or a dollar?",
+  "tiktok": "Will gas prices jump after the new U.S. strikes on Iran? June 2025: up 9 cents, and falling again four days later. March 2026: up a dollar in four weeks, after Iran shut the Strait of Hormuz. September averaged $4.36. By January 1, 2027, regular gas was back at $3.33. Crude oil is about half of what you pay at the pump, and Brent rose 7.1% to $90.33 on Thursday, the day before the strikes. Oil trades again Sunday at 6 PM Eastern. What's your guess: a dime or a dollar? Sources: AAA, U.S. Energy Information Administration, UKMTO, CBS News, PBS, NPR, Yahoo Finance. Photo: NASA, 2020. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #gasprices #iran #oilprices #straitofhormuz #worldnews",
+  "facts": [
+   "The short version's facts are in stories/2027-01-02-gas.json. Only in this long one:",
+   "$3.20 on June 27, 2025, four days after $3.22: AAA; Fox",
+   "$15 more a fill-up: a 15-gallon tank times $1.00",
+   "September 2026 average for regular: $4.36: EIA via Mansfield Energy and GlobalStatsIndex",
+   "About a fifth of the world's oil went through Hormuz before the war: EIA; CBS News",
+   "$3.33 on January 1, 2027: AAA; The Center Square",
+   "Brent crude rose 7.1% to $90.33 on Thursday, December 31: sources in stories/2027-01-01-iran.json",
+   "What a gallon of regular pays for, September 2026: crude oil 52%, refining 25%, taxes 12%, delivery and stations 11%: EIA, Gasoline and Diesel Fuel Update, via Mansfield Energy"
+  ],
+  "recheck": "Before it goes out: is oil trading still closed until Sunday 6 PM Eastern; has the Strait of Hormuz opened, closed or been hit since Friday; have the strikes stopped; AAA's average today. Fix the caption if a number moved. If a spoken line is no longer true, don't let it go out."
+ }
+}

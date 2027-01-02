@@ -1,0 +1,678 @@
+{
+ "id": "2027-01-03-plate-tt",
+ "series": "plate",
+ "tape": "MANHATTAN FOR RUN   TREATY OF BREDA, 1667   RUN: ABOUT 2 MILES LONG   NUTMEG: WORTH ITS WEIGHT IN GOLD",
+ "sounds": {},
+ "ask": {
+  "text": "SEND TO SOMEONE IN NEW YORK",
+  "y": 800
+ },
+ "scenes": [
+  {
+   "say": [
+    "The Dutch gave up *Manhattan* for a **nutmeg** island."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "fine": true,
+   "view": [
+    [
+     -77.0,
+     39.2,
+     30
+    ],
+    [
+     -74.6,
+     40.4,
+     95
+    ]
+   ],
+   "close_view": [
+    -73.9,
+    40.66,
+    340
+   ],
+   "far": 0.4,
+   "cuts": [
+    1.13,
+    1.96
+   ],
+   "fill": [
+    "United States of America"
+   ],
+   "head": [
+    "THE DUTCH GAVE UP",
+    "MANHATTAN*",
+    "FOR A NUTMEG ISLAND*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "manhattan"
+    },
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "name": "Manhattan",
+     "say": 0,
+     "dy": 74,
+     "size": 42
+    }
+   ],
+   "stamps": [
+    {
+     "text": "FOR NUTMEG",
+     "say": "nutmeg",
+     "x": 540,
+     "y": 1160,
+     "size": 140
+    }
+   ],
+   "push": 1.75
+  },
+  {
+   "say": [
+    "*This* one. It's called **Run**. About two miles long.",
+    "Back then, nutmeg grew *only* on these few islands."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "fine": true,
+   "view": [
+    [
+     122.5,
+     -2.5,
+     24
+    ],
+    [
+     129.55,
+     -4.45,
+     400
+    ]
+   ],
+   "arrive": "miles",
+   "fill": [
+    "Indonesia"
+   ],
+   "heads": [
+    [
+     "THIS ONE",
+     "RUN*",
+     "ABOUT 2@two MILES LONG"
+    ],
+    [
+     "NUTMEG GREW",
+     "ONLY HERE@only*"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      129.68,
+      -4.55
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "run"
+    },
+    {
+     "at": [
+      129.68,
+      -4.55
+     ],
+     "name": "Run",
+     "say": "run",
+     "dy": -74,
+     "size": 44
+    }
+   ],
+   "strips": [
+    {
+     "text": "THE BANDA ISLANDS, INDONESIA",
+     "say": "few",
+     "y": 1215
+    }
+   ]
+  },
+  {
+   "say": [
+    "And it was worth its weight in **gold**."
+   ],
+   "kind": "hero",
+   "bg": "green",
+   "cut": "coin-gold",
+   "hit": "gold",
+   "head": [
+    "WORTH ITS WEIGHT",
+    "IN GOLD*"
+   ]
+  },
+  {
+   "say": [
+    "Doctors swore it cured the *plague*. It **didn't**."
+   ],
+   "kind": "sign",
+   "bg": "lilac",
+   "title": "LONDON, THE 1600s",
+   "lines": [
+    {
+     "text": "NUTMEG",
+     "say": "doctors",
+     "size": 104
+    },
+    {
+     "text": "CURES THE PLAGUE",
+     "say": "cured",
+     "strike": "didn't",
+     "size": 74
+    }
+   ],
+   "head": [
+    "DOCTORS SWORE IT",
+    "CURED THE PLAGUE*",
+    "IT DIDN'T"
+   ],
+   "y": 600,
+   "h": 520,
+   "long": true
+  },
+  {
+   "say": [
+    "One penny's worth on the island… sold for six *hundred* pennies in **London**."
+   ],
+   "kind": "bars",
+   "bg": "blush",
+   "items": [
+    [
+     "Price on the island, in pennies",
+     1,
+     "penny's"
+    ],
+    [
+     "Price in London",
+     600,
+     "hundred"
+    ]
+   ],
+   "head": [
+    "1@one PENNY'S WORTH",
+    "SOLD FOR 600@six* PENNIES",
+    "IN LONDON*"
+   ],
+   "long": true,
+   "cut": "galleon-plain",
+   "w": 430,
+   "labels": [
+    {
+     "text": "Giles Milton, “Nathaniel's Nutmeg”: a pennyworth sold for 50 shillings",
+     "say": 1.0,
+     "y": 1235,
+     "size": 29
+    }
+   ]
+  },
+  {
+   "say": [
+    "So an English captain *held* it against the Dutch… for four **years**.",
+    "He had about *forty* men, and the islanders."
+   ],
+   "kind": "map",
+   "style": "red",
+   "fine": true,
+   "view": [
+    [
+     129.64,
+     -4.53,
+     330
+    ],
+    [
+     129.68,
+     -4.55,
+     560
+    ]
+   ],
+   "fill": [
+    "Indonesia"
+   ],
+   "heads": [
+    [
+     "AN ENGLISH CAPTAIN",
+     "HELD IT* AGAINST",
+     "THE DUTCH@dutch"
+    ],
+    [
+     "FOR 4@four YEARS*",
+     "ABOUT 40@forty* MEN",
+     "AND THE ISLANDERS"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      129.68,
+      -4.55
+     ],
+     "name": "Run",
+     "say": 0,
+     "dy": 62,
+     "size": 44
+    },
+    {
+     "at": [
+      129.2,
+      -4.26
+     ],
+     "look": "galleon",
+     "r": 84,
+     "say": "captain",
+     "w": 200
+    },
+    {
+     "at": [
+      130.16,
+      -4.23
+     ],
+     "look": "galleon",
+     "r": 84,
+     "say": "against",
+     "w": 200
+    },
+    {
+     "at": [
+      129.18,
+      -4.88
+     ],
+     "look": "galleon",
+     "r": 84,
+     "say": "dutch",
+     "w": 200
+    },
+    {
+     "at": [
+      130.15,
+      -4.9
+     ],
+     "look": "galleon",
+     "r": 84,
+     "say": "four",
+     "w": 200
+    }
+   ],
+   "labels": [
+    {
+     "text": "Nathaniel Courthope, 1616 to 1620",
+     "say": 0.5,
+     "y": 1400,
+     "size": 33
+    }
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "When he died, the Dutch *took* it… and cut down every nutmeg **tree**."
+   ],
+   "kind": "hero",
+   "bg": "turq",
+   "cut": "netherlands",
+   "w": 760,
+   "hit": "took",
+   "heads": [
+    [
+     "WHEN HE DIED",
+     "THE DUTCH",
+     "TOOK IT*"
+    ],
+    [
+     "AND CUT DOWN",
+     "EVERY NUTMEG",
+     "TREE*"
+    ]
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Then, in sixteen sixty-four, England *grabbed* Manhattan. No **battle**."
+   ],
+   "kind": "sign",
+   "bg": "lilac",
+   "title": "MANHATTAN",
+   "lines": [
+    {
+     "text": "NEW AMSTERDAM",
+     "say": "england",
+     "strike": "grabbed",
+     "size": 80
+    },
+    {
+     "text": "NEW YORK",
+     "say": "manhattan",
+     "hot": 1,
+     "size": 96
+    },
+    {
+     "text": "1664. NO BATTLE",
+     "say": "battle",
+     "size": 66
+    }
+   ],
+   "head": [
+    "1664@sixteen",
+    "ENGLAND GRABBED*",
+    "MANHATTAN"
+   ],
+   "y": 600,
+   "h": 640
+  },
+  {
+   "say": [
+    "The Dutch had bought it… for *sixty* guilders' worth of **goods**.",
+    "The famous twenty-four *dollars*."
+   ],
+   "kind": "count",
+   "bg": "violet",
+   "n": 60,
+   "unit": "coin-gold",
+   "key": "1 coin = 1 guilder",
+   "from": 0.2,
+   "to": "sixty",
+   "credit": "Pieter Schaghen's letter, November 1626",
+   "long": true,
+   "heads": [
+    [
+     "THE DUTCH HAD PAID@bought",
+     "60@sixty* GUILDERS'",
+     "WORTH OF GOODS"
+    ],
+    [
+     "THE FAMOUS",
+     "24@twenty",
+     "DOLLARS*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "So in sixteen sixty-seven, they signed a treaty. England kept **Manhattan**. The Dutch kept *Run*."
+   ],
+   "kind": "paper",
+   "bg": "turq",
+   "title": "TREATY OF BREDA, 1667",
+   "tool": "pen2",
+   "stamp": {
+    "text": "SIGNED",
+    "say": "signed",
+    "col": "green"
+   },
+   "heads": [
+    [
+     "1667@sixteen*",
+     "THEY SIGNED A TREATY"
+    ],
+    [
+     "ENGLAND KEPT",
+     "MANHATTAN*"
+    ],
+    [
+     "THE DUTCH",
+     "KEPT RUN*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "In the eighteen hundreds, Britain seized the islands… and shipped nutmeg trees to its *own* colonies."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     118,
+     -6,
+     12
+    ],
+    [
+     -34,
+     2,
+     12
+    ]
+   ],
+   "go": "shipped",
+   "arrive": "colonies",
+   "fill": [
+    "Indonesia"
+   ],
+   "heads": [
+    [
+     "EARLY_1800s@eighteen",
+     "BRITAIN SEIZED",
+     "THE ISLANDS*"
+    ],
+    [
+     "AND SHIPPED",
+     "NUTMEG TREES",
+     "TO ITS OWN COLONIES*"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      129.7,
+      -4.5
+     ],
+     "look": "burst",
+     "r": 46,
+     "say": "seized"
+    },
+    {
+     "at": [
+      129.7,
+      -4.5
+     ],
+     "name": "Banda Islands",
+     "say": 0,
+     "dy": 66,
+     "size": 36
+    },
+    {
+     "at": [
+      -61.68,
+      12.1
+     ],
+     "look": "burst",
+     "r": 46,
+     "say": "colonies"
+    },
+    {
+     "at": [
+      -61.68,
+      12.1
+     ],
+     "name": "Grenada",
+     "say": "colonies",
+     "dy": 66,
+     "size": 40
+    }
+   ],
+   "route": {
+    "pts": [
+     [
+      129.7,
+      -4.5
+     ],
+     [
+      115,
+      -11
+     ],
+     [
+      95,
+      -15
+     ],
+     [
+      70,
+      -24
+     ],
+     [
+      45,
+      -34
+     ],
+     [
+      20,
+      -38
+     ],
+     [
+      5,
+      -28
+     ],
+     [
+      -12,
+      -10
+     ],
+     [
+      -35,
+      4
+     ],
+     [
+      -61.7,
+      12.1
+     ]
+    ],
+    "say": "shipped",
+    "to": "colonies",
+    "ride": "galleon-plain",
+    "one": true,
+    "w": 16,
+    "rw": 230
+   }
+  },
+  {
+   "say": [
+    "One of them, *Grenada*, still has a nutmeg on its **flag**."
+   ],
+   "kind": "hero",
+   "bg": "blush",
+   "cut": "grenada-flag",
+   "w": 860,
+   "hit": "flag",
+   "head": [
+    "GRENADA* STILL HAS",
+    "A NUTMEG ON",
+    "ITS FLAG*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Today, Run has about two thousand people. Manhattan has **Wall Street**."
+   ],
+   "kind": "split",
+   "panels": [
+    {
+     "head": [
+      "RUN",
+      "ABOUT 2,000@two PEOPLE"
+     ],
+     "bg": "turq"
+    },
+    {
+     "head": [
+      "MANHATTAN",
+      "HAS WALL STREET*"
+     ],
+     "bg": "blue",
+     "cut": "coin-gold",
+     "w": 340
+    }
+   ],
+   "credit": "Run: N.Y. Times Upfront, 2024. A 2022 estimate: 1,572"
+  },
+  {
+   "say": [
+    "Send this to someone who lives in New *York*."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "fine": true,
+   "view": [
+    [
+     -74.5,
+     40.45,
+     110
+    ],
+    [
+     -73.9,
+     40.68,
+     330
+    ]
+   ],
+   "fill": [
+    "United States of America"
+   ],
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO LIVES IN",
+    "NEW YORK*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "york"
+    },
+    {
+     "at": [
+      -73.97,
+      40.78
+     ],
+     "name": "Manhattan",
+     "say": 0,
+     "dy": 74,
+     "size": 42
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 2,
+  "head": [
+   "GAVE UP MANHATTAN",
+   "FOR NUTMEG*"
+  ],
+  "set": {
+   "cut": "netherlands",
+   "w": 760,
+   "bg": "turq"
+  }
+ },
+ "minute": true,
+ "post": {
+  "day": "2027-01-02",
+  "time": "4:00 PM",
+  "type": "TikTok, more than a minute; the scenes without \"long\" make Instagram's cut",
+  "title": "They gave up Manhattan for nutmeg",
+  "tiktok": "In 1667 the Dutch gave up their claim to Manhattan and kept Run, a nutmeg island about two miles long in what is now Indonesia. Nutmeg then grew only in the Banda Islands, and doctors in Europe praised it as a cure for the plague. By historian Giles Milton's account, a pennyworth sold for 50 shillings in London: 600 pennies. Nathaniel Courthope held Run for England from 1616 to 1620 with about 40 men and the islanders. The Dutch conquest of the Banda Islands killed, enslaved or drove out most of the people who lived there. England took Manhattan in 1664, and the Treaty of Breda let each side keep what it held. The $24 is a 19th-century historian's conversion of the 60 guilders. Who do you know in New York? Sources: NASA JPL, The Irish Times, NBC News, The New York Times Upfront, History.com, Historic UK, Wikipedia. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #manhattan #nychistory #indonesia #geography #maps",
+  "facts": [
+   "The short version's facts are in stories/2027-01-03-plate.json. Only in this long one:",
+   "Doctors in Europe praised nutmeg as a cure for the plague: The Irish Times (on Giles Milton's 'Nathaniel's Nutmeg'); Everything Everywhere; Neatorama",
+   "A pennyworth there sold for 50 shillings (600 pennies) in London: Giles Milton via The Irish Times and Neatorama. Others put the markup lower (HowStuffWorks: nearly 6,000%), so the source is on screen",
+   "Nathaniel Courthope held Run for England from Dec 1616 to Oct 1620, about four years, with about 40 men (39 in most accounts, 30 in The Irish Times): Wikipedia; Open Library; Everything Everywhere",
+   "After his death the Dutch took Run and cut down its nutmeg trees: Wikipedia (Run); HowStuffWorks",
+   "The Dutch conquest of the Banda Islands killed, enslaved or drove out most of the people who lived there: Wikipedia (Dutch conquest of the Banda Islands). In the caption",
+   "60 guilders, Pieter Schaghen's letter of Nov 1626; $24 is a 19th-century historian's conversion: National Geographic; History.com; LiveScience",
+   "Nutmeg on Grenada's flag: CIA World Factbook; Wikipedia"
+  ],
+  "recheck": "Closed history: nothing to recheck."
+ }
+}

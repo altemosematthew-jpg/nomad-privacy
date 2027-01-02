@@ -1,0 +1,634 @@
+{
+ "id": "spare-alaska-tt",
+ "series": "plate",
+ "tape": "ALASKA   586,412 SQUARE MILES   $7.2 MILLION   UNDER 2¢ AN ACRE   ▼",
+ "sounds": {
+  "Seward's": "sˈuəɹdz",
+  "Seward": "sˈuəɹd"
+ },
+ "ask": "SEND TO SOMEONE WHO SOLD TOO EARLY",
+ "scenes": [
+  {
+   "say": [
+    "Russia sold **Alaska** for less than *two* cents an acre."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     -172,
+     60,
+     16
+    ],
+    [
+     -153,
+     63.5,
+     22
+    ]
+   ],
+   "close_view": [
+    -151.5,
+    62.6,
+    60
+   ],
+   "far": 0.62,
+   "cuts": [
+    "alaska",
+    "two"
+   ],
+   "fill": [
+    "Alaska",
+    [
+     "Russia",
+     "rose"
+    ]
+   ],
+   "head": [
+    "RUSSIA SOLD ALASKA*",
+    "FOR LESS THAN",
+    "2@two CENTS AN ACRE*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -190,
+      66.5
+     ],
+     "name": "Russia",
+     "say": 0,
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": [
+      -153,
+      64.6
+     ],
+     "name": "Alaska",
+     "say": 0,
+     "dy": 0,
+     "size": 44
+    },
+    {
+     "at": [
+      -150.5,
+      61.4
+     ],
+     "look": "burst",
+     "r": 54,
+     "say": "acre"
+    }
+   ]
+  },
+  {
+   "say": [
+    "It was far away, and almost impossible to *defend*.",
+    "*Britain* had already beaten Russia in one war… and it held **Canada**, right next door."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     -172,
+     60,
+     17
+    ],
+    [
+     -130,
+     61,
+     17
+    ]
+   ],
+   "go": "britain",
+   "arrive": "canada",
+   "fill": [
+    "Alaska"
+   ],
+   "then": {
+    "say": "canada",
+    "fill": [
+     "Alaska",
+     [
+      "Canada",
+      "gold"
+     ]
+    ]
+   },
+   "heads": [
+    [
+     "FAR AWAY",
+     "ALMOST IMPOSSIBLE",
+     "TO DEFEND*"
+    ],
+    [
+     "BRITAIN HELD CANADA*",
+     "RIGHT NEXT DOOR"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      -153,
+      65.2
+     ],
+     "name": "Alaska",
+     "say": 0.2,
+     "dy": 0
+    },
+    {
+     "at": [
+      -178,
+      57.5
+     ],
+     "name": "Bering Sea",
+     "say": 0.4,
+     "dy": 0
+    },
+    {
+     "at": [
+      -116,
+      62
+     ],
+     "name": "Canada",
+     "say": "canada",
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "At the closest point, the two countries are only *fifty-five* miles **apart**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "fine": true,
+   "view": [
+    [
+     -169.2,
+     65.4,
+     50
+    ],
+    [
+     -168.9,
+     65.75,
+     120
+    ]
+   ],
+   "fill": [
+    "Alaska",
+    [
+     "Russia",
+     "rose"
+    ]
+   ],
+   "head": [
+    "AT THE CLOSEST POINT",
+    "ONLY 55@fifty* MILES",
+    "APART*"
+   ],
+   "marks": [
+    {
+     "at": [
+      -171.3,
+      66.35
+     ],
+     "name": "Russia",
+     "say": 0.2,
+     "dy": 0,
+     "size": 40
+    },
+    {
+     "at": [
+      -166.6,
+      65.35
+     ],
+     "name": "Alaska",
+     "say": 0.3,
+     "dy": 0,
+     "size": 40
+    }
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "So it sold the whole thing to *America*… for seven point two **million** dollars."
+   ],
+   "kind": "paper",
+   "bg": "green",
+   "title": "The Alaska treaty",
+   "sign": "March 30, 1867",
+   "tool": "pen2",
+   "stamp": {
+    "text": "SOLD",
+    "say": "million"
+   },
+   "head": [
+    "SOLD TO AMERICA",
+    "$7.2@seven MILLION*"
+   ]
+  },
+  {
+   "say": [
+    "In today's money… about a hundred and thirty-five **million**."
+   ],
+   "kind": "count",
+   "bg": "aqua",
+   "n": 135,
+   "unit": "note",
+   "key": "1 note = $1 million",
+   "from": 0.3,
+   "to": "million",
+   "head": [
+    "IN TODAY'S MONEY",
+    "ABOUT $135@hundred*",
+    "MILLION*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "For a place more than *twice* the size of **Texas**."
+   ],
+   "kind": "bars",
+   "bg": "lilac",
+   "items": [
+    [
+     "Texas",
+     268597,
+     "place"
+    ],
+    [
+     "Alaska",
+     586412,
+     "twice"
+    ]
+   ],
+   "suf": " sq mi",
+   "head": [
+    "FOR A PLACE",
+    "MORE THAN TWICE*",
+    "THE SIZE OF TEXAS"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Critics called it *Seward's* **Folly**."
+   ],
+   "kind": "hero",
+   "bg": "blush",
+   "cut": "dome",
+   "hit": "folly",
+   "head": [
+    "CRITICS CALLED IT",
+    "“SEWARD'S FOLLY”*"
+   ],
+   "labels": [
+    {
+     "text": "Seward: Secretary of State",
+     "say": "seward's",
+     "x": 285,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "say": [
+    "Then Alaska switched *calendars*. Friday the sixth was followed by… Friday the **eighteenth**."
+   ],
+   "kind": "days",
+   "bg": "violet",
+   "pages": [
+    [
+     "OCTOBER",
+     "6",
+     "FRIDAY"
+    ],
+    [
+     "OCTOBER",
+     "18",
+     "FRIDAY"
+    ]
+   ],
+   "flip": "followed",
+   "heads": [
+    [
+     "THEN ALASKA SWITCHED",
+     "CALENDARS*"
+    ],
+    [
+     "FRIDAY THE 6TH@sixth",
+     "WAS FOLLOWED BY",
+     "FRIDAY THE 18TH@eighteenth*"
+    ]
+   ],
+   "long": true,
+   "labels": [
+    {
+     "text": "October 1867: from Russia's calendar to America's",
+     "say": 0.6,
+     "y": 790,
+     "size": 31
+    }
+   ]
+  },
+  {
+   "say": [
+    "And America didn't pay the bill… for more than a **year**."
+   ],
+   "kind": "paper",
+   "bg": "blue",
+   "title": "U.S. Treasury check",
+   "sign": "August 1, 1868",
+   "tool": "pen2",
+   "stamp": {
+    "text": "$7.2 MILLION",
+    "say": "year"
+   },
+   "head": [
+    "AMERICA DIDN'T PAY*",
+    "FOR MORE THAN",
+    "A YEAR*"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Until eighteen ninety-six… when *gold* was struck, just over the **border**."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     -146,
+     63.8,
+     30
+    ],
+    [
+     -140.2,
+     64.1,
+     95
+    ]
+   ],
+   "fill": [
+    "Alaska",
+    [
+     "Canada",
+     "rose"
+    ]
+   ],
+   "head": [
+    "UNTIL 1896@ninety",
+    "GOLD* STRUCK",
+    "JUST OVER THE BORDER"
+   ],
+   "marks": [
+    {
+     "at": [
+      -139.43,
+      64.06
+     ],
+     "name": "Klondike",
+     "look": "burst",
+     "r": 60,
+     "say": "gold"
+    },
+    {
+     "at": [
+      -143.2,
+      64.9
+     ],
+     "name": "Alaska",
+     "say": 0.2,
+     "dy": 0
+    },
+    {
+     "at": [
+      -137.6,
+      65.0
+     ],
+     "name": "Canada",
+     "say": 0.4,
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "say": [
+    "In nineteen fifty-nine, it became the *forty-ninth* **state**."
+   ],
+   "kind": "days",
+   "bg": "aqua",
+   "pages": [
+    [
+     "JANUARY",
+     "2",
+     "FRIDAY"
+    ],
+    [
+     "JANUARY",
+     "3",
+     "SATURDAY"
+    ]
+   ],
+   "flip": "became",
+   "head": [
+    "IN 1959@nineteen",
+    "THE 49TH@forty* STATE"
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "And since nineteen seventy-seven… *Alaska* has pumped more than eighteen **billion** barrels of oil."
+   ],
+   "kind": "count",
+   "bg": "turq",
+   "n": 18,
+   "unit": "drum",
+   "key": "1 drum = 1 billion barrels",
+   "from": "since",
+   "to": "billion",
+   "credit": "Trans-Alaska Pipeline, since June 20, 1977",
+   "heads": [
+    [
+     "SINCE@since 1977@seventy"
+    ],
+    [
+     "MORE THAN 18@eighteen",
+     "BILLION BARRELS*",
+     "OF OIL"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "It all runs down *one* pipeline. Eight hundred miles **long**."
+   ],
+   "kind": "map",
+   "style": "red",
+   "view": [
+    [
+     -149.0,
+     67.6,
+     24
+    ],
+    [
+     -148.0,
+     68.1,
+     30
+    ]
+   ],
+   "fill": [
+    "Alaska"
+   ],
+   "head": [
+    "ONE PIPELINE*",
+    "800@eight MILES",
+    "LONG*"
+   ],
+   "route": {
+    "pts": [
+     [
+      -148.6,
+      70.25
+     ],
+     [
+      -149.6,
+      68.1
+     ],
+     [
+      -150.2,
+      67.2
+     ],
+     [
+      -149.4,
+      65.9
+     ],
+     [
+      -147.6,
+      64.9
+     ],
+     [
+      -145.8,
+      63.9
+     ],
+     [
+      -145.5,
+      62.1
+     ],
+     [
+      -146.35,
+      61.1
+     ]
+    ],
+    "say": "runs",
+    "to": "miles",
+    "ride": "drum",
+    "w": 26,
+    "one": true
+   },
+   "marks": [
+    {
+     "at": [
+      -148.6,
+      70.25
+     ],
+     "name": "Prudhoe Bay",
+     "say": 0.2,
+     "dy": -52,
+     "size": 34
+    },
+    {
+     "at": [
+      -146.35,
+      61.1
+     ],
+     "name": "Valdez",
+     "say": "miles",
+     "dy": 56,
+     "size": 34
+    }
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "And every year, the oil money sends Alaskans a *check*. Last year? Twelve *hundred* dollars **each**."
+   ],
+   "kind": "hero",
+   "bg": "green",
+   "cut": "dollar",
+   "w": 800,
+   "hit": "hundred",
+   "heads": [
+    [
+     "THE OIL MONEY",
+     "SENDS ALASKANS",
+     "A CHECK*"
+    ],
+    [
+     "LAST YEAR?",
+     "$1,200@twelve* EACH"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "2026 dividend: $1,000 plus $200 for energy bills",
+     "say": "last",
+     "y": 820,
+     "size": 31
+    }
+   ],
+   "long": true
+  },
+  {
+   "say": [
+    "Send this to someone who sold something too **early**."
+   ],
+   "kind": "hero",
+   "bg": "blue",
+   "cut": "alaska",
+   "w": 860,
+   "hit": "early",
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO SOLD SOMETHING",
+    "TOO EARLY*"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 14,
+  "head": [
+   "SOLD: ALASKA",
+   "UNDER 2¢ AN ACRE*"
+  ],
+  "set": {
+   "cut": "alaska",
+   "w": 900,
+   "bg": "lilac"
+  }
+ },
+ "minute": true,
+ "post": {
+  "day": "2027-01-02",
+  "time": "10:00 AM",
+  "type": "TikTok, more than a minute; the scenes without \"long\" make Instagram's cut",
+  "title": "Russia sold Alaska for under 2 cents an acre",
+  "tiktok": "Russia sold Alaska to the United States in 1867 for $7.2 million, about $135 million in today's money: less than two cents an acre, for more than twice the size of Texas. That October, Alaska switched from Russia's calendar to America's, and Friday the 6th was followed by Friday the 18th. The U.S. didn't pay until August 1, 1868. Critics called it Seward's Folly, until gold was struck just over the border in 1896. Alaska became the 49th state on January 3, 1959. Since 1977 more than 18 billion barrels of oil have gone down the 800-mile Trans-Alaska Pipeline, and in 2026 every eligible resident got $1,200 from the state. Who do you know who sold something too early? Sources: U.S. National Archives, State Department, Library of Congress, National Park Service, IFLScience, Petroleum News, Alaska Department of Revenue, Wikipedia. Photos: Architect of the Capitol, National Park Service, Wikimedia Commons. Maps: Natural Earth, NOAA. Narrated by an AI voice. Not financial advice. #alaska #alaskahistory #russia #geography #maps",
+  "facts": [
+   "The short version's facts are in stories/spare-alaska.json. Only in this long one:",
+   "55 miles between the mainlands at the narrowest part of the Bering Strait: National Park Service; WorldAtlas",
+   "$7.2 million is about $135 million today: Wikipedia ($136 million in 2025); Everything Everywhere ($133 million)",
+   "Texas 268,597 and Alaska 586,412 square miles when bought: U.S. Census Bureau; Wikipedia",
+   "Friday, October 6, 1867 was followed by Friday, October 18, 1867, because the calendar and the date line changed: IFLScience; Wikipedia (Department of Alaska); Now I Know",
+   "Paid by a Treasury warrant dated August 1, 1868: National Archives; Library of Congress",
+   "49th state on January 3, 1959: History Today; National Archives",
+   "Trans-Alaska Pipeline, 800 miles, Prudhoe Bay to Valdez: Alyeska Pipeline Service Company; Wikipedia",
+   "2026 dividend $1,200: $1,000 plus $200 energy relief: Polity Atlas; SuperMoney"
+  ],
+  "recheck": "Closed history: nothing to recheck. 'Last year' for the 2026 dividend is right through 2027."
+ }
+}
