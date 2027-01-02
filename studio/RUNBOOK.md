@@ -1,6 +1,6 @@
 # The Gilded Ticker: the daily post, start to finish
 
-One post a day at 6 PM, plus an extra on Tue, Wed and Fri (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
+Two reels a day, at 10:00 AM and 6:00 PM Central (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
 The scheduled task's prompt wins where it differs from this file. `MANUAL.md` has the full style guide; this file has what a run needs.
 
 **Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads (the news check is 2 or 3 of them), 4 looks at a picture sheet, 45 tool calls. Twice that on the rare day a new spare is built too. Never post twice to catch up.
@@ -11,18 +11,18 @@ The scheduled task's prompt wins where it differs from this file. `MANUAL.md` ha
 | Mon, Thu, Sat, Sun | **Plate**: a true, old story about a place and its money. First choice: a country that lost, sold, swapped or never had something you can see on a map (a coast, an island, a border), **and that is in the news today** (section 3) | `plate` |
 | Tue, Wed, Fri | **Dispatch**: one real world event from the last 48 hours, out of the day's biggest (section 3), on a map: two named powers, and what it does to money, food, fuel or a border | `dispatch` |
 | Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
-| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The two already scheduled (Jan 2 and Jan 3, 11:10 AM) still go out | `cards.py` |
+| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The two already scheduled (Jan 2 and Jan 3, now 2:00 PM) still go out | `cards.py` |
 
-All of them go out at **6:00 PM Central** (extras: 11:10 AM). If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
+This table is for the day's own post, at **6:00 PM Central**. The morning reel, at **10:00 AM Central**, is always a Plate. If the afternoon run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
 **No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
 Big news jumps the queue: when one story about a border, a port, a strait, oil, gold, trade or a deal leads the papers in ten or more countries, it is today's post whatever the weekday says. On a slow day make a Plate. Weak news is worse than an old story.
 
-**Two posts on Tue, Wed and Fri (the owner asked for more posting on Dec 31, 2026).** Those days also get an **extra**: a Plate at **11:10 AM Central**. The evening task "Gilded Ticker extra reel" builds it the night before (Mon, Tue, Thu). It is a trial until the Sunday review on Jan 17, 2027.
-- An extra has `"extra": true` and `"time": "11:10 AM"` in the log. It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
-- Only the evening task builds extras. The afternoon run leaves them alone: never move, replace or make up for one. No extra that day is fine.
-- The extra never uses the spare. It takes the second or third story of the day and leaves the first to the 6:00 PM post, which is made later and never repeats the extra's country, object or colours.
-- Extras stay out of the calendar sheet, which has one row a day.
-- On Jan 10 and Jan 17 compare extras with 6 PM Plates, views per reel with the weeks before, and followers. Tell the owner whether to keep them; the change is his to make.
+**Two reels every day, 10:00 AM and 6:00 PM** (the owner's decision on Jan 1, 2027: "can you analyze peak times for traffic and post at these times can you do two reels per day spread out?"). Why these hours: in Metricool's hours for this time zone 10 AM comes first on all seven days and 6 PM is the second peak (66 to 97% of it; 2 PM has 56 to 68%). Metricool doesn't say whether those are his own followers. His own world stories agree: posted from 9 to 10:30 AM they had a median of 257 views (7 reels), from 11 AM to noon 123 (15), at 6 PM 183 (6). His five biggest reels all went out between 9:21 and 10:11 AM or just after 6 PM. Two big studies (Iconosquare, Buffer) call weekday mornings weak for reels and evenings strong, so the morning slot still has to prove itself.
+- The evening task "Gilded Ticker 10 AM reel" builds the morning reel the night before, every night. It has `"extra": true` and `"time": "10:00 AM"` in the log (11:10 AM and other times are from before Jan 2, 2027). It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
+- Only the evening task builds morning reels. The afternoon run leaves them alone: never move, replace or make up for one. No morning reel that day is fine: a weak one costs more than a missing one.
+- The morning reel never uses the spare. It takes the second or third story of the day and leaves the first to the 6:00 PM post, which is made later and never repeats the morning's country, object or colours.
+- Morning reels stay out of the calendar sheet, which has one row a day.
+- On Jan 10 and Jan 17 compare 10 AM with 6 PM (median views a reel), views a day with the one-reel days before (median 190), and follows. Tell the owner plainly whether two a day beat one, and whether the morning reel should move to another hour or stop. The change is his to make.
 
 ## 2. Look first (2 minutes)
 ```
@@ -31,7 +31,7 @@ cat studio/log/posts.json | tail -60 ; cat studio/LEARNINGS.md
 Then read what is really scheduled and published (`getScheduledPosts` from three days ago to eight days ahead) and put the real status in the log. `PUBLISHED` with a warning usually means the first comment is missing.
 
 **What this run does:**
-1. **Today has nothing scheduled or published.** If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
+1. **Today's 6:00 PM slot is empty** (a morning reel doesn't count). If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
 2. **No spare exists** (the task's prompt says what it is) once today is covered: build it. This is the only second build a run may do.
 3. **Today is covered and the spare exists.** Update the log and stop. That is a good day. Nothing else is built ahead any more (since Jan 1, 2027): a post made on its own day can follow that day's news.
 
@@ -98,7 +98,7 @@ They decide how far a reel goes. "331 to nothing" opened with a number over one 
 ### The two strips
 50 reels got 0 sends. People leave after 7 to 14 seconds and the spoken send line comes in the last four, so almost nobody heard it. Since Jan 1, 2027 every plan has, at the top level:
 - **`"ask": "SEND TO SOMEONE WHO SOLD TOO EARLY"`**: 38 letters or fewer, capitals, the same person as in the spoken line. The studio lays it under the headline from about second 6 to 11: gold, with a paper plane. To move it: `{"text":"...","from":6.5,"to":11,"y":760}`.
-- **`"more"`**: the cream strip in the last scene. By itself it says FOLLOW FOR TOMORROW'S MAP STORY. When tomorrow's post is already scheduled, name it: `"more": "TOMORROW: WHO LOST MANHATTAN"`.
+- **`"more"`**: the cream strip in the last scene. By itself it says FOLLOW FOR THE NEXT MAP STORY. When the next post is already scheduled, name it: `"more": "TONIGHT: WHO LOST ALASKA"`.
 - Look at both on the sheet: `look $S 7,9,<last second - 1>`. Nothing may lie under them. `check` calls a missing send strip a problem.
 - A reel that is already finished gets them with `src/addcall.py`, without touching its sound.
 
@@ -157,7 +157,7 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 1. The claim in plain words people would type into the search box, with the place names. Put the names in the first 125 characters or so: that is all they see before "more". A news peg is named here too.
 2. The send line, by itself: "Send this to someone who ...".
 3. Two or three short paragraphs with exact numbers, dates and the other causes.
-4. One reason to follow: "Follow for tomorrow's map: the Dutch, Manhattan and a nutmeg island." If tomorrow's post doesn't exist yet: "A new map story every day at 6 PM Central. Follow for tomorrow's."
+4. One reason to follow: "Two new map stories every day, 10 AM and 6 PM Central. Follow for tonight's: Russia, Alaska and two cents an acre." If the next post doesn't exist yet, the second sentence is "Follow for the next one."
 5. `Sources: ...` with photo and map credits (`Maps: Natural Earth and NOAA relief.`), `Narrated by an AI voice.` on narrated reels, `Not financial advice.` whenever money or markets appear.
 6. **Five hashtags, never more** (Instagram's own limit). They are labels, not fuel: the words in the caption and on screen matter more. Two or three for the places or things in the reel, one that its fans follow (#nychistory, #alaskahistory, #oilprices), then `#geography #maps` for a Plate, `#geopolitics #worldnews` for a Dispatch, `#geopolitics #economics` when money is the story. Never #viral, #fyp, #news, #politics or #stocks.
 
@@ -165,7 +165,7 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 
 1. Upload to the month's media branch, plain push, never `main`, never force:
    `bash studio/src/host.sh work/out/<id>.mp4 work/out/<id>-cover.jpg` prints the public links.
-2. Schedule it for 6:00 PM America/Chicago with Metricool's `createScheduledPost`: `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoThumbnailUrl` = the cover link, `firstCommentText`, provider instagram, `autoPublish` true. Pictures: `{"type":"POST"}` and up to 10 links.
+2. Schedule it for its slot, 10:00 AM or 6:00 PM America/Chicago, with Metricool's `createScheduledPost`: `instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `videoThumbnailUrl` = the cover link, `firstCommentText`, provider instagram, `autoPublish` true. Pictures: `{"type":"POST"}` and up to 10 links.
 3. Read it back (`getScheduledPosts`): right time, media attached, label on.
 
 **There is no monthly limit.** He is on Metricool's Starter plan (seen on his Plans and billing page on Dec 24, 2026), and Starter posting is unlimited. Its next payment is January 22, 2027. If posts start failing with "You have reached your Metricool account limit", that plan has ended and the free one publishes only 20 posts a calendar month. Then send the owner the finished video and cover with SendUserFile and tell him the plan ended. Never buy, change or cancel a plan, never delete a post to free a slot, never work around a limit.
@@ -176,9 +176,9 @@ Only public domain, CC0 or CC BY (credit it). Good places: Wikimedia Commons, NA
 The shell can't open most sites, so the cloud browser fetches the pictures:
 1. Search: open `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=14&gsrsearch=filetype:bitmap+<words>&prop=imageinfo&iiprop=size|extmetadata&iiextmetadatafilter=LicenseShortName|DateTimeOriginal|Artist&format=json&formatversion=2`. It gives names, sizes and licences. Don't open the normal search page, it's huge.
 2. Look: open `https://commons.wikimedia.org/wiki/Special:FilePath/<File_name>?width=2560` and take a screenshot.
-3. Take it sharp: `browser_take_screenshot` with `region` [x0,y0,x1,y1] in a 9 to 16 shape (558 wide by 992 high fills it) and `scale` 2. The answer names the file; copy it to `assets/photos/<name>.jpg`.
+3. Take it sharp, in two halves: `browser_take_screenshot` with `region` [x0,0,x0+558,496] and then [x0,496,x0+558,992], both with `scale` 2.5 in a 1488 by 992 window. The answers name the files; stack them with `cv2.vstack` into `assets/photos/<name>.jpg` (1162 by 2066). One picture of the whole height comes back half as sharp.
 4. One page every 7 seconds. "Too many requests" means wait two minutes, then ask once.
-Paint out brand names, number plates and lettering, and say so in the credits. If the browser isn't there, use what `assets/photos/` and `assets/cut/` already have.
+A Getty, AP or other agency mark on a picture means it isn't free, whatever the licence line says: leave it. A picture of something similar is fine when the label says so ("A gusher like it: Texas, 1901"). Paint out brand names, number plates and lettering, and say so in the credits. If the browser isn't there, use what `assets/photos/` and `assets/cut/` already have.
 - Photo: put the path in a `photo` scene with `note` "place, year".
 - New object: `python3 -I src/cutout.py <picture> <name> [x0,y0,x1,y1]`, then look at the preview it writes.
 

@@ -5,7 +5,8 @@ Starting points, not facts. Check every number in two sources before it goes in 
 Find the day's big stories (RUNBOOK section 3), then the country in this list. "Seen" = good sources seen on Jan 1, 2027: 2 is two, 1 is one, 0 is from memory. Every one still needs two sources opened in the run that builds it.
 | In the news | The true story behind it | A first line | Seen |
 |---|---|---|---|
-| Iran, oil price | On May 28, 1901 William D'Arcy got the oil rights to nearly all of Iran for 60 years: 20,000 pounds cash, 20,000 in shares, 16% of the profits | One man got Iran's oil for twenty thousand pounds. | 2 |
+| ~~Iran, oil price: D'Arcy gets Iran's oil, 1901~~ | Built for Jan 2, 2027, 10:00 AM | | |
+| Iran again | In 1953 a coup backed by the CIA and MI6 removed the prime minister who had taken Iran's oil back from BP; the CIA said so itself in 2013. In 1954 BP returned with 40% | The CIA helped topple a government over this oil. | 2 |
 | Canada, tariffs | In the Treaty of Paris, Feb 10, 1763, France gave up Canada and kept its sugar islands, Guadeloupe first | France gave up Canada to keep a sugar island. | 2 |
 | Mexico, the border | Gold was found in California on Jan 24, 1848. Mexico signed it away on Feb 2, nine days later. Nobody at the table knew | Mexico signed away California. Nobody knew about the gold. | 2 |
 | Mexico, Germany | The Zimmermann telegram, Jan 16, 1917: join us and get back Texas, New Mexico and Arizona | Germany once offered Mexico Texas. | 2 |

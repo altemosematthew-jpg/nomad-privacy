@@ -207,7 +207,7 @@
  {
   "id": "2026-12-31-pictures",
   "date": "2027-01-03",
-  "time": "11:10 AM",
+  "time": "2:00 PM",
   "series": "pictures",
   "title": "Isn't China",
   "first_line": "America's biggest foreign lender isn't China",
@@ -221,12 +221,13 @@
    "IBTimes UK, Dec 19, 2026 (national debt)"
   ],
   "poster": "metricool",
-  "post_id": 496704252,
+  "post_id": 498732543,
   "status": "PENDING",
   "plan": "stories/2026-12-31-pictures.json",
   "note": "Built ahead on Dec 24. Moved on Dec 31 from 6 PM that day to Sunday Jan 3, 11:10 AM, to give the best hour to a reel. It is an extra. Jan 3's own 6 PM Plate (2027-01-03-plate) was built and scheduled on Dec 31.",
   "extra": true,
-  "checked": "2027-01-01 4:11 PM CT: still scheduled for Jan 3, 11:10 AM."
+  "checked": "2027-01-01 7:58 PM CT: moved from 11:10 AM to 2:00 PM on the same day, because the morning reel now goes out at 10:00 AM. Nothing else changed.",
+  "uuid": "6034438708661864176"
  },
  {
   "id": "spare-alaska",
@@ -266,7 +267,7 @@
  {
   "id": "2027-01-02-pictures",
   "date": "2027-01-02",
-  "time": "11:10 AM",
+  "time": "2:00 PM",
   "series": "pictures",
   "title": "Less than a third",
   "first_line": "China has less than a third of America's gold",
@@ -284,12 +285,12 @@
    "WorldStats (IMF data ranked by the World Gold Council)"
   ],
   "poster": "metricool",
-  "post_id": 498608108,
+  "post_id": 498732528,
   "uuid": "1635601694997630338",
   "status": "PENDING",
   "plan": "stories/2027-01-02-pictures.json",
   "note": "Built ahead on Dec 27. A dated snapshot: China at the end of November, Russia at the end of September, the others latest reported. China's December figure comes out about Jan 7, after this goes out. The calendar's idea for this day was an oil barrel; oil was posted on Dec 24 and 26, so it went to gold. Moved on Jan 1 from 6:00 PM to 11:10 AM, at the owner's request, to give the best hour to the Alaska reel. It counts as an extra.",
-  "checked": "2027-01-01 6:10 PM CT: read back, scheduled for Jan 2, 11:10 AM.",
+  "checked": "2027-01-01 7:58 PM CT: moved from 11:10 AM to 2:00 PM on the same day, because the morning reel now goes out at 10:00 AM. Nothing else changed.",
   "extra": true
  },
  {
@@ -385,7 +386,7 @@
  {
   "id": "2027-01-03-plate",
   "date": "2027-01-03",
-  "time": "6:00 PM",
+  "time": "10:00 AM",
   "series": "plate",
   "title": "Manhattan for a nutmeg island",
   "first_line": "The Dutch gave up Manhattan for a nutmeg island.",
@@ -402,7 +403,7 @@
    "Wikipedia, Run (island)"
   ],
   "poster": "metricool",
-  "post_id": 498640210,
+  "post_id": 498732564,
   "uuid": "3973308627281593313",
   "status": "PENDING",
   "seconds": 35.0,
@@ -413,10 +414,11 @@
   ],
   "opening": "new: map, two cuts, FOR NUTMEG stamp; first sentence 2.7 s, movement 5.7 2.6 2.8",
   "note": "Built ahead on Dec 31, 2026, 3:45 to 4:30 PM CT: today's 6 PM post and the spare were both in place. Closed history, so it was scheduled at once; read back: Jan 3, 6:00 PM, video and cover attached, AI label on. NO REAL PHOTOS: this run had no browser, the shell can't reach Wikimedia or NASA (the proxy answers 403) and the page reader's picture downloads wait for an approval nobody gives. Maps and objects only, like the Dec 25 to 28 Plates. Free NASA pictures found for a later run that can download them: Run from space (PIA22133, ASTER, Jan 5 2016) and Manhattan from the space station (ISS039-E-18538, May 5 2014). The swap is the popular telling; the treaty let each side keep what it held, and the reel and caption say so. The listener missed a word in 'made it official', so the line became 'signed a treaty'; after that every line was heard as written. New objects: coin-gold (the coin, tinted) and netherlands. A route that runs west prints its tape text upside down, so this one is a thin line (w 16). The dark frame at 21.2 s on the check sheet is the cut into the world map: one tenth of a second, measured. Left out, one source each: the 6,000 percent markup, lights only at night, the street named Jalan Manhattan, the day July 31, Ceylon and Singapore. Research: 3 searches and 9 page reads. On Jan 1 the two strips were laid over the finished picture (src/addcall.py, sound untouched), and the caption got the send line second, a reason to follow and new tags.",
-  "checked": "2027-01-01 6:37 PM CT: read back after the change: Sun Jan 3, 6:00 PM, new video, same cover and first comment, AI label on.",
+  "checked": "2027-01-01 7:58 PM CT: moved from 6:00 PM to 10:00 AM: it is Sunday's morning reel. The caption's follow line now says two stories a day. The 6:00 PM slot on Jan 3 is open for the afternoon run.",
   "ask": "SEND TO SOMEONE IN NEW YORK",
   "more": "FOLLOW FOR TOMORROW’S MAP STORY",
-  "peg": null
+  "peg": null,
+  "extra": true
  },
  {
   "id": "2027-01-01-plate-extra",
@@ -533,5 +535,51 @@
   "note": "Asked for by the owner at 6:52 PM CT, about 90 minutes after the strikes began: 'Make a post and post it asap that's high quality about u.s. bombing iran'. Third reel of the day, so it's an extra and read on its own. Built in 18 minutes. Three new public domain photos: tomahawk-2017 (U.S. Navy, USS Ross), hormuz-night and hormuz-space (NASA). Claims by each military are labelled. No deaths mentioned. Words avoided: 'bombed' (the U.S. didn't say whether bombers took part). First reel made with the new send and follow strips built in.",
   "checked": "2027-01-01 7:08 PM CT: facts rechecked against CNN, PBS/AP and ABC just before scheduling. 7:15 PM CT: published, with cover, first comment and AI label.",
   "url": "https://www.instagram.com/reel/DhrK6iZiMFs/"
+ },
+ {
+  "id": "2027-01-02-iran-oil",
+  "date": "2027-01-02",
+  "time": "10:00 AM",
+  "extra": true,
+  "series": "plate",
+  "title": "One man got Iran's oil",
+  "first_line": "One man got Iran's oil for twenty thousand pounds.",
+  "bg": "sea map, night (photo), blue map, turq, blue, night (photos), lilac, red map, green; cover green",
+  "object": "oil drum on the cover and at the end; Tower Bridge, gusher and battleship photos",
+  "topic": "William D'Arcy's concession, Persia 1901, George Reynolds, oil at Masjed Soleyman May 26 1908, Anglo-Persian Oil Company, BP, nationalized 1951",
+  "sources": [
+   "Concession signed May 28, 1901, 60 years, all of Persia except five northern provinces, 480,000 sq mi: Encyclopaedia Iranica; AAPG Explorer; U.S. State Department, FRUS 1920 (text of the concession)",
+   "About three quarters of the country: Dartmouth World Outlook (Natalia Henry); 480,000 of about 636,000 sq mi",
+   "£20,000 cash, £20,000 in shares, 16% of net profits: Encyclopaedia Iranica; AAPG Explorer; GEO ExPro",
+   "D'Arcy a millionaire by 1886 (Mount Morgan gold mine): Iranica; based in London: AAPG, Australian Dictionary of Biography; never visited Persia: Iranica, AAPG, EBSCO, Grace's Guide",
+   "May 1908 telegram to stop, money run out, Reynolds kept drilling: Wikipedia (George Bernard Reynolds), GEO ExPro, Grace's Guide (BP), AAPG. They differ on his answer: none (AAPG), cabled back (GEO ExPro), waited for a letter (Iran Daily)",
+   "Oil at about 4 AM, May 26, 1908, 1,180 feet, Masjed Soleyman: Iranica; BP via Hydrocarbon Processing; GEO ExPro; AAPG (EBSCO says 4 PM: outlier)",
+   "British government 51% in 1914, about £2 million, navy supply deal: bp.com; Dartmouth World Outlook; Iranica (£2.2 million)",
+   "HMS Queen Elizabeth burned only oil: Grace's Guide; Dominion newspaper, Dec 2, 1913; Queen Elizabeth supplement (Faircount)",
+   "Anglo-Iranian 1935, British Petroleum 1954, BP today: bp.com; Wikipedia",
+   "Nationalized 1951: Iranica (royal assent May 1); bp.com. Coup Aug 1953, CIA and MI6, acknowledged Aug 2013: National Security Archive; Al Jazeera; Dawn",
+   "BP 40% of the 1954 consortium: Wikipedia (Consortium Agreement of 1954; Abadan Crisis)",
+   "U.S. and Israel struck Iran Friday Jan 1, 2027: NPR; AP via PBS; CNN"
+  ],
+  "peg": {
+   "news": "U.S. and Israel strike Iran",
+   "date": "2027-01-01",
+   "countries": null
+  },
+  "ask": "SEND TO SOMEONE WHO FILLS UP AT BP",
+  "more": "FOLLOW FOR THE NEXT MAP STORY",
+  "poster": "metricool",
+  "post_id": 498742142,
+  "uuid": "7236814314238724658",
+  "status": "PENDING",
+  "seconds": 35.6,
+  "plan": "stories/2027-01-02-iran-oil.json",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/dfaa309b9c03e481299d80fc7dcbac51442cfbd1/01/2027-01-02-iran-oil.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/dfaa309b9c03e481299d80fc7dcbac51442cfbd1/01/2027-01-02-iran-oil-cover.jpg"
+  ],
+  "opening": "new: map, Iran in gold, 1901 stamp, two cuts (1.13 and 2.13 s); first sentence 3.0 s, movement 3.3 1.6 2.6",
+  "note": "First reel of the two-a-day plan (10:00 AM and 6:00 PM), made in the chat on Jan 1. Four new public domain photos: london-tower-bridge-1890s, iran-first-well (small file, used as a print), gusher-texas-1901 (labelled as Texas), hms-queen-elizabeth-1915. Another photo of the well carried a Getty mark and was left out.",
+  "checked": "2027-01-01 8:06 PM CT: scheduled for Sat Jan 2, 10:00 AM with cover, first comment and AI label."
  }
 ]

@@ -479,7 +479,7 @@ class Story:
             a=dict(text=a) if isinstance(a,str) else a; t0=float(a.get("from",6.2)); k=s.CK.scene(t0)
             if "from" not in a and s.T[k+1]-t0<2.6 and k+1<n_-1: k+=1; t0=s.T[k]+.45
             s.ask=(a["text"],t0,min(float(a.get("to",t0+4.8)),s.T[k+1]-.3),a.get("y",s.under(k)))
-        m=s.J.get("more","FOLLOW FOR TOMORROW’S MAP STORY" if a else None)
+        m=s.J.get("more","FOLLOW FOR THE NEXT MAP STORY" if a else None)
         if m: m=dict(text=m) if isinstance(m,str) else m; s.more=(m["text"],s.T[n_-1]+min(1.1,.34*(s.total-s.T[n_-1])),1e9,m.get("y",s.under(n_-1)))
         if g is not False and os.path.exists(A+"cut/logo.png"):   # the mark, stuck on near the end
             g=g if isinstance(g,dict) else {}; x=s.C[-1]; s.sign=(Cut("logo",g.get("w",196),edge=0,con=1.),g.get("x",884),g.get("y",x.bot+150),x.t0+min(1.1,.42*x.n)); x.ev(s.sign[3],"pop",.3)

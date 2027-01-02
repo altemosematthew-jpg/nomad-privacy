@@ -16,7 +16,7 @@ Updated Jan 1, 2027. The owner asked for the best possible, research first, alwa
 - One reel that day: 190 views a day (median of 15 days). Two: 159 (16 days). Three: 265 (one day). The second reel was nearly always a stock list, so this shows that weak reels don't help, not that two good ones hurt.
 - 12 reels in the week of Nov 30 got 1,068 views. 4 in the week of Dec 21 got 1,286. All three hits were the only reel of their day.
 - **Weekends look twice as good.** Same hour (11:41 AM, Nov 21 to Dec 10), world stories: four weekend reels had a median of 218 views, nine weekday ones 116. Only two weekends, so a lead. Big studies disagree with each other about weekends.
-- Proposed to the owner on Jan 1, waiting for his answer: move the 11:10 AM extras from Tue, Wed, Fri to Sat and Sun. Until he says yes, nothing changes.
+- **The owner decided on Jan 1: two reels every day from Jan 2, at 10:00 AM and 6:00 PM.** Metricool: 10 AM is the top hour all seven days, 6 PM the second peak. His world stories by hour: 9 to 10:30 AM median 257 views (7 reels), 11 AM to noon 123 (15), 6 PM 183 (6). Iconosquare and Buffer find weekday mornings weak. Judge on Jan 10 and 17: views a reel at 10 AM against 6 PM, views a day against 190.
 ## Changed on Jan 1, 2027: each change has its own number to move
 | Change | Number it should move | Before |
 |---|---|---|
@@ -26,7 +26,7 @@ Updated Jan 1, 2027. The owner asked for the best possible, research first, alwa
 | Every story starts from the day's biggest news (`peg` in the log) | people reached | about 130 a reel |
 | Tags: places, one niche tag, then #geography #maps | little: a few percent at best | |
 - Reels from Jan 2 on are the new group. Read them on Jan 10 and Jan 17, when they are three days old. Fewer than ten prove nothing.
-- Leave the rest alone until then: voice, 6 PM, length, look. Extras (11:10 AM) are their own group.
+- Leave the rest alone until then: voice, the two hours, length, look. Morning reels (10:00 AM, `extra`) are their own group.
 ## This week's change (one at a time from here on, chosen on Sundays)
 - The five above. Next one to be chosen on Jan 10.
 ## What Instagram itself says (looked up Jan 1, 2027)
