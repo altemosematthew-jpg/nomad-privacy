@@ -296,6 +296,7 @@ class Land:
             for cc in {q for _,q in hl}: k=mask([n for n,q in hl if q==cc]); H_=(hot if cc is None else np.array(COL[cc][::-1],np.float32)*255)*(.86+.14*dt)*(1+.45*d); o=o*(1-k)+H_*k
         b1=mask(G,2.2); o=o*(1-.55*b1)+brd*.55*b1
         if hl: b2=mask(names,6.); cr=np.array(CREAM[::-1],np.float32)*255; o=o*(1-b2)+cr*b2
+        e=np.maximum(np.clip((lat-81.5)/2.2,0,1) if lat1>=83.9 else 0*lat,np.clip((-69.5-lat)/7.5,0,1) if lat0<=-77.9 else 0*lat); e=(e*e*(3-2*e)).astype(np.float32)[:,None,None]; o=o*(1-e)+sea*e   # the world ends before a tall frame does: at the poles it melts into flat sea, or its last row smears into stripes
         s.dim=np.clip(o,0,255).astype(np.uint8)
 def boxof(keys,cy,m=.06):
     x0=min(k[0]-W/2/k[2] for k in keys); x1=max(k[0]+W/2/k[2] for k in keys); y0=min(merc(k[1])-(H-cy)/k[2] for k in keys); y1=max(merc(k[1])+cy/k[2] for k in keys); a,b_=(x1-x0)*m,(y1-y0)*m; return (x0-a,float(inv_merc(y0-b_)),x1+a,float(inv_merc(y1+b_)))
@@ -473,9 +474,18 @@ class Story:
         for p in s.P:
             if p["kind"] not in KIND: raise SystemExit(f"no scene kind called {p['kind']}. Kinds: {', '.join(KIND)}")
             if p.get("bg","violet") not in PAL: raise SystemExit(f"no colour called {p['bg']}. Colours: {', '.join(PAL)}")
-        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; s.open=shots(s.C[0]) if s.D and s.D[0] else None; g=s.J.get("sign",False); s.sign=None
+        s.C=[Ctx(s,k) for k in range(len(s.P))]; s.D=[KIND[x.p["kind"]](x) if only is None or k in only else None for k,x in enumerate(s.C)]; s.open=shots(s.C[0]) if s.D and s.D[0] else None; g=s.J.get("sign",False); s.sign=None; s.ask=s.more=None; a=s.J.get("ask"); n_=len(s.P)
+        if a:   # the send line, while people are still there: seconds 6 to 11, inside one scene
+            a=dict(text=a) if isinstance(a,str) else a; t0=float(a.get("from",6.2)); k=s.CK.scene(t0)
+            if "from" not in a and s.T[k+1]-t0<2.6 and k+1<n_-1: k+=1; t0=s.T[k]+.45
+            s.ask=(a["text"],t0,min(float(a.get("to",t0+4.8)),s.T[k+1]-.3),a.get("y",s.under(k)))
+        m=s.J.get("more","FOLLOW FOR TOMORROW’S MAP STORY" if a else None)
+        if m: m=dict(text=m) if isinstance(m,str) else m; s.more=(m["text"],s.T[n_-1]+min(1.1,.34*(s.total-s.T[n_-1])),1e9,m.get("y",s.under(n_-1)))
         if g is not False and os.path.exists(A+"cut/logo.png"):   # the mark, stuck on near the end
             g=g if isinstance(g,dict) else {}; x=s.C[-1]; s.sign=(Cut("logo",g.get("w",196),edge=0,con=1.),g.get("x",884),g.get("y",x.bot+150),x.t0+min(1.1,.42*x.n)); x.ev(s.sign[3],"pop",.3)
+    def under(s,k):
+        """Where a strip fits in scene k: right under its headline, and under a strip of the scene's own."""
+        x=s.C[k]; return min(1250,x.bot+112+(95 if x.p.get("strips") else 0))
     def draw(s,c,t):
         k=s.CK.scene(t); x=s.C[k]; v=t-x.t0
         if k==0 and s.open:
@@ -483,7 +493,7 @@ class Story:
             if x.p["kind"]!="map": c.set_source_rgb(*x.base); c.paint()
             s.D[k](c,t,v,v/x.n); c.restore(); x.p["kind"] not in ("map","wide") and band(c,x.base,x.bot-10,x.bot+130)
         else: s.D[k](c,t,v,v/x.n)
-        x.over(c,t,v); s.sign and k==len(s.P)-1 and t>s.sign[3] and put(c,s.sign[0],s.sign[1],s.sign[2],.10+.02*math.sin(t*2.2),back(min(1,(t-s.sign[3])/.24),2.2),1,sh=(10,16,.40)); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
+        x.over(c,t,v); s.ask and call(c,t,*s.ask); s.more and call(c,t,*s.more,plus=True); s.sign and k==len(s.P)-1 and t>s.sign[3] and put(c,s.sign[0],s.sign[1],s.sign[2],.10+.02*math.sin(t*2.2),back(min(1,(t-s.sign[3])/.24),2.2),1,sh=(10,16,.40)); q=x.t1-t; nx=s.P[(k+1)%len(s.P)]; col=PAL[nx.get("bg","violet")][0] if nx["kind"]!="map" else hx(STY[nx.get("style","violet")][0])
         if k+1<len(s.P): (q<.17 and x.p.get("wipe",k>0)) and dotwipe(c,1-q/.17,col,.9 if k%2 else -.9)
         elif q<.28: dotwipe(c,1-(q-.02)/.26,col,-.9)
         finish(c)

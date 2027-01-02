@@ -158,8 +158,19 @@ def told(c,t,placed,says,col=CREAM,hot=GOLDT,track=-.022,until=None):
     if until is not None and t>=until: return
     g=1+.09*(1-out(min(1,max(0.,t)/.18)))
     for (tx,x,y,sz,f,co,_),ts in zip(placed,says):
-        q=t-ts-.03; b=math.exp(-(q/.05)**2) if q<0 else math.exp(-(q/.20)**2); wd=width(tx,sz,f,track); base=co or col; k=1+.075*b; X=W/2+(x+wd/2-W/2)*g; Y=340+(y-.35*sz-340)*g
+        q=t-ts-.03; b=math.exp(-(q/.05)**2) if q<0 else math.exp(-(q/.20)**2); wd=width(tx,sz,f,track); base=co or col; mates=sum(q_[2]==y for q_ in placed)>1; k=1+(min(.075,.62*width(" ",sz,f,track)/max(1.,wd)) if mates else .075)*b; X=W/2+(x+wd/2-W/2)*g; Y=340+(y-.35*sz-340)*g
         c.save(); c.translate(X,Y); c.scale(g*k,g*k); text(c,tx,0,.35*sz,sz,f,mixc(base,hot,min(1,b*1.2)) if co is None else mixc(base,(1,1,1),.55*b),1,track=track,align=.5); c.restore()
 def lens(c,t,shots,jolts=(),cy=1180.):
     """Hard cuts and a punch on one picture. shots: (from, zoom at the cut, zoom it settles at, seconds, focus x, focus y, turn). jolts: moments the frame shakes."""
     t0,z0,z1,d,fx,fy,a=[q for q in shots if t>=q[0]-1e-6][-1]; z=z0+(z1-z0)*out(min(1,(t-t0)/d))+.030*max(0.,t-t0-d); j=sum(math.exp(-(t-q)/.075)*(t>=q) for q in jolts); c.translate(W/2+30*j*math.sin(t*71),cy+34*j*math.cos(t*83)); c.rotate(a+.012*j*math.sin(t*63)); c.scale(z*(1+.02*j),z*(1+.02*j)); c.translate(-fx,-fy)
+# ---------- the two things a reel asks for: a send while people are still watching, a follow from those who stayed ----------
+def call(c,t,tx,t0,t1,y=1440,x=75,room=930,plus=False):
+    """A strip that unrolls under the headline. Gold with a paper plane for the send, cream with a plus for the follow."""
+    q=out(ramp(t,t0,t0+.30))*(1-ramp(t,t1,t1+.18))
+    if q<=0: return
+    sz=min(50,(room-128)/max(1e-6,width(tx,1000,"big",-.012))*1000); h=max(78,sz*.70+46); L=width(tx,sz,"big",-.012)+128; c.save(); c.translate(x,y-h/2); c.rotate(-.010); c.rectangle(-16,-h,(L+40)*q,2*h); c.clip()
+    for dx,cc in ((9,(.05,.02,.03,.36)),(0,(*(CREAM if plus else GOLDT),1))): c.new_path(); c.move_to(dx-3,-h/2+dx*1.3); c.line_to(L+dx+2,-h/2-3+dx*1.3); c.line_to(L+dx-4,h/2+2+dx*1.3); c.line_to(dx+3,h/2+dx*1.3); c.close_path(); c.set_source_rgba(*cc); c.fill()
+    k=1+.10*math.exp(-((t-t0-.45)/.12)**2); c.save(); c.translate(52,0); c.scale(k,k); c.new_path(); c.arc(0,0,27,0,7); c.set_source_rgb(*(VERM if plus else NIGHT)); c.fill(); c.set_source_rgb(*CREAM)
+    if plus: c.rectangle(-14,-3.5,28,7); c.rectangle(-3.5,-14,7,28); c.fill()
+    else: c.new_path(); c.move_to(-15,-2); c.line_to(16,-14); c.line_to(5,16); c.line_to(-1,4); c.close_path(); c.fill(); c.move_to(16,-14); c.line_to(-1,4); c.set_line_width(2.6); c.set_source_rgb(*NIGHT); c.stroke()
+    c.restore(); text(c,tx,96,sz*.35,sz,"big",NIGHT,1,track=-.012); c.restore()

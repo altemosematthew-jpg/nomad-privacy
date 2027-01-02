@@ -3,19 +3,19 @@
 One post a day at 6 PM, plus an extra on Tue, Wed and Fri (section 1), on Instagram **@thegildedticker** (Metricool brand `7018528`), made and scheduled without the owner.
 The scheduled task's prompt wins where it differs from this file. `MANUAL.md` has the full style guide; this file has what a run needs.
 
-**Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads, 4 looks at a picture sheet, 45 tool calls. Never post twice to catch up.
+**Budget for a run:** one build, about 45 minutes, at most 15 web searches or page reads (the news check is 2 or 3 of them), 4 looks at a picture sheet, 45 tool calls. Twice that on the rare day a new spare is built too. Never post twice to catch up.
 
 ## 1. What to make today (America/Chicago)
 | Day | Post | Series value |
 |---|---|---|
-| Mon, Thu, Sat, Sun | **Plate**: a true story about a place and its money. Never goes stale. First choice: a country that lost, sold or never had something you can see on a map (a coast, an island, a border) | `plate` |
-| Tue, Wed, Fri | **Dispatch**: one real world event from the last 48 hours, on a map: two named powers, and what it does to money, food, fuel or a border | `dispatch` |
+| Mon, Thu, Sat, Sun | **Plate**: a true, old story about a place and its money. First choice: a country that lost, sold, swapped or never had something you can see on a map (a coast, an island, a border), **and that is in the news today** (section 3) | `plate` |
+| Tue, Wed, Fri | **Dispatch**: one real world event from the last 48 hours, out of the day's biggest (section 3), on a map: two named powers, and what it does to money, food, fuel or a border | `dispatch` |
 | Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
-| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The ones already scheduled for Dec 31 and Jan 2 still go out | `cards.py` |
+| No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The two already scheduled (Jan 2 and Jan 3, 11:10 AM) still go out | `cards.py` |
 
 All of them go out at **6:00 PM Central** (extras: 11:10 AM). If a run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
 **No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
-Big news jumps the queue: swap it with the day's post. On a slow day make a Plate. Weak news is worse than an old story.
+Big news jumps the queue: when one story about a border, a port, a strait, oil, gold, trade or a deal leads the papers in ten or more countries, it is today's post whatever the weekday says. On a slow day make a Plate. Weak news is worse than an old story.
 
 **Two posts on Tue, Wed and Fri (the owner asked for more posting on Dec 31, 2026).** Those days also get an **extra**: a Plate at **11:10 AM Central**. The evening task "Gilded Ticker extra reel" builds it the night before (Mon, Tue, Thu). It is a trial until the Sunday review on Jan 17, 2027.
 - An extra has `"extra": true` and `"time": "11:10 AM"` in the log. It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
@@ -30,17 +30,34 @@ cat studio/log/posts.json | tail -60 ; cat studio/LEARNINGS.md
 ```
 Then read what is really scheduled and published (`getScheduledPosts` from three days ago to eight days ahead) and put the real status in the log. `PUBLISHED` with a warning usually means the first comment is missing.
 
-**What this run does, one build at most:**
+**What this run does:**
 1. **Today has nothing scheduled or published.** If the log has a `READY` post for today, open its plan, do what `post.recheck` says, look for fresh news on its subject (5 reads at most) and schedule it. Otherwise make today's post.
-2. **Today is covered.** Work ahead: make the next Plate in the coming seven days that doesn't exist yet, schedule it for its own day at 6 PM, and log it. If its story is still moving in the news, put the files on the media branch and log it as `READY` with a `recheck` note instead, so it's scheduled on its own day. Never build a Dispatch or a Tape ahead of its day.
-3. **Everything evergreen in the coming seven days exists.** Update the log and stop. That is a good day.
+2. **No spare exists** (the task's prompt says what it is) once today is covered: build it. This is the only second build a run may do.
+3. **Today is covered and the spare exists.** Update the log and stop. That is a good day. Nothing else is built ahead any more (since Jan 1, 2027): a post made on its own day can follow that day's news.
 
 A post that failed: read the message and fix the cause once. "You have reached your Metricool account limit" means his paid plan has ended: see section 8.
 
 If there is something to build: `bash studio/setup.sh` (ends with READY, about 3 minutes). No topic from the last 60 days, and not the same opening pattern, colours or object as the post before.
 
 ## 3. Choose the story
-Score 0 to 2 on each: **two named powers pulling against each other** (countries, leaders, a country and a company) / a map is the story / a number people can feel / it sounds wrong until you see it / you can name the friend who needs it / two sources, one official / nobody has posted this angle. **Make it at 10 or more of 14.** `BANK.md` has ideas that already score well.
+### First: what is everybody talking about today?
+The owner asked on Jan 1, 2027 to stay "super relevant" to what's going on. Instagram doesn't push news as such. It tries every new reel on strangers, and they stay for, and send, what is already on their mind. The page's best reel (Ethiopia, 1,264 views) was an old map story about a country that was in the news. So every post starts here, before any idea of your own:
+1. **One search, mode `extended`:** `world news today Friday January 1, 2027 headlines`, with today's date. (Tested Jan 1. The same words in `standard` mode, or "top world news January 1", brought up last year's pages: read the year on everything.)
+2. Among the results is usually `kiosknews.app/briefing/2027-01-01`: the day's stories in order of how many countries' papers carry them. Open it. It points at stories; it is never a source, and it sometimes files an old headline under a new story.
+3. A second search when you need it: `what everyone is talking about today <date> oil gold tariffs`, also `extended`. Google's own list (trends.google.com, found by searching `Google Trends Trending Now United States`) is often served months old: use it only if it names something that happened today.
+4. Write down five places or things that more than one outlet leads with: Iran, Canada, Cuba, copper.
+5. For each one ask: **which true story about a map and money sits behind this?** What did this country lose, sell, swap, buy or never have? `BANK.md` starts with a list by country.
+
+**Plate days: the old story is the reel, the news is one line.** Open on the old story ("France gave up Canada to keep a sugar island"). The news gets one sentence of ten words or fewer, second or second to last, that will still be true tomorrow ("This week America raised its tax on Canadian cars"), from two sources dated in the last three days. The same place is link enough: never say the old story caused today's news unless a source does.
+**Dispatch days: the event is the reel**, and the first line is what it changed on the map or in somebody's wallet, with a name in it, not the headline everybody has read already.
+**A date works too.** `BANK.md` has the anniversaries coming up. On that day people are already talking about it.
+- Nothing fits? Take the best idea in `BANK.md`. A forced link is worse than none.
+- Leave alone, however big: celebrities, sports, elections and party politics, a disaster with people still missing, crime. Of a war, only the map or the money, never the fighting.
+- One country twice in seven days at most, and never the same story.
+- Log it: `"peg": {"news": "U.S. car tariff on Canada to 35%", "date": "2027-01-01", "countries": 16}`, or `"peg": null`. Sundays compare the two groups.
+
+### Then score it
+0 to 2 on each: **in the news** (2 = among today's biggest, 1 = this month's news, or an anniversary this week) / **two named powers pulling against each other** (countries, leaders, a country and a company) / a map is the story / a number people can feel / it sounds wrong until you see it / you can name the friend who needs it / two sources, one official / nobody has posted this angle. **Make it at 11 or more of 16.** `BANK.md` has ideas that already score well.
 
 Leave alone: lists of stocks, anything on one anonymous source, an attack or disaster in its first hours, any story whose only hook is people dying, polls and election forecasts, price predictions, a rival's reel remade.
 
@@ -58,7 +75,7 @@ Write a fact sheet before a word of script: claim, number, date, source 1, sourc
 70 to 100 words, 7 to 10 scenes, 30 to 42 seconds.
 1. **The claim** in one breath: 11 words or fewer, 3 seconds or less, and the name in it (Chile, Russia, the Panama Canal). "Chile took Bolivia's entire coast over a ten-cent tax." Never only a number, never "did you know" or "here's why". If the name isn't spoken, it goes on screen.
 2. What it was before. 3. What happened. 4. It escalates. 5. The result. 6. **The twist**, after a pause.
-7. **The send**: "Send this to someone who ..." names one person. Never ask for a follow or a like.
+7. **The send**: "Send this to someone who ..." names one person. He never says "follow" or "like": the strips below do that.
 
 Write for the ear: 7 or 8 words a sentence, none past 16, the word that matters last, a tiny sentence after a long one. Numbers the way a person says them, spelled out ("four point six percent").
 Write it the way he'd say it to a friend: "Not a typo." "Good luck finding an apartment for that." "This guy went to space." Contractions always. A tiny reaction after a big number does more than another fact.
@@ -77,8 +94,15 @@ They decide how far a reel goes. "331 to nothing" opened with a number over one 
 - Still longer than 3 seconds? Cut words: he can't be hurried much. Years are long to say ("twenty twenty-seven" is five beats), so put them on screen and say "New Year's Day".
 - `check` measures all of it and prints `opening: ...`. A line starting with PROBLEMS means the reel doesn't go out until it's fixed.
 
+### The two strips
+50 reels got 0 sends. People leave after 7 to 14 seconds and the spoken send line comes in the last four, so almost nobody heard it. Since Jan 1, 2027 every plan has, at the top level:
+- **`"ask": "SEND TO SOMEONE WHO SOLD TOO EARLY"`**: 38 letters or fewer, capitals, the same person as in the spoken line. The studio lays it under the headline from about second 6 to 11: gold, with a paper plane. To move it: `{"text":"...","from":6.5,"to":11,"y":760}`.
+- **`"more"`**: the cream strip in the last scene. By itself it says FOLLOW FOR TOMORROW'S MAP STORY. When tomorrow's post is already scheduled, name it: `"more": "TOMORROW: WHO LOST MANHATTAN"`.
+- Look at both on the sheet: `look $S 7,9,<last second - 1>`. Nothing may lie under them. `check` calls a missing send strip a problem.
+- A reel that is already finished gets them with `src/addcall.py`, without touching its sound.
+
 ## 6. Plan the scenes (`work/<date>-<series>.json`)
-`stories/example-plate.json` is a finished one: copy its shape. Top level: `id` (date-series), `series`, `tape` (the real prices or facts printed on the gold tape), `sounds`, `scenes`, `cover`.
+`stories/example-plate.json` is a finished one: copy its shape. Top level: `id` (date-series), `series`, `tape` (the real prices or facts printed on the gold tape), `sounds`, `ask`, `more`, `scenes`, `cover`.
 
 Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
 **Headlines** (`head`: up to 3 rows): a word appears when it is spoken. `WORD@said` waits for another spoken word (`$157@hundred`, or `@0` for at once), `WORD*` takes the accent colour, `_` joins (`S&P_500@five`). For a long sentence use `heads`, a list of headlines that replace each other. Scene 1 is different: its headline is all there from the first frame.
@@ -128,7 +152,14 @@ Open the sheet (`work/out/<id> - sheet.jpg`) and look for: words over words, a l
 Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/cards.py plan.json`, and look at the sheet. One rank, one name, one huge number with its date and two short facts per slide. The first slide makes the claim, the last one gives a reason to save it and the source. No AI label on pictures.
 
 ## 8. Post it
-**Caption** (keep this order): the claim in plain searchable words, with the place or company named. Two or three short paragraphs with exact numbers, dates and the other causes. The send line. `Sources: ...` with photo and map credits (`Maps: Natural Earth and NOAA relief.`), `Narrated by an AI voice.` on narrated reels, `Not financial advice.` whenever money or markets appear. Then five hashtags at most: subject, place or company, second name, what a normal person would search, `#geopolitics`.
+**Caption** (keep this order; `post.caption` in `stories/spare-alaska.json` is a finished one):
+1. The claim in plain words people would type into the search box, with the place names. Put the names in the first 125 characters or so: that is all they see before "more". A news peg is named here too.
+2. The send line, by itself: "Send this to someone who ...".
+3. Two or three short paragraphs with exact numbers, dates and the other causes.
+4. One reason to follow: "Follow for tomorrow's map: the Dutch, Manhattan and a nutmeg island." If tomorrow's post doesn't exist yet: "A new map story every day at 6 PM Central. Follow for tomorrow's."
+5. `Sources: ...` with photo and map credits (`Maps: Natural Earth and NOAA relief.`), `Narrated by an AI voice.` on narrated reels, `Not financial advice.` whenever money or markets appear.
+6. **Five hashtags, never more** (Instagram's own limit). They are labels, not fuel: the words in the caption and on screen matter more. Two or three for the places or things in the reel, one that its fans follow (#nychistory, #alaskahistory, #oilprices), then `#geography #maps` for a Plate, `#geopolitics #worldnews` for a Dispatch, `#geopolitics #economics` when money is the story. Never #viral, #fyp, #news, #politics or #stocks.
+
 **First comment:** one extra fact, no link.
 
 1. Upload to the month's media branch, plain push, never `main`, never force:
@@ -151,7 +182,7 @@ Paint out brand names, number plates and lettering, and say so in the credits. I
 - New object: `python3 -I src/cutout.py <picture> <name> [x0,y0,x1,y1]`, then look at the preview it writes.
 
 ## 10. Finish
-1. Add an entry to `studio/log/posts.json` (id, date, series, title, first line, colours, object, sources, post id, status) and copy the plan to `studio/stories/`.
+1. Add an entry to `studio/log/posts.json` (id, date, series, title, first line, colours, object, sources, `peg`, `ask`, post id, status) and copy the plan to `studio/stories/`.
 2. Commit to `gilded-ticker` and push. Never commit `models/`, `cache/` or `work/`.
 3. Bring his calendar sheet up to date. Two calls to the Claude Docs connector; if they fail, skip it, a post never waits for it:
 ```
@@ -162,7 +193,8 @@ update  payload {"kind":"applyEdits","base":<revision>,"edits":[{"kind":"writeCe
    Find a row by the date in column A (row 4 is December 25, one row a day). Write only what changed: B the real title ("Plate 3: 130 million people, no coast"), C the series (Plates, Dispatch, The Tape, Pictures), D "New opening" for a reel or "Pictures", E "Ready to post" once scheduled and "Posted" once it's live, I the length in seconds. Never touch O to Q, they are formulas. After row 41, add a row and copy O to Q down with `{"kind":"copyCells","sheet":"Calendar","range":"O41:Q41","toSheet":"Calendar","toTopLeft":"O42"}`.
 4. Notify the owner in one or two plain sentences: what goes out and when, or what went wrong and the one thing he can do.
 
-**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, series and hours. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
+**Sundays also:** read the week in Metricool (`getAnalyticsDataByMetrics`, network instagram, reels: views, reach, average watch time, shares, saves). Put the numbers of every post older than three days in the calendar sheet, columns F to N (views, share who stayed past 3 seconds, average seconds, people reached, sends, saves, profile visits, follows; leave out what Metricool doesn't give). Compare opening lines, series, hours, and posts with and without a `peg`. Each change has its own number: the map opening moves the share who stay past 3 seconds, the send strip moves sends, the follow strip moves follows, the news peg moves people reached. Update `LEARNINGS.md`, 40 lines at most: what to repeat, what to stop, with the numbers behind it. Fewer than 10 new-style posts proves nothing: say so.
+**Then improve one thing for the coming week**, the one whose number is weakest, write it in `LEARNINGS.md` under "This week's change" with the number it should move, and keep everything else the same, so next Sunday can tell whether it worked. Put the week's result and that one change in the Sunday notification.
 **On the 1st:** tell the owner he can delete last month's media branch on GitHub (deleting isn't possible from here).
 
 ## If something breaks

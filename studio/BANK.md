@@ -1,6 +1,45 @@
 # Story ideas that already score well
 Starting points, not facts. Check every number in two sources before it goes in a script. Cross an idea out here once it's posted.
-## Plates
+**What works best on this page: a country that lost, sold, swapped or never had something you can see on a map.** Ethiopia's coast 1,264 views, Bolivia's coast 869; the usual reel gets 150.
+## When it's in the news: look here first
+Find the day's big stories (RUNBOOK section 3), then the country in this list. "Seen" = good sources seen on Jan 1, 2027: 2 is two, 1 is one, 0 is from memory. Every one still needs two sources opened in the run that builds it.
+| In the news | The true story behind it | A first line | Seen |
+|---|---|---|---|
+| Iran, oil price | On May 28, 1901 William D'Arcy got the oil rights to nearly all of Iran for 60 years: 20,000 pounds cash, 20,000 in shares, 16% of the profits | One man got Iran's oil for twenty thousand pounds. | 2 |
+| Canada, tariffs | In the Treaty of Paris, Feb 10, 1763, France gave up Canada and kept its sugar islands, Guadeloupe first | France gave up Canada to keep a sugar island. | 2 |
+| Mexico, the border | Gold was found in California on Jan 24, 1848. Mexico signed it away on Feb 2, nine days later. Nobody at the table knew | Mexico signed away California. Nobody knew about the gold. | 2 |
+| Mexico, Germany | The Zimmermann telegram, Jan 16, 1917: join us and get back Texas, New Mexico and Arizona | Germany once offered Mexico Texas. | 2 |
+| Cuba | America offered Spain up to $100 million in 1848 and $130 million in 1854. Spain said no both times | America tried to buy Cuba. Twice. | 2 |
+| Gold, Russia, Romania | Romania sent 91.5 tonnes of gold to Moscow in 1916 and 1917 to keep it safe. None of the gold came back | Romania sent its gold to Moscow. It never came back. | 2 |
+| Denmark, Greenland | Denmark sold America the Virgin Islands for $25 million in gold: final on Jan 17, 1917, handed over on March 31 (check both dates) | Denmark already sold America three islands. | 1 |
+| Greenland | America offered a hundred million in gold for it in 1946 | America once offered a hundred million for this island. | 0 |
+| China and Russia | In 1860 China signed its coast on the Sea of Japan over to Russia. Its border now stops a few miles short of the water (check how many) | China lost this whole coast to Russia. | 2 |
+| Taiwan | The Dutch ran a colony there for 38 years, until Koxinga's siege ended it on Feb 1, 1662 (his father was a pirate: check) | The Dutch lost Taiwan to a pirate's son. | 2 |
+| Serbia, the Balkans | May 21, 2006: Montenegro left with 55.5%. The bar was 55%. 230,711 yes votes, 2,095 more than needed. The coast went with it | Serbia lost its coast by two thousand votes. | 2 |
+| Finland, NATO | Petsamo, Finland's way to the Arctic Ocean, went to the Soviet Union in 1944 | Finland used to have an Arctic coast. | 0 |
+| Hungary | It lost its coast in 1920 and was then run by an admiral | Hungary was run by an admiral. It has no sea. | 0 |
+| Panama, Colombia | Panama was part of Colombia until Nov 3, 1903. America paid Colombia $25 million in 1921 | Colombia lost Panama. America got a canal. | 0 |
+| Singapore, Malaysia | Aug 9, 1965 | Malaysia threw this city out. | 0 |
+| Qatar, gas | The world's biggest gas field lies under both countries | Iran and Qatar share the biggest gas field on earth. | 0 |
+| Turkey, Black Sea | The Montreux Convention, 1936 | Turkey decides which warships enter this sea. | 0 |
+| Egypt, the Nile, Ethiopia's dam | A 1929 agreement gave Egypt a veto | One old letter gave Egypt a veto over the Nile. | 0 |
+| Japan and Russia | In 1875 Japan swapped its part of Sakhalin for the Kuril Islands | Japan traded half this island for eighteen small ones. | 0 |
+| Spain, Gibraltar, Morocco | Spain wants Gibraltar back and keeps two cities in Africa | Spain wants this rock back. Morocco wants these two cities. | 0 |
+| Venezuela, Guyana, oil | Venezuela claims two thirds of Guyana; the case is at the world court | Venezuela says most of this country is Venezuela. | 0 |
+| Mongolia | The biggest land empire ever, and a navy of one boat | The biggest land empire ever has no coast. | 0 |
+## Dates people will already be talking about
+| 2027 | Story |
+|---|---|
+| Sat Jan 16 | Germany offers Mexico Texas: 110 years since the telegram |
+| Sun Jan 17 | Hawaii's queen is overthrown with the help of sugar planters, 1893 (seen: 2) |
+| Sun Jan 24, or Tue Feb 2 | California, the gold and the nine days |
+| Mon Feb 1 | The Dutch lose Taiwan |
+| Wed Feb 10 | France gives up Canada |
+| Wed Mar 31 | America takes over the Virgin Islands: 110 years |
+| Thu Jul 1 | Britain hands back Hong Kong: 30 years |
+| Mon Aug 9 | Malaysia throws out Singapore |
+| Sat Aug 14 and Sun Aug 15 | India and Pakistan: 80 years. The map and the money only |
+## Plates for a day when nothing in the news fits
 - ~~"The Dutch kept this island. England kept Manhattan." Run, Indonesia, nutmeg, Treaty of Breda 1667.~~ Scheduled for Jan 3, 2027.
 - ~~"America bought this for less than two cents an acre." Alaska, 1867, $7.2 million.~~ Built as the spare, Dec 26, 2026.
 - ~~"This country dug up most of itself and sold it." Nauru and its phosphate.~~ Extra for Jan 1, 2027.
@@ -15,7 +54,6 @@ Starting points, not facts. Check every number in two sources before it goes in 
 - "Almost anyone can move here. No visa." Svalbard and its 1920 treaty.
 - "Two countries fought over this rock with whisky." Hans Island, settled in 2022.
 - "This country buys its water from the neighbor that let it go." Singapore, Malaysia, the 1962 agreement and its price.
-- "America once offered a hundred million in gold for this island." Greenland, 1946.
 - "One stuck ship blocked a tenth of the world's trade." Suez, March 2021.
 - "This country is completely inside another country." Lesotho, which sells its neighbor water.
 - "Haiti had to pay France for its own freedom." 1804, 150 million francs in 1825, cut to 90 million later, loans paid off in 1947. January 1 is its independence day.
