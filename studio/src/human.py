@@ -114,4 +114,4 @@ def takes(J,only=None,n=7,say=print):
         for again in (1,2):   # words got lost: read those scenes again and keep the better take
             if not lost: break
             say(f"reading again: scenes {[i+1 for i in lost]}",flush=True); q=[(i," ".join(spoken(l,J.get("spell",{})) for l in S[i]),[z+500*again for z in sd(i)]) for i in lost]; lost=[i for i,X in list(pool.imap(_say,q)) if keep(i,X)]
-    return O
+    pickle.dump(O,open(F,"wb")); return O   # also when nothing was recorded: lay() reads the lines from this file, in this plan's order
