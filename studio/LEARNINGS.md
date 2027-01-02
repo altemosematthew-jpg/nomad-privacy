@@ -12,6 +12,11 @@ Updated Jan 1, 2027. The owner asked for the best possible, research first, alwa
 - Stock-only reels: 15 of them, median 20 views, 20% stayed. Never again. World stories: median 140.
 - Picture posts: 18, with 7 to 22 views each. Only when the owner asks.
 - Nobody sends, and almost nobody heard the send line: people leave after 7 to 14 seconds and it came in the last four.
+## How often, and on which days (read Jan 1, evening, all 50 reels)
+- One reel that day: 190 views a day (median of 15 days). Two: 159 (16 days). Three: 265 (one day). The second reel was nearly always a stock list, so this shows that weak reels don't help, not that two good ones hurt.
+- 12 reels in the week of Nov 30 got 1,068 views. 4 in the week of Dec 21 got 1,286. All three hits were the only reel of their day.
+- **Weekends look twice as good.** Same hour (11:41 AM, Nov 21 to Dec 10), world stories: four weekend reels had a median of 218 views, nine weekday ones 116. Only two weekends, so a lead. Big studies disagree with each other about weekends.
+- Proposed to the owner on Jan 1, waiting for his answer: move the 11:10 AM extras from Tue, Wed, Fri to Sat and Sun. Until he says yes, nothing changes.
 ## Changed on Jan 1, 2027: each change has its own number to move
 | Change | Number it should move | Before |
 |---|---|---|
