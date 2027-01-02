@@ -80,6 +80,13 @@
    "saves": 1,
    "likes": 8,
    "comments": 2
+  },
+  "tiktok": {
+   "post_id": 498886182,
+   "uuid": "6425872557243713758",
+   "status": "PENDING",
+   "time": "2027-01-03 2:00 PM",
+   "note": "send strip in cream (gold on yellow didn't show), follow strip; new cover with the Bolivia cut-out on turquoise"
   }
  },
  {
@@ -143,7 +150,14 @@
   ],
   "note": "Rechecked on Dec 28, 3:50 PM CT: no declared war and Assab has not changed hands, so it was scheduled, with one short neutral paragraph about the fighting added to the caption. Read back: 6:00 PM, video and cover attached, AI label on.",
   "url": "https://www.instagram.com/reel/Dhgv0CNh59g/",
-  "checked": "2026-12-29 3:46 PM CT: Metricool shows it published."
+  "checked": "2026-12-29 3:46 PM CT: Metricool shows it published.",
+  "tiktok": {
+   "post_id": 498886147,
+   "uuid": "-4482902060425853552",
+   "status": "PENDING",
+   "time": "2027-01-02 2:00 PM",
+   "note": "send and follow strips laid over the finished reel; same cover as on Instagram"
+  }
  },
  {
   "id": "2026-12-29-dispatch",
@@ -488,10 +502,18 @@
    "date": "2027-01-01",
    "countries": null
   },
-  "early": {
-   "read": "2027-01-01 9:40 PM CT, under 4 h after posting, public counts",
-   "views": 334
-  }
+  "early": [
+   {
+    "read": "2027-01-01 9:40 PM CT, under 4 h after posting, public counts",
+    "views": 334
+   },
+   {
+    "read": "2027-01-01 10:42 PM CT, public counts",
+    "views": 392,
+    "likes": 4,
+    "comments": 1
+   }
+  ]
  },
  {
   "id": "2027-01-01-iran",
@@ -540,11 +562,25 @@
   "note": "Asked for by the owner at 6:52 PM CT, about 90 minutes after the strikes began: 'Make a post and post it asap that's high quality about u.s. bombing iran'. Third reel of the day, so it's an extra and read on its own. Built in 18 minutes. Three new public domain photos: tomahawk-2017 (U.S. Navy, USS Ross), hormuz-night and hormuz-space (NASA). Claims by each military are labelled. No deaths mentioned. Words avoided: 'bombed' (the U.S. didn't say whether bombers took part). First reel made with the new send and follow strips built in.",
   "checked": "2027-01-01 7:08 PM CT: facts rechecked against CNN, PBS/AP and ABC just before scheduling. 7:15 PM CT: published, with cover, first comment and AI label.",
   "url": "https://www.instagram.com/reel/DhrK6iZiMFs/",
-  "early": {
-   "read": "2027-01-01 9:40 PM CT, 2 h 27 min after posting, public counts",
-   "views": 1100,
-   "likes": 5,
-   "comments": 1
+  "early": [
+   {
+    "read": "2027-01-01 9:40 PM CT, 2 h 27 min after posting, public counts",
+    "views": 1100,
+    "likes": 5,
+    "comments": 1
+   },
+   {
+    "read": "2027-01-01 10:42 PM CT, 3.5 h after posting, public counts",
+    "views": 1400,
+    "likes": 5,
+    "comments": 1
+   }
+  ],
+  "tiktok": {
+   "post_id": 498883195,
+   "uuid": "-9188537007578001471",
+   "status": "PENDING",
+   "time": "2027-01-01 10:56 PM"
   }
  },
  {
