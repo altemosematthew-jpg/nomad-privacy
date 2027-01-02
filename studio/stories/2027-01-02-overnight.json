@@ -1,0 +1,869 @@
+{
+ "id": "2027-01-02-overnight",
+ "series": "dispatch",
+ "minute": true,
+ "tape": "OVERNIGHT, JAN 2, 2027   U.S. EMBASSIES HIT IN RIYADH AND BAGHDAD   FORDO AND NATANZ HIT   GULF: DO NOT TRAVEL   ▲",
+ "spell": {
+  "Riyadh": "Ree-yahd",
+  "Natanz": "Nah-tanz",
+  "Fordo": "For-doh",
+  "Doha": "Doe-ha",
+  "Bahrain": "Bah-rain"
+ },
+ "ask": "SEND TO SOMEONE WHO JUST WOKE UP",
+ "more": "TONIGHT: GAS, A DIME OR A DOLLAR?",
+ "scenes": [
+  {
+   "say": [
+    "Drones hit American *embassies* while you **slept**."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     47.0,
+     30.0,
+     26
+    ],
+    [
+     47.2,
+     29.3,
+     62
+    ]
+   ],
+   "close_view": [
+    47.6,
+    25.7,
+    104
+   ],
+   "cuts": [
+    1.15,
+    2.2
+   ],
+   "far": 0.4,
+   "push": 1.3,
+   "fill": [
+    [
+     "Saudi Arabia",
+     "gold"
+    ],
+    [
+     "Iraq",
+     "gold"
+    ],
+    [
+     "Iran",
+     "rose"
+    ]
+   ],
+   "head": [
+    "U.S.@american EMBASSIES*",
+    "HIT@hit BY DRONES",
+    "WHILE YOU SLEPT*"
+   ],
+   "marks": [
+    {
+     "at": [
+      46.68,
+      24.71
+     ],
+     "look": "burst",
+     "r": 90,
+     "say": 0.1
+    },
+    {
+     "at": [
+      44.37,
+      33.31
+     ],
+     "look": "burst",
+     "r": 90,
+     "say": 0.4
+    },
+    {
+     "at": [
+      46.68,
+      24.71
+     ],
+     "name": "Riyadh",
+     "say": 1.16,
+     "dy": 104,
+     "size": 46
+    },
+    {
+     "at": [
+      54.0,
+      32.3
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": [
+    "Riyadh. *Baghdad*. And reports from Doha and **Bahrain**."
+   ],
+   "kind": "sign",
+   "bg": "blush",
+   "title": "U.S. EMBASSIES",
+   "y": 600,
+   "h": 760,
+   "lines": [
+    {
+     "text": "RIYADH",
+     "say": "riyadh",
+     "size": 104
+    },
+    {
+     "text": "BAGHDAD",
+     "say": "baghdad",
+     "size": 104
+    },
+    {
+     "text": "DOHA: REPORTED",
+     "say": "doha",
+     "size": 74,
+     "hot": 1
+    },
+    {
+     "text": "BAHRAIN: REPORTED",
+     "say": "bahrain",
+     "size": 74,
+     "hot": 1
+    }
+   ],
+   "head": [
+    "THE@0 LIST@0",
+    "SO@0 FAR@0*"
+   ]
+  },
+  {
+   "say": [
+    "In Riyadh, a diplomat reported a *fire*. Saudi Arabia says the damage was **minor**, and nobody got hurt."
+   ],
+   "kind": "map",
+   "style": "red",
+   "long": true,
+   "view": [
+    [
+     46.68,
+     24.9,
+     60
+    ],
+    [
+     46.68,
+     24.71,
+     105
+    ]
+   ],
+   "fill": [
+    [
+     "Saudi Arabia",
+     "gold"
+    ]
+   ],
+   "heads": [
+    [
+     "IN RIYADH",
+     "A DIPLOMAT",
+     "REPORTED A FIRE*"
+    ],
+    [
+     "SAUDI ARABIA SAYS:",
+     "MINOR@minor* DAMAGE@minor",
+     "NOBODY HURT@hurt"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      46.68,
+      24.71
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": "fire"
+    },
+    {
+     "at": [
+      46.68,
+      24.71
+     ],
+     "name": "U.S. Embassy, Riyadh",
+     "say": 0.2,
+     "dy": 120,
+     "size": 44
+    }
+   ],
+   "credit": "AFP, AP; Saudi defense ministry via ABC News"
+  },
+  {
+   "say": [
+    "And that's just the embassies. Iran says it attacked targets in **six** countries."
+   ],
+   "kind": "map",
+   "style": "sea",
+   "view": [
+    [
+     44.9,
+     30.0,
+     39
+    ],
+    [
+     44.9,
+     29.6,
+     43
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "rose"
+    ],
+    [
+     "Israel",
+     "gold"
+    ],
+    [
+     "Kuwait",
+     "gold"
+    ],
+    [
+     "Saudi Arabia",
+     "gold"
+    ],
+    [
+     "Qatar",
+     "gold"
+    ],
+    [
+     "Bahrain",
+     "gold"
+    ],
+    [
+     "United Arab Emirates",
+     "gold"
+    ]
+   ],
+   "heads": [
+    [
+     "THAT'S JUST",
+     "THE EMBASSIES*"
+    ],
+    [
+     "IRAN SAYS IT",
+     "ATTACKED TARGETS IN",
+     "6@six* COUNTRIES"
+    ]
+   ],
+   "marks": [
+    {
+     "at": [
+      55.2,
+      32.6
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    },
+    {
+     "at": [
+      34.95,
+      31.6
+     ],
+     "name": "Israel",
+     "look": "burst",
+     "r": 52,
+     "say": "iran"
+    },
+    {
+     "at": [
+      47.7,
+      29.3
+     ],
+     "name": "Kuwait",
+     "look": "burst",
+     "r": 52,
+     "say": "says"
+    },
+    {
+     "at": [
+      45.2,
+      24.2
+     ],
+     "name": "Saudi Arabia",
+     "look": "burst",
+     "r": 52,
+     "say": "attacked"
+    },
+    {
+     "at": [
+      50.55,
+      26.1
+     ],
+     "name": "Bahrain",
+     "look": "burst",
+     "r": 44,
+     "say": "targets",
+     "dy": -62
+    },
+    {
+     "at": [
+      51.3,
+      25.2
+     ],
+     "look": "burst",
+     "r": 44,
+     "say": "in",
+     "name": "Qatar",
+     "dy": 66
+    },
+    {
+     "at": [
+      54.6,
+      24.1
+     ],
+     "name": "U.A.E.",
+     "look": "burst",
+     "r": 52,
+     "say": "six"
+    }
+   ],
+   "credit": "Claim by Iran's Revolutionary Guard, via AFP"
+  },
+  {
+   "say": [
+    "Saudi Arabia shot down *five* missiles. Jordan says it got **seven**."
+   ],
+   "kind": "bars",
+   "bg": "aqua",
+   "long": true,
+   "items": [
+    [
+     "Saudi Arabia",
+     5,
+     "five"
+    ],
+    [
+     "Jordan",
+     7,
+     "seven"
+    ]
+   ],
+   "suf": " missiles",
+   "head": [
+    "SAUDI ARABIA SHOT",
+    "DOWN 5@five* MISSILES",
+    "JORDAN SAYS 7@seven*"
+   ],
+   "credit": "Saudi defense ministry; Jordan's army, via AFP"
+  },
+  {
+   "say": [
+    "Meanwhile, America dropped the *Mother* of All Bombs on this **island**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "fine": true,
+   "view": [
+    [
+     51.5,
+     30.4,
+     38
+    ],
+    [
+     50.17,
+     27.45,
+     165
+    ]
+   ],
+   "go": "dropped",
+   "arrive": "island",
+   "fill": [
+    [
+     "Iran",
+     "rose"
+    ]
+   ],
+   "head": [
+    "AMERICA DROPPED THE",
+    "“MOTHER OF ALL BOMBS”*",
+    "ON THIS ISLAND*"
+   ],
+   "marks": [
+    {
+     "at": [
+      50.17,
+      27.99
+     ],
+     "look": "burst",
+     "r": 110,
+     "say": "island"
+    },
+    {
+     "at": [
+      50.17,
+      27.99
+     ],
+     "name": "Farsi Island",
+     "say": "bombs",
+     "dy": 140,
+     "size": 48
+    },
+    {
+     "at": [
+      50.84,
+      28.97
+     ],
+     "name": "Bushehr, Iran",
+     "say": "all",
+     "dy": -40,
+     "size": 36
+    }
+   ],
+   "credit": "U.S. Central Command; location: CNN, ABC"
+  },
+  {
+   "say": [
+    "It's tiny. And Iran's Revolutionary *Guard* has a **base** there."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "long": true,
+   "pics": [
+    {
+     "file": "hormuz-night.jpg",
+     "from": [
+      0.5,
+      0.45,
+      1.0
+     ],
+     "to": [
+      0.62,
+      0.38,
+      1.4
+     ],
+     "note": "The Gulf at night from the space station, 2016: NASA"
+    }
+   ],
+   "heads": [
+    [
+     "IT'S TINY*"
+    ],
+    [
+     "IRAN'S REVOLUTIONARY",
+     "GUARD HAS",
+     "A BASE* THERE"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "And it's the *strongest* bomb America has… that isn't **nuclear**."
+   ],
+   "kind": "sign",
+   "bg": "sea",
+   "title": "AMERICA'S STRONGEST",
+   "long": true,
+   "y": 620,
+   "h": 560,
+   "lines": [
+    {
+     "text": "1. NUCLEAR BOMBS",
+     "say": "strongest",
+     "size": 84
+    },
+    {
+     "text": "2. THIS ONE",
+     "say": "nuclear",
+     "size": 104,
+     "hot": 1
+    }
+   ],
+   "head": [
+    "THE STRONGEST BOMB",
+    "AMERICA HAS THAT",
+    "ISN'T NUCLEAR*"
+   ]
+  },
+  {
+   "say": [
+    "Iran's *nuclear* sites got hit, too. Fordo, and **Natanz**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "IRAN'S NUCLEAR SITES*",
+     "GOT HIT TOO"
+    ],
+    [
+     "FORDO*",
+     "AND NATANZ*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "f35.jpg",
+     "from": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.3,
+      0.5,
+      1.12
+     ],
+     "note": "An F-35, a jet both countries fly. File photo: U.S. Air Force"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Iran says there's no radiation *risk*."
+   ],
+   "kind": "map",
+   "style": "red",
+   "long": true,
+   "view": [
+    [
+     51.6,
+     33.5,
+     110
+    ],
+    [
+     51.5,
+     33.4,
+     135
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "IRAN SAYS:",
+    "NO RADIATION RISK*"
+   ],
+   "marks": [
+    {
+     "at": [
+      50.996,
+      34.885
+     ],
+     "name": "Fordo",
+     "look": "burst",
+     "r": 60,
+     "say": 0.1
+    },
+    {
+     "at": [
+      51.727,
+      33.724
+     ],
+     "name": "Natanz",
+     "look": "burst",
+     "r": 60,
+     "say": 0.4
+    }
+   ],
+   "credit": "Iran's atomic energy agency, via AP and AFP"
+  },
+  {
+   "say": [
+    "And Iran's *internet*? Down to eight **percent**."
+   ],
+   "kind": "price",
+   "bg": "aqua",
+   "points": [
+    [
+     "Friday",
+     100
+    ],
+    [
+     "Saturday",
+     8
+    ]
+   ],
+   "suf": "%",
+   "dec": 0,
+   "from": "internet",
+   "to": "percent",
+   "ride": "iran",
+   "w": 300,
+   "unit": "Share of normal: NetBlocks",
+   "head": [
+    "IRAN'S INTERNET*",
+    "DOWN TO 8%@eight*"
+   ],
+   "pre": ""
+  },
+  {
+   "say": [
+    "Next door, Iraq closed its *whole* sky for twenty-four **hours**. No flights at all."
+   ],
+   "kind": "hero",
+   "bg": "blush",
+   "cut": "iraq",
+   "w": 760,
+   "hit": "closed",
+   "long": true,
+   "head": [
+    "IRAQ CLOSED",
+    "ITS WHOLE SKY*",
+    "FOR 24@twenty HOURS*"
+   ],
+   "stamps": [
+    {
+     "text": "CLOSED",
+     "say": "closed",
+     "x": 540,
+     "y": 1180,
+     "size": 190,
+     "col": "red",
+     "rot": -0.08
+    }
+   ]
+  },
+  {
+   "say": [
+    "Washington's advice for the *whole* Gulf? Do **not** travel."
+   ],
+   "kind": "paper",
+   "bg": "sea",
+   "title": "Travel advisory",
+   "sign": "U.S. State Department",
+   "long": true,
+   "stamp": {
+    "text": "DO NOT TRAVEL",
+    "say": "not"
+   },
+   "head": [
+    "WASHINGTON'S ADVICE",
+    "FOR THE WHOLE GULF*"
+   ]
+  },
+  {
+   "say": [
+    "This morning, Trump said the strikes “*dwarfed*” the ones that started the **war**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "THIS MORNING",
+     "TRUMP* SAID"
+    ],
+    [
+     "THE STRIKES “DWARFED”*",
+     "THE ONES THAT",
+     "STARTED THE WAR*"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "tomahawk-2017.jpg",
+     "from": [
+      0.5,
+      0.52,
+      1.0
+     ],
+     "to": [
+      0.56,
+      0.62,
+      1.28
+     ],
+     "note": "A U.S. Navy missile launch. File photo, 2017: U.S. Navy"
+    }
+   ],
+   "labels": [
+    {
+     "text": "News conference at Mar-a-Lago, January 2",
+     "say": "dwarfed",
+     "x": 540,
+     "y": 735,
+     "size": 34
+    }
+   ]
+  },
+  {
+   "say": [
+    "So today, watch the United *Nations*. Iran wants an emergency **meeting**."
+   ],
+   "kind": "hero",
+   "bg": "red",
+   "cut": "gavel",
+   "hit": "emergency",
+   "heads": [
+    [
+     "TODAY, WATCH THE",
+     "UNITED NATIONS*"
+    ],
+    [
+     "IRAN WANTS AN",
+     "EMERGENCY MEETING*"
+    ]
+   ]
+  },
+  {
+   "say": [
+    "And *tomorrow* at noon, a new Congress walks in. Its leaders want to **stop** this."
+   ],
+   "kind": "days",
+   "bg": "aqua",
+   "long": true,
+   "pages": [
+    [
+     "January",
+     2,
+     "Saturday"
+    ],
+    [
+     "January",
+     3,
+     "Sunday"
+    ]
+   ],
+   "flip": "tomorrow",
+   "heads": [
+    [
+     "TOMORROW AT NOON",
+     "A NEW CONGRESS*"
+    ],
+    [
+     "ITS LEADERS WANT",
+     "TO STOP* THIS"
+    ]
+   ],
+   "stamps": [
+    {
+     "text": "NOON EASTERN",
+     "say": "noon",
+     "x": 540,
+     "y": 1475,
+     "size": 112,
+     "col": "blue",
+     "rot": -0.06
+    }
+   ]
+  },
+  {
+   "say": [
+    "Send this to someone who just **woke** up."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     47.2,
+     29.3,
+     52
+    ],
+    [
+     47.2,
+     29.3,
+     60
+    ]
+   ],
+   "fill": [
+    [
+     "Saudi Arabia",
+     "gold"
+    ],
+    [
+     "Iraq",
+     "gold"
+    ],
+    [
+     "Iran",
+     "rose"
+    ]
+   ],
+   "head": [
+    "SEND THIS TO SOMEONE",
+    "WHO JUST WOKE UP*"
+   ],
+   "marks": [
+    {
+     "at": [
+      44.37,
+      33.31
+     ],
+     "name": "Baghdad",
+     "look": "burst",
+     "r": 64,
+     "say": 0.1
+    },
+    {
+     "at": [
+      46.68,
+      24.71
+     ],
+     "name": "Riyadh",
+     "look": "burst",
+     "r": 64,
+     "say": 0.3
+    },
+    {
+     "at": [
+      54.0,
+      32.3
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 0,
+  "head": [
+   "U.S. EMBASSIES*",
+   "HIT OVERNIGHT"
+  ],
+  "set": {
+   "cut": "saudi-arabia",
+   "w": 820,
+   "bg": "red"
+  }
+ },
+ "sounds": {
+  "Natanz": "nətˈænz",
+  "Fordo": "fˈɔɹdO",
+  "NetBlocks": "nˈɛtblˌɑks"
+ },
+ "post": {
+  "day": "2027-01-02",
+  "time": "10:00 AM",
+  "type": "REEL; the scenes without \"long\" make Instagram's cut",
+  "title": "Drones hit U.S. embassies overnight",
+  "caption": "Drones hit U.S. embassies in Riyadh and Baghdad overnight, as Iran struck back across the Middle East.\n\nSend this to someone who just woke up.\n\nSaudi Arabia's defense ministry says Iranian drones hit the embassy in Riyadh, with minor damage and no casualties. Officials and a diplomat reported a fire there. Iraq's military says the embassy in Baghdad came under five drone attacks. There are also reports of attacks on the embassies in Doha and Bahrain.\n\nIran's Revolutionary Guard says it attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, the United Arab Emirates and Bahrain. It was answering the strikes the U.S. and Israel began on Friday night.\n\nThe U.S. military says it dropped a GBU-43, nicknamed the \"Mother of All Bombs,\" on an island used by the Guard: Farsi Island in the Persian Gulf, according to ABC and CNN. Iran's nuclear sites at Fordo and Natanz were hit too. Iran's nuclear agency reports no radiation risk. NetBlocks says Iran's internet fell to about 8% of normal.\n\nOfficials in Iran, Iraq, Saudi Arabia and Kuwait report deaths. The counts are still changing, so they aren't in the video.\n\nReported by 8:35 AM Central on Saturday, January 2. This story is still moving.\n\nFour new map stories every day. Tonight: will gas move a dime or a dollar?\n\nSources: AP via PBS News, AFP via 24 News HD, ABC News, ABC Australia, NPR, CNN, Reuters via The Economic Times, NetBlocks. Maps: Natural Earth and NOAA relief. Photos are file photos, not from these attacks: U.S. Air Force, U.S. Navy (2017). Narrated by an AI voice.\n\n#iran #trump #saudiarabia #iraq #breakingnews",
+  "tiktok": "Drones hit U.S. embassies in Riyadh and Baghdad overnight, as Iran struck back across the Middle East. Saudi Arabia says the damage in Riyadh was minor and nobody was hurt. Iran says it attacked targets in six countries. The U.S. military says it dropped the \"Mother of All Bombs\" on an island used by Iran's Revolutionary Guard. Iran's nuclear sites at Fordo and Natanz were hit too. Reported by 8:35 AM Central on Saturday, January 2. This story is still moving. What did you wake up to? Sources: AP, AFP, ABC News, NPR, CNN, Reuters, NetBlocks. File photos: U.S. Air Force, U.S. Navy (2017), NASA (2016). Maps: Natural Earth, NOAA. Narrated by an AI voice. #iran #trump #saudiarabia #iraq #breakingnews",
+  "comment": "The U.S. State Department now says \"Do Not Travel\" for Saudi Arabia, the United Arab Emirates, Qatar, Bahrain, Oman and Jordan.",
+  "facts": [
+   "U.S. Embassy in Riyadh hit by drones: Saudi defense ministry via ABC News (2 Iranian drones, minor damage, no casualties); AFP via 24 News HD (three hits, one diplomat reported a fire); AP via ABC Australia (on fire, two officials)",
+   "U.S. Embassy in Baghdad: AFP via 24 News HD; Iraq's military (five drone attacks) and Reuters, via The Economic Times",
+   "Doha and Bahrain, called reports in the reel: Qatar's interior ministry via CNN (search excerpt); AFP eyewitnesses via The Economic Times",
+   "Iran's Guard says it attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE, Bahrain: AFP via 24 News HD; five of them reported attacks: ABC Australia, AP via PBS",
+   "Saudi Arabia shot down 5 missiles: AP via PBS, AFP. Jordan 7: AFP, The Economic Times",
+   "GBU-43 on an island used by the Guard: U.S. Central Command via AP (PBS) and NPR. Farsi Island: ABC Australia, CNN, Fox via 24 News HD. Most powerful non-nuclear U.S. bomb: AP",
+   "Fordo: Iran's atomic agency via AP and AFP, IAEA via ABC Australia. Natanz: Israel's military via ABC Australia and The Economic Times, Iranian state TV via AFP. No radiation risk (Fordo): Iran's agency via AFP, IAEA via ABC Australia",
+   "Internet at 8%: NetBlocks via AP; near-total blackout: NetBlocks via AFP",
+   "Iraq's airspace closed for 24 hours: ABC Australia, The Economic Times",
+   "Do Not Travel for the Gulf: AP (Bahrain, Saudi Arabia, UAE), AFP (also Qatar, Oman, Jordan), CNN (also Kuwait)",
+   "Trump, Mar-a-Lago, Jan 2: 'massive and devastating strikes' that 'dwarfed' Operation Epic Fury: ABC News 9:30 AM ET, The Economic Times",
+   "Iran asks for an emergency UN Security Council meeting: AP via PBS, AFP",
+   "New Congress meets Sunday noon ET, its leaders want to stop the war: NPR, ABC Australia, Times of Israel"
+  ],
+  "note": "The captions in Metricool also carry Trump's line from the 9 AM ET news conference."
+ }
+}

@@ -287,8 +287,8 @@
  },
  {
   "id": "spare-alaska",
-  "date": "2027-01-02",
-  "time": "10:00 AM",
+  "date": "2027-01-03",
+  "time": "12:00 PM",
   "series": "plate",
   "title": "Under two cents an acre",
   "first_line": "Russia sold Alaska for less than two cents an acre.",
@@ -305,7 +305,7 @@
    "Wikipedia"
   ],
   "poster": "metricool",
-  "post_id": 499501000,
+  "post_id": 499583071,
   "uuid": "7663233242730809414",
   "status": "PENDING",
   "seconds": 33.1,
@@ -324,13 +324,14 @@
   "seconds_long": 66.9,
   "plan_long": "stories/spare-alaska-tt.json",
   "tiktok": {
-   "post_id": 498985318,
+   "post_id": 499583093,
    "uuid": "-3063029422835088372",
    "status": "PENDING",
-   "time": "2027-01-02 10:00 AM",
+   "time": "2027-01-03 12:00 PM",
    "note": "long version, 66.9 s; moves with its Instagram post",
    "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/526f9e111c8af0a4c517a7e23770ae478452fc0d/02/spare-alaska-tt.mp4"
-  }
+  },
+  "moved": "Jan 2, 8:50 AM CT: from Saturday 10:00 AM to Sunday noon, both apps, when the morning news reel was ready"
  },
  {
   "id": "2027-01-02-pictures",
@@ -790,5 +791,61 @@
   "slot": "news",
   "seconds_long": 66.3,
   "plan_long": "stories/2027-01-02-gas-tt.json"
+ },
+ {
+  "id": "2027-01-02-overnight",
+  "date": "2027-01-02",
+  "time": "10:00 AM",
+  "slot": "news",
+  "series": "dispatch",
+  "title": "Drones hit U.S. embassies overnight",
+  "first_line": "Drones hit American embassies while you slept.",
+  "colours": "blue blush sea violet night aqua night red blue",
+  "object": "Saudi Arabia cut-out on red (cover)",
+  "sources": [
+   "U.S. Embassy in Riyadh hit by drones: Saudi defense ministry via ABC News (2 Iranian drones, minor damage, no casualties); AFP via 24 News HD (three hits, one diplomat reported a fire); AP via ABC Australia (on fire, two officials)",
+   "U.S. Embassy in Baghdad: AFP via 24 News HD; Iraq's military (five drone attacks) and Reuters, via The Economic Times",
+   "Doha and Bahrain, called reports in the reel: Qatar's interior ministry via CNN (search excerpt); AFP eyewitnesses via The Economic Times",
+   "Iran's Guard says it attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE, Bahrain: AFP via 24 News HD; five of them reported attacks: ABC Australia, AP via PBS",
+   "Saudi Arabia shot down 5 missiles: AP via PBS, AFP. Jordan 7: AFP, The Economic Times",
+   "GBU-43 on an island used by the Guard: U.S. Central Command via AP (PBS) and NPR. Farsi Island: ABC Australia, CNN, Fox via 24 News HD. Most powerful non-nuclear U.S. bomb: AP",
+   "Fordo: Iran's atomic agency via AP and AFP, IAEA via ABC Australia. Natanz: Israel's military via ABC Australia and The Economic Times, Iranian state TV via AFP. No radiation risk (Fordo): Iran's agency via AFP, IAEA via ABC Australia",
+   "Internet at 8%: NetBlocks via AP; near-total blackout: NetBlocks via AFP",
+   "Iraq's airspace closed for 24 hours: ABC Australia, The Economic Times",
+   "Do Not Travel for the Gulf: AP (Bahrain, Saudi Arabia, UAE), AFP (also Qatar, Oman, Jordan), CNN (also Kuwait)",
+   "Trump, Mar-a-Lago, Jan 2: 'massive and devastating strikes' that 'dwarfed' Operation Epic Fury: ABC News 9:30 AM ET, The Economic Times",
+   "Iran asks for an emergency UN Security Council meeting: AP via PBS, AFP",
+   "New Congress meets Sunday noon ET, its leaders want to stop the war: NPR, ABC Australia, Times of Israel"
+  ],
+  "peg": {
+   "news": "U.S. and Israel strike Iran; Iran strikes back",
+   "date": "2027-01-02",
+   "countries": null
+  },
+  "ask": "SEND TO SOMEONE WHO JUST WOKE UP",
+  "more": "TONIGHT: GAS, A DIME OR A DOLLAR?",
+  "poster": "metricool",
+  "post_id": 499583853,
+  "uuid": "-7384551187473808614",
+  "status": "PENDING",
+  "seconds": 34.4,
+  "seconds_long": 70.6,
+  "plan": "stories/2027-01-02-overnight.json",
+  "plan_long": "stories/2027-01-02-overnight.json",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/486800e43436612410275c6f8ae36afaa1185d8c/02/2027-01-02-overnight-ig.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/486800e43436612410275c6f8ae36afaa1185d8c/02/2027-01-02-overnight-ig-cover.jpg"
+  ],
+  "opening": "map, two cuts, bursts on Riyadh and Baghdad; first sentence 2.7 s, movement 5.2 2.3 3.4",
+  "checked": "2027-01-02 8:37 AM CT, ABC News live page",
+  "note": "No new photos: no browser in this run. Pages that open for the news check: PBS (AP's live updates), ABC News live, ABC Australia, 24 News HD (AFP), The Economic Times live. CNN and The Hill refuse the reader. A name in 'spell' also needs its sounds in 'sounds' (Natanz stopped the recording). Notes fly in a 'price' scene even when it isn't about money.",
+  "tiktok": {
+   "post_id": 499584237,
+   "uuid": "-4509277260866040324",
+   "status": "PENDING",
+   "time": "2027-01-02 10:00 AM",
+   "note": "long version, 70.6 s",
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/486800e43436612410275c6f8ae36afaa1185d8c/02/2027-01-02-overnight.mp4"
+  }
  }
 ]
