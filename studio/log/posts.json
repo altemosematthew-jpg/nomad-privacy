@@ -780,11 +780,12 @@
   "note": "Made in the chat on Friday night, at the owner's request ('super relevant news for the time and day'). It asks a question that Monday's 10:00 AM reel answers, once oil has traded. New objects from public-domain pictures: dime, dollar. The listening check hears 'iron' for Iran: measured, the narrator says ih-RAHN, as in Friday's reel, and a respelling made it no clearer, so the recording stayed.",
   "checked": "2027-01-02 8:03 AM CT: two lines changed this morning, because tankers stopped overnight: 'By Christmas, still eighty percent fewer ships' and 'By morning, shipowners were stopping their tankers' (Bloomberg, Reuters). New video and caption on Instagram, read back. The afternoon run rechecks it before 5:30 PM.",
   "tiktok": {
-   "post_id": 498875274,
+   "post_id": 499518145,
    "uuid": "-5020395575525293376",
    "status": "PENDING",
    "time": "2027-01-02 6:00 PM",
-   "note": "long version, 66.3 s"
+   "note": "long version, 66.3 s",
+   "media": "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/8e83c1076ec580099d9834bdbdfbad0f074f2109/02/2027-01-02-gas-tt.mp4"
   },
   "slot": "news",
   "seconds_long": 66.3,
