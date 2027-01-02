@@ -13,9 +13,9 @@ The scheduled task's prompt wins where it differs from this file. `MANUAL.md` ha
 | Any of those three | **The Tape** instead, only when a world event moved a market that day. The event opens the reel, the price is the result | `tape` |
 | No fixed day | **Pictures**: only when the owner asks. Paused as a regular post on Dec 31, 2026: 18 feed posts had 7 to 22 views each. The two already scheduled (Jan 2 and Jan 3, now 2:00 PM) still go out | `cards.py` |
 
-This table is for the day's own post, at **6:00 PM Central**. The morning reel, at **10:00 AM Central**, is always a Plate. If the afternoon run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
+This table is for the day's own post, at **6:00 PM Central**. The morning reel, at **10:00 AM Central**, is a Plate, unless a one-time morning task makes a news reel for it (the first one: Jan 2, 2027). If the afternoon run is late, schedule 20 minutes from now, but never after 9:30 PM (then leave it for tomorrow).
 **No reel that's only about a stock, an earnings report or a list of stocks.** Fifteen of them had a median of 20 views and lost 80% of viewers in three seconds; world stories had 140.
-Big news jumps the queue: when one story about a border, a port, a strait, oil, gold, trade or a deal leads the papers in ten or more countries, it is today's post whatever the weekday says. On a slow day make a Plate. Weak news is worse than an old story.
+**Big news jumps the queue.** When one story leads the news everywhere (papers in ten or more countries: a strike, a border, a port, a strait, oil, gold, trade, a deal), the 6:00 PM post is that story's newest turn, whatever the weekday says, made the same afternoon. Speed is the point: the Iran reel of Jan 1, 2027 went out about an hour after the first reports and had 1,100 views in two and a half hours, against a usual 150. The owner that evening: "need you to do the same thing for tomorrow super relevant news for the time and day". Each new reel on the same story starts from what is new since the last one, and answers a question people have ("A dime or a dollar?" on gas prices, `stories/2027-01-02-gas.json`). On a slow day make a Plate. Weak news is worse than an old story.
 
 **Two reels every day, 10:00 AM and 6:00 PM** (the owner's decision on Jan 1, 2027: "can you analyze peak times for traffic and post at these times can you do two reels per day spread out?"). Why these hours: in Metricool's hours for this time zone 10 AM comes first on all seven days and 6 PM is the second peak (66 to 97% of it; 2 PM has 56 to 68%). Metricool doesn't say whether those are his own followers. His own world stories agree: posted from 9 to 10:30 AM they had a median of 257 views (7 reels), from 11 AM to noon 123 (15), at 6 PM 183 (6). His five biggest reels all went out between 9:21 and 10:11 AM or just after 6 PM. Two big studies (Iconosquare, Buffer) call weekday mornings weak for reels and evenings strong, so the morning slot still has to prove itself.
 - The evening task "Gilded Ticker 10 AM reel" builds the morning reel the night before, every night. It has `"extra": true` and `"time": "10:00 AM"` in the log (11:10 AM and other times are from before Jan 2, 2027). It never counts as the day's own post: "today is covered" and "a day without a post" always mean the 6:00 PM slot.
@@ -91,13 +91,13 @@ They decide how far a reel goes. "331 to nothing" opened with a number over one 
 - A `map` flies in from far away, then cuts close and closer: `"close_view": [lon,lat,zoom]` is the last shot, `"far": 0.4` how far out it starts. The others punch in on `"focus": [x,y]` (in pixels), `"close": 1.45` says how close.
 - **Something happens on a word**: a burst, a stamp, a piece that tears off, a price that lands.
 - Not for now: a `wide` or `photo` opening (`stories/2026-12-31-flight.json`). It kept 39 and 45%.
-- The last shot of a `map` opening keeps zooming: `"push"` 1.26 by itself, 1.75 when the third second is too still. `python3 -I src/opening.py $S` measures the opening in 15 seconds, before anything is rendered.
+- The last shot of a `map` opening keeps zooming: `"push"` 1.26 by itself, 1.75 when the third second is too still. `python3 -I src/opening.py $S` measures the opening in 15 seconds, before anything is rendered. Still too still: `"far": 0.33`, a closer second `view`, and bursts big enough to fill a quarter of the frame, one in each second.
 - Still longer than 3 seconds? Cut words: he can't be hurried much. Years are long to say ("twenty twenty-seven" is five beats), so put them on screen and say "New Year's Day".
 - `check` measures all of it and prints `opening: ...`. A line starting with PROBLEMS means the reel doesn't go out until it's fixed.
 
 ### The two strips
 50 reels got 0 sends. People leave after 7 to 14 seconds and the spoken send line comes in the last four, so almost nobody heard it. Since Jan 1, 2027 every plan has, at the top level:
-- **`"ask": "SEND TO SOMEONE WHO SOLD TOO EARLY"`**: 38 letters or fewer, capitals, the same person as in the spoken line. The studio lays it under the headline from about second 6 to 11: gold, with a paper plane. To move it: `{"text":"...","from":6.5,"to":11,"y":760}`.
+- **`"ask": "SEND TO SOMEONE WHO SOLD TOO EARLY"`**: 38 letters or fewer, capitals, the same person as in the spoken line. The studio lays it under the headline from about second 6 to 11: gold, with a paper plane. To move it: `{"text":"...","from":6.5,"to":11,"y":760}`. Keep it out of a `price` scene (it covers the counter) and a `split` scene (it covers the panel's words): give it other seconds, or `"y": 1215`. `more` takes the same form.
 - **`"more"`**: the cream strip in the last scene. By itself it says FOLLOW FOR THE NEXT MAP STORY. When the next post is already scheduled, name it: `"more": "TONIGHT: WHO LOST ALASKA"`.
 - Look at both on the sheet: `look $S 7,9,<last second - 1>`. Nothing may lie under them. `check` calls a missing send strip a problem.
 - A reel that is already finished gets them with `src/addcall.py`, without touching its sound.
@@ -106,7 +106,7 @@ They decide how far a reel goes. "331 to nothing" opened with a number over one 
 `stories/example-plate.json` is a finished one: copy its shape. Top level: `id` (date-series), `series`, `tape` (the real prices or facts printed on the gold tape), `sounds`, `ask`, `more`, `scenes`, `cover`.
 
 Every scene: `say` (one sentence, or a list), `kind`, `bg`, `head`.
-**Headlines** (`head`: up to 3 rows): a word appears when it is spoken. `WORD@said` waits for another spoken word (`$157@hundred`, or `@0` for at once), `WORD*` takes the accent colour, `_` joins (`S&P_500@five`). For a long sentence use `heads`, a list of headlines that replace each other. Scene 1 is different: its headline is all there from the first frame.
+**Headlines** (`head`: up to 3 rows): a word appears when it is spoken. `WORD@said` waits for another spoken word (`$157@hundred`, or `@0` for at once), `WORD*` takes the accent colour (with both, the star goes last: `$3.22@nine*`), `_` joins (`S&P_500@five`). For a long sentence use `heads`, a list of headlines that replace each other. Scene 1 is different: its headline is all there from the first frame.
 **Timing words** (`say`, `from`, `to`, `hit`, `leave`...): a spoken word, `word:2` for its second time, or seconds after the scene starts.
 **Colours** (`bg`): Plates `blue turq green lilac`, Dispatch `red aqua blush sea`, Tape `violet green mint lilac`, plus `night`. Change it every scene.
 
@@ -159,9 +159,9 @@ Pictures: write a plan like `stories/example-cards.json`, then `python3 -I src/c
 3. Two or three short paragraphs with exact numbers, dates and the other causes.
 4. One reason to follow: "Two new map stories every day, 10 AM and 6 PM Central. Follow for tonight's: Russia, Alaska and two cents an acre." If the next post doesn't exist yet, the second sentence is "Follow for the next one."
 5. `Sources: ...` with photo and map credits (`Maps: Natural Earth and NOAA relief.`), `Narrated by an AI voice.` on narrated reels, `Not financial advice.` whenever money or markets appear.
-6. **Five hashtags, never more** (Instagram's own limit). They are labels, not fuel: the words in the caption and on screen matter more. Two or three for the places or things in the reel, one that its fans follow (#nychistory, #alaskahistory, #oilprices), then `#geography #maps` for a Plate, `#geopolitics #worldnews` for a Dispatch, `#geopolitics #economics` when money is the story. Never #viral, #fyp, #news, #politics or #stocks.
+6. **Five hashtags, never more** (Instagram's own limit). They are labels, not fuel: the words in the caption and on screen matter more. Two or three for the places or things in the reel, one that its fans follow (#nychistory, #alaskahistory, #oilprices), then `#geography #maps` for a Plate, `#geopolitics #worldnews` for a Dispatch, `#geopolitics #economics` when money is the story. On the day's biggest story, its own names come first (#iran, #straitofhormuz), then #worldnews. Never #viral, #fyp, #news, #politics or #stocks. **The five count for the whole post, comments included:** Instagram doesn't post a comment that takes it past five. So no hashtags in the first comment, and no lists for the owner to paste under a post.
 
-**First comment:** one extra fact, no link.
+**First comment:** one extra fact, no link, no hashtags.
 
 1. Upload to the month's media branch, plain push, never `main`, never force:
    `bash studio/src/host.sh work/out/<id>.mp4 work/out/<id>-cover.jpg` prints the public links.

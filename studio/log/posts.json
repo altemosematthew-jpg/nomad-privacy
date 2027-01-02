@@ -231,7 +231,7 @@
  },
  {
   "id": "spare-alaska",
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "time": "6:00 PM",
   "series": "plate",
   "title": "Under two cents an acre",
@@ -249,20 +249,21 @@
    "Wikipedia"
   ],
   "poster": "metricool",
-  "post_id": 498640149,
+  "post_id": 498832755,
   "uuid": "7663233242730809414",
   "status": "PENDING",
   "seconds": 33.7,
   "plan": "stories/spare-alaska.json",
   "opening": "new: whole claim in frame one, two cuts in 3 s",
-  "note": "NOT A SPARE ANY MORE: this is January 2's own 6:00 PM post, at the owner's request on Jan 1, 2027. Do not move it. Made on Dec 26 with the older voice. Earlier moves: Dec 30 to Jan 1, Jan 1 to Jan 4. On Jan 1 the two strips were laid over the finished picture (src/addcall.py, sound untouched), and the caption got the send line second, Alaska's statehood day (Jan 3, 1959) and a reason to follow; new tags.",
-  "checked": "2027-01-01 6:37 PM CT: read back after the change: Sat Jan 2, 6:00 PM, new video, same cover and first comment, AI label on. There is no spare now: the next run builds one.",
+  "note": "THE SPARE: it holds Sunday January 3, 6:00 PM, so that day is never empty. The Sunday afternoon run makes a fresh post and moves this one on. Made on Dec 26 with the older voice. Earlier moves: Dec 30 to Jan 1, Jan 1 to Jan 4, then Jan 2. On Jan 1 the two strips were laid over the finished picture (src/addcall.py, sound untouched). The caption has no date in it that can go stale.",
+  "checked": "2027-01-01 9:47 PM CT: moved from Sat Jan 2, 6:00 PM to Sun Jan 3, 6:00 PM, because Saturday evening went to gas prices and Iran. Read back: video, cover, first comment and AI label in place.",
   "ask": "SEND TO SOMEONE WHO SOLD TOO EARLY",
   "more": "FOLLOW FOR TOMORROW’S MAP STORY",
   "peg": null,
   "media": [
    "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/0a3c0174f3010cc91ee2555533fdcf10e01a0078/01/2027-01-02-alaska.mp4"
-  ]
+  ],
+  "spare": true
  },
  {
   "id": "2027-01-02-pictures",
@@ -385,7 +386,7 @@
  },
  {
   "id": "2027-01-03-plate",
-  "date": "2027-01-03",
+  "date": "2027-01-05",
   "time": "10:00 AM",
   "series": "plate",
   "title": "Manhattan for a nutmeg island",
@@ -403,7 +404,7 @@
    "Wikipedia, Run (island)"
   ],
   "poster": "metricool",
-  "post_id": 498732564,
+  "post_id": 498832773,
   "uuid": "3973308627281593313",
   "status": "PENDING",
   "seconds": 35.0,
@@ -414,7 +415,7 @@
   ],
   "opening": "new: map, two cuts, FOR NUTMEG stamp; first sentence 2.7 s, movement 5.7 2.6 2.8",
   "note": "Built ahead on Dec 31, 2026, 3:45 to 4:30 PM CT: today's 6 PM post and the spare were both in place. Closed history, so it was scheduled at once; read back: Jan 3, 6:00 PM, video and cover attached, AI label on. NO REAL PHOTOS: this run had no browser, the shell can't reach Wikimedia or NASA (the proxy answers 403) and the page reader's picture downloads wait for an approval nobody gives. Maps and objects only, like the Dec 25 to 28 Plates. Free NASA pictures found for a later run that can download them: Run from space (PIA22133, ASTER, Jan 5 2016) and Manhattan from the space station (ISS039-E-18538, May 5 2014). The swap is the popular telling; the treaty let each side keep what it held, and the reel and caption say so. The listener missed a word in 'made it official', so the line became 'signed a treaty'; after that every line was heard as written. New objects: coin-gold (the coin, tinted) and netherlands. A route that runs west prints its tape text upside down, so this one is a thin line (w 16). The dark frame at 21.2 s on the check sheet is the cut into the world map: one tenth of a second, measured. Left out, one source each: the 6,000 percent markup, lights only at night, the street named Jalan Manhattan, the day July 31, Ceylon and Singapore. Research: 3 searches and 9 page reads. On Jan 1 the two strips were laid over the finished picture (src/addcall.py, sound untouched), and the caption got the send line second, a reason to follow and new tags.",
-  "checked": "2027-01-01 7:58 PM CT: moved from 6:00 PM to 10:00 AM: it is Sunday's morning reel. The caption's follow line now says two stories a day. The 6:00 PM slot on Jan 3 is open for the afternoon run.",
+  "checked": "2027-01-01 9:47 PM CT: moved from Sun Jan 3 to Tue Jan 5, 10:00 AM, to leave the weekend to the Iran news. Read back: video, cover, first comment and AI label in place.",
   "ask": "SEND TO SOMEONE IN NEW YORK",
   "more": "FOLLOW FOR TOMORROW’S MAP STORY",
   "peg": null,
@@ -486,6 +487,10 @@
    "news": "EU ban on Russian LNG in full effect",
    "date": "2027-01-01",
    "countries": null
+  },
+  "early": {
+   "read": "2027-01-01 9:40 PM CT, under 4 h after posting, public counts",
+   "views": 334
   }
  },
  {
@@ -534,7 +539,13 @@
   "opening": "new: map, Iran lights up with four reported blasts, two cuts (1.23 and 2.47 s), then the strait; movement 4.0 1.7 2.9",
   "note": "Asked for by the owner at 6:52 PM CT, about 90 minutes after the strikes began: 'Make a post and post it asap that's high quality about u.s. bombing iran'. Third reel of the day, so it's an extra and read on its own. Built in 18 minutes. Three new public domain photos: tomahawk-2017 (U.S. Navy, USS Ross), hormuz-night and hormuz-space (NASA). Claims by each military are labelled. No deaths mentioned. Words avoided: 'bombed' (the U.S. didn't say whether bombers took part). First reel made with the new send and follow strips built in.",
   "checked": "2027-01-01 7:08 PM CT: facts rechecked against CNN, PBS/AP and ABC just before scheduling. 7:15 PM CT: published, with cover, first comment and AI label.",
-  "url": "https://www.instagram.com/reel/DhrK6iZiMFs/"
+  "url": "https://www.instagram.com/reel/DhrK6iZiMFs/",
+  "early": {
+   "read": "2027-01-01 9:40 PM CT, 2 h 27 min after posting, public counts",
+   "views": 1100,
+   "likes": 5,
+   "comments": 1
+  }
  },
  {
   "id": "2027-01-02-iran-oil",
@@ -569,7 +580,7 @@
   "ask": "SEND TO SOMEONE WHO FILLS UP AT BP",
   "more": "FOLLOW FOR THE NEXT MAP STORY",
   "poster": "metricool",
-  "post_id": 498742142,
+  "post_id": 498832789,
   "uuid": "7236814314238724658",
   "status": "PENDING",
   "seconds": 35.6,
@@ -580,6 +591,45 @@
   ],
   "opening": "new: map, Iran in gold, 1901 stamp, two cuts (1.13 and 2.13 s); first sentence 3.0 s, movement 3.3 1.6 2.6",
   "note": "First reel of the two-a-day plan (10:00 AM and 6:00 PM), made in the chat on Jan 1. Four new public domain photos: london-tower-bridge-1890s, iran-first-well (small file, used as a print), gusher-texas-1901 (labelled as Texas), hms-queen-elizabeth-1915. Another photo of the well carried a Getty mark and was left out.",
-  "checked": "2027-01-01 8:06 PM CT: scheduled for Sat Jan 2, 10:00 AM with cover, first comment and AI label."
+  "checked": "2027-01-01 9:47 PM CT: Sat Jan 2, 10:00 AM, follow line now says 'Follow for the next one.' It is the fallback for the Saturday morning news reel: that run moves it to Sunday Jan 3, 10:00 AM when its own reel is ready."
+ },
+ {
+  "id": "2027-01-02-gas",
+  "date": "2027-01-02",
+  "time": "6:00 PM",
+  "series": "tape",
+  "title": "A dime or a dollar?",
+  "first_line": "One Iran strike moved gas a dime. The next, a dollar.",
+  "bg": "violet map, mint, green, night, blue map, lilac, red map, aqua, split; cover violet",
+  "object": "dollar bill (cover), dime",
+  "topic": "U.S. gas prices after the strikes on Iran: June 2025 (+9 cents), March 2026 (+$1.00), Strait of Hormuz, oil reopens Sunday Jan 3",
+  "sources": [
+   "June 2025: $3.13 on Fri June 13 (AAA via KOMO), $3.22 on June 23 (AAA Northeast survey; E&E News citing AAA; AAA Oregon/Idaho June 24), $3.20 on June 27 (Fox, AAA). No supply was disrupted and the risk of a closure dropped (Lipow Oil Associates via Fox 5)",
+   "2026: $2.98 on Feb 26 and Feb 28 to $3.98 on Mar 26 (AAA newsroom, 'National Gas Average Jumps One Dollar in One Month'; AAA Oregon; Inquirer: $3.84 on Mar 18; PBS/AP: $4.02 on Mar 31)",
+   "Iran shut the strait after Feb 28, 2026: Wikipedia (2026 Strait of Hormuz crisis: tanker traffic near zero); CBS (shipments stalled); Straits.live (day 305 since Iran closed it)",
+   "About a fifth of the world's oil before the war: EIA; CBS. Narrowest point 21 nautical miles (about 24 miles): EIA; Wikipedia (39 km)",
+   "At least 176 crossings Dec 17 to 23, about 80% below pre-war, pre-war about 124 a day: UKMTO via Straits.live; the week before 174, 80% below: UKMTO via Iran International. The U.S. counted 209 that week; CENTCOM says it is open and counts more",
+   "U.S. and Israel struck Iran Friday Jan 1, 2027: NPR, PBS, CNN. Regular gas $3.33 on Jan 1, 2027: AAA; The Center Square. Oil futures reopen Sunday Jan 3, 6 PM Eastern: Yahoo Finance; The Company Chronicle"
+  ],
+  "peg": {
+   "news": "U.S. and Israel strike Iran",
+   "date": "2027-01-01",
+   "countries": null
+  },
+  "ask": "SEND TO SOMEONE WITH A LONG COMMUTE",
+  "more": "FOLLOW: THE ANSWER IS OUT MONDAY",
+  "poster": "metricool",
+  "post_id": 498849248,
+  "uuid": "-2330821043589462404",
+  "status": "PENDING",
+  "seconds": 32.5,
+  "plan": "stories/2027-01-02-gas.json",
+  "media": [
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/2f4db9b2673c8b5d4bb212e5de4e984deebd4540/01/2027-01-02-gas.mp4",
+   "https://raw.githubusercontent.com/altemosematthew-jpg/nomad-privacy/2f4db9b2673c8b5d4bb212e5de4e984deebd4540/01/2027-01-02-gas-cover.jpg"
+  ],
+  "opening": "new: map, two cuts, +9 cents and +$1.00 bursts; first sentence 2.9 s, movement 3.2 1.5 2.2",
+  "note": "Made in the chat on Friday night, at the owner's request ('super relevant news for the time and day'). It asks a question that Monday's 10:00 AM reel answers, once oil has traded. New objects from public-domain pictures: dime, dollar. The listening check hears 'iron' for Iran: measured, the narrator says ih-RAHN, as in Friday's reel, and a respelling made it no clearer, so the recording stayed.",
+  "checked": "2027-01-01 10:07 PM CT: scheduled for Sat Jan 2, 6:00 PM and read back: video, cover, first comment, AI label on, five hashtags. Saturday afternoon's run rechecks the facts (post.recheck in the plan)."
  }
 ]

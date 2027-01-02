@@ -1,6 +1,7 @@
 # Story ideas that already score well
 Starting points, not facts. Check every number in two sources before it goes in a script. Cross an idea out here once it's posted.
 **What works best on this page: a country that lost, sold, swapped or never had something you can see on a map.** Ethiopia's coast 1,264 views, Bolivia's coast 869; the usual reel gets 150.
+**A format for a morning after big news: "While you slept".** One world map that jumps to three to five places, one new fact at each, the biggest first. A page much like this one (@themoderneconomy) had 202,000 views with "The past 24 hours in America" told that way (seen Jan 1, 2027). First try here: Jan 2, 2027, 10:00 AM. Needs a run that starts after the morning's news, never the evening before.
 ## When it's in the news: look here first
 Find the day's big stories (RUNBOOK section 3), then the country in this list. "Seen" = good sources seen on Jan 1, 2027: 2 is two, 1 is one, 0 is from memory. Every one still needs two sources opened in the run that builds it.
 | In the news | The true story behind it | A first line | Seen |

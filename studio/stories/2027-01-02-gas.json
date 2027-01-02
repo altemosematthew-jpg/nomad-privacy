@@ -1,0 +1,489 @@
+{
+ "id": "2027-01-02-gas",
+ "series": "tape",
+ "tape": "REGULAR GAS   JUNE 2025: +9¢   MARCH 2026: +$1.00   JAN 1, 2027: $3.33   OIL TRADES SUNDAY 6 PM ET   ▼",
+ "ask": {
+  "text": "SEND TO SOMEONE WITH A LONG COMMUTE",
+  "from": 4.5,
+  "to": 7.5
+ },
+ "more": {
+  "text": "FOLLOW: THE ANSWER IS OUT MONDAY",
+  "y": 1215
+ },
+ "scenes": [
+  {
+   "say": [
+    "One *Iran* strike moved gas a dime. The next, a **dollar**."
+   ],
+   "kind": "map",
+   "style": "violet",
+   "view": [
+    [
+     47.0,
+     32.0,
+     22
+    ],
+    [
+     53.4,
+     31.4,
+     60
+    ]
+   ],
+   "close_view": [
+    -97.0,
+    39.5,
+    15
+   ],
+   "cuts": [
+    1.15,
+    2.2
+   ],
+   "far": 0.33,
+   "fill": [
+    [
+     "Iran",
+     "rose"
+    ],
+    [
+     "United States of America",
+     "gold"
+    ]
+   ],
+   "head": [
+    "ONE IRAN STRIKE*",
+    "MOVED GAS A DIME*",
+    "THE NEXT, A DOLLAR*"
+   ],
+   "marks": [
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": "iran"
+    },
+    {
+     "at": [
+      59.61,
+      36.3
+     ],
+     "look": "burst",
+     "r": 74,
+     "say": "strike"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": 1.16
+    },
+    {
+     "at": [
+      51.67,
+      32.65
+     ],
+     "look": "burst",
+     "r": 84,
+     "say": 1.32
+    }
+   ],
+   "stamps": [
+    {
+     "text": "+9¢",
+     "say": "gas",
+     "until": "dollar",
+     "x": 540,
+     "y": 1010,
+     "size": 190,
+     "col": "blue",
+     "rot": -0.08
+    },
+    {
+     "text": "+$1",
+     "say": "dollar",
+     "x": 540,
+     "y": 1010,
+     "size": 250,
+     "col": "red",
+     "rot": 0.07
+    }
+   ]
+  },
+  {
+   "say": [
+    "June of twenty twenty-five? *Nine* cents."
+   ],
+   "kind": "hero",
+   "bg": "mint",
+   "cut": "dime",
+   "w": 430,
+   "hit": "nine",
+   "head": [
+    "JUNE 2025@twenty:2",
+    "$3.13@nine TO@nine $3.22@nine*"
+   ],
+   "labels": [
+    {
+     "text": "U.S. average, regular gas, June 13 to 23, 2025: AAA",
+     "say": 0.5,
+     "y": 770,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "say": [
+    "Last *March*? A **dollar**, in four weeks."
+   ],
+   "kind": "price",
+   "bg": "green",
+   "points": [
+    [
+     "Feb 26",
+     2.98
+    ],
+    [
+     "Mar 26",
+     3.98
+    ]
+   ],
+   "pre": "$",
+   "dec": 2,
+   "from": "last",
+   "to": "four",
+   "ride": "dollar",
+   "w": 300,
+   "unit": "Regular gas, a gallon, 2026: AAA",
+   "head": [
+    "LAST MARCH",
+    "A DOLLAR*",
+    "IN 4@four WEEKS"
+   ]
+  },
+  {
+   "say": [
+    "The difference? This *gap*. Just over twenty miles **wide**."
+   ],
+   "kind": "wide",
+   "bg": "night",
+   "heads": [
+    [
+     "THE DIFFERENCE?*"
+    ],
+    [
+     "THIS GAP*",
+     "JUST OVER",
+     "20@twenty MILES WIDE"
+    ]
+   ],
+   "pics": [
+    {
+     "file": "hormuz-space.jpg",
+     "from": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "to": [
+      0.56,
+      0.3,
+      1.75
+     ],
+     "note": "The Strait of Hormuz from space, 2020: NASA"
+    }
+   ],
+   "labels": [
+    {
+     "text": "Iran",
+     "say": "gap",
+     "x": 700,
+     "y": 772,
+     "size": 40
+    },
+    {
+     "text": "Oman",
+     "say": "gap",
+     "x": 560,
+     "y": 1330,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "say": [
+    "The first time, ships kept *sailing*. The second time, Iran shut it **down**."
+   ],
+   "kind": "map",
+   "style": "blue",
+   "view": [
+    [
+     55.9,
+     26.0,
+     120
+    ],
+    [
+     56.3,
+     26.3,
+     150
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "heads": [
+    [
+     "THE FIRST TIME",
+     "SHIPS KEPT",
+     "SAILING*"
+    ],
+    [
+     "THE SECOND TIME",
+     "IRAN SHUT",
+     "IT DOWN*"
+    ]
+   ],
+   "route": {
+    "pts": [
+     [
+      54.3,
+      25.9
+     ],
+     [
+      55.4,
+      26.1
+     ],
+     [
+      56.1,
+      26.45
+     ],
+     [
+      56.5,
+      26.5
+     ],
+     [
+      56.8,
+      26.0
+     ],
+     [
+      57.1,
+      25.3
+     ]
+    ],
+    "say": "ships",
+    "to": "sailing",
+    "ride": "tanker",
+    "w": 30
+   },
+   "stamps": [
+    {
+     "text": "SHUT",
+     "say": "shut",
+     "x": 600,
+     "y": 1060,
+     "size": 220,
+     "col": "red",
+     "rot": -0.08
+    }
+   ],
+   "marks": [
+    {
+     "at": [
+      56.4,
+      27.6
+     ],
+     "name": "Iran",
+     "say": 0,
+     "dy": 0,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": [
+    "Today? *Eighty* percent fewer ships than before the **war**."
+   ],
+   "kind": "count",
+   "bg": "lilac",
+   "n": 124,
+   "unit": "ship",
+   "leave": "eighty",
+   "stay": 25,
+   "from": 0.0,
+   "to": 0.5,
+   "key": "1 ship = 1 a day",
+   "head": [
+    "TODAY: 80%@eighty*",
+    "FEWER SHIPS THAN",
+    "BEFORE THE WAR"
+   ],
+   "credit": "At least 25 ships a day, Dec 17 to 23: UKMTO. The U.S. military counts more"
+  },
+  {
+   "say": [
+    "Friday night, America hit Iran *again*."
+   ],
+   "kind": "map",
+   "style": "red",
+   "view": [
+    [
+     53.4,
+     32.6,
+     42
+    ],
+    [
+     53.4,
+     32.2,
+     50
+    ]
+   ],
+   "fill": [
+    [
+     "Iran",
+     "gold"
+    ]
+   ],
+   "head": [
+    "FRIDAY NIGHT",
+    "AMERICA HIT",
+    "IRAN AGAIN*"
+   ],
+   "marks": [
+    {
+     "at": [
+      51.39,
+      35.69
+     ],
+     "name": "Tehran",
+     "look": "burst",
+     "r": 54,
+     "say": "hit"
+    },
+    {
+     "at": [
+      46.29,
+      38.08
+     ],
+     "name": "Tabriz",
+     "look": "burst",
+     "r": 54,
+     "say": "iran"
+    },
+    {
+     "at": [
+      51.67,
+      32.65
+     ],
+     "name": "Isfahan",
+     "look": "burst",
+     "r": 54,
+     "say": "iran"
+    },
+    {
+     "at": [
+      59.61,
+      36.3
+     ],
+     "name": "Mashhad",
+     "look": "burst",
+     "r": 54,
+     "say": "again"
+    }
+   ]
+  },
+  {
+   "say": [
+    "Oil trades again **Sunday** night."
+   ],
+   "kind": "sign",
+   "bg": "aqua",
+   "title": "OIL MARKET",
+   "h": 760,
+   "lines": [
+    {
+     "text": "CLOSED",
+     "say": 0.05,
+     "size": 120,
+     "strike": "again"
+    },
+    {
+     "text": "SUNDAY",
+     "say": "sunday",
+     "size": 130,
+     "hot": 1
+    },
+    {
+     "text": "6 PM EASTERN",
+     "say": "night",
+     "size": 92
+    }
+   ],
+   "head": [
+    "OIL TRADES AGAIN",
+    "SUNDAY* NIGHT"
+   ]
+  },
+  {
+   "say": [
+    "What will it be *this* time? A dime, or a **dollar**?"
+   ],
+   "kind": "split",
+   "panels": [
+    {
+     "head": [
+      "THIS TIME:",
+      "A DIME?*"
+     ],
+     "bg": "mint",
+     "cut": "dime",
+     "w": 300
+    },
+    {
+     "head": [
+      "OR A DOLLAR?*"
+     ],
+     "bg": "green",
+     "cut": "dollar",
+     "w": 760,
+     "x": 540
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "scene": 1,
+  "head": [
+   "IRAN AND YOUR GAS*",
+   "DIME OR DOLLAR?"
+  ],
+  "set": {
+   "cut": "dollar",
+   "w": 820,
+   "bg": "violet"
+  }
+ },
+ "post": {
+  "day": "2027-01-02",
+  "time": "6:00 PM",
+  "type": "REEL",
+  "caption": "Will gas prices jump after the new U.S. strikes on Iran? In 2025 they moved 9 cents. In 2026, a dollar in four weeks.\n\nSend this to someone with a long commute.\n\nJune 2025: Israel and the U.S. struck Iran, and ships kept sailing through the Strait of Hormuz. The U.S. average for regular gas went from $3.13 on June 13 to $3.22 on June 23, and was back at $3.20 four days later.\n\nFebruary 28, 2026: the U.S. and Israel struck again, and Iran shut the strait. The average went from $2.98 on February 26 to $3.98 on March 26.\n\nHormuz is just over 20 miles wide at its narrowest point. Before the war, about a fifth of the world's oil passed through it. In the week of December 17 to 23 the UK's shipping monitor, UKMTO, confirmed at least 176 crossings, about 80% below normal. The U.S. military says more ships get through.\n\nOn Friday night, January 1, the U.S. and Israel struck Iran again. Regular gas averaged $3.33 that day. Oil trading opens Sunday at 6 PM Eastern, so nobody knows the answer yet. Refineries, taxes and the season move gas prices too.\n\nWhat do you think it will be this time, a dime or a dollar?\n\nTwo new map stories every day, 10 AM and 6 PM Central. Follow for the answer on Monday.\n\nSources: AAA, AAA Northeast, U.S. Energy Information Administration, UKMTO via Iran International and Straits.live, CBS News, PBS, Yahoo Finance, NPR. The photo of the strait is from 2020 (NASA). Maps: Natural Earth and NOAA relief. Narrated by an AI voice. Not financial advice.\n\n#gasprices #iran #oilprices #straitofhormuz #worldnews",
+  "comment": "On a 15-gallon tank, that dollar was $15 more for every fill-up.",
+  "recheck": "Before it goes out: is oil trading still closed until Sunday 6 PM Eastern; has the Strait of Hormuz opened, closed or been hit since Friday; have the strikes stopped; AAA's average today. Fix the caption if a number moved. If a spoken line is no longer true, don't let it go out.",
+  "facts": [
+   "June 2025: $3.13 on Fri June 13 (AAA via KOMO), $3.22 on June 23 (AAA Northeast survey; E&E News citing AAA; AAA Oregon/Idaho June 24), $3.20 on June 27 (Fox, AAA). No supply was disrupted and the risk of a closure dropped (Lipow Oil Associates via Fox 5)",
+   "2026: $2.98 on Feb 26 and Feb 28 to $3.98 on Mar 26 (AAA newsroom, 'National Gas Average Jumps One Dollar in One Month'; AAA Oregon; Inquirer: $3.84 on Mar 18; PBS/AP: $4.02 on Mar 31)",
+   "Iran shut the strait after Feb 28, 2026: Wikipedia (2026 Strait of Hormuz crisis: tanker traffic near zero); CBS (shipments stalled); Straits.live (day 305 since Iran closed it)",
+   "About a fifth of the world's oil before the war: EIA; CBS. Narrowest point 21 nautical miles (about 24 miles): EIA; Wikipedia (39 km)",
+   "At least 176 crossings Dec 17 to 23, about 80% below pre-war, pre-war about 124 a day: UKMTO via Straits.live; the week before 174, 80% below: UKMTO via Iran International. The U.S. counted 209 that week; CENTCOM says it is open and counts more",
+   "U.S. and Israel struck Iran Friday Jan 1, 2027: NPR, PBS, CNN. Regular gas $3.33 on Jan 1, 2027: AAA; The Center Square. Oil futures reopen Sunday Jan 3, 6 PM Eastern: Yahoo Finance; The Company Chronicle"
+  ]
+ }
+}
