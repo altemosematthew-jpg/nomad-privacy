@@ -25,6 +25,10 @@
    "follows": 0,
    "likes": 2,
    "comments": 1
+  },
+  "tiktok": {
+   "status": "LEFT OUT",
+   "note": "old look, and its news is out of date (chip bill decided by Jan 1; no immediate plan to strike Iran). Only if the owner asks."
   }
  },
  {
@@ -53,6 +57,10 @@
    "avg_seconds": 6.7,
    "likes": 2,
    "comments": 1
+  },
+  "tiktok": {
+   "status": "LEFT OUT",
+   "note": "old look, and its news is out of date (chip bill decided by Jan 1; no immediate plan to strike Iran). Only if the owner asks."
   }
  },
  {
@@ -82,11 +90,11 @@
    "comments": 2
   },
   "tiktok": {
-   "post_id": 498886182,
+   "post_id": 498912979,
    "uuid": "6425872557243713758",
    "status": "PENDING",
-   "time": "2027-01-03 2:00 PM",
-   "note": "send strip in cream (gold on yellow didn't show), follow strip; new cover with the Bolivia cut-out on turquoise"
+   "time": "2027-01-02 12:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
   }
  },
  {
@@ -120,7 +128,14 @@
   "status": "PUBLISHED",
   "opening": "new, Dec 24 evening: whole claim in frame one, two cuts in 3 s",
   "checked": "2026-12-28 3:45 PM CT: Metricool shows it published.",
-  "url": "https://www.instagram.com/reel/DheLNpAhRpr/"
+  "url": "https://www.instagram.com/reel/DheLNpAhRpr/",
+  "tiktok": {
+   "post_id": 498914872,
+   "uuid": "3989059310282033805",
+   "status": "PENDING",
+   "time": "2027-01-02 4:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2026-12-28-plate",
@@ -152,11 +167,11 @@
   "url": "https://www.instagram.com/reel/Dhgv0CNh59g/",
   "checked": "2026-12-29 3:46 PM CT: Metricool shows it published.",
   "tiktok": {
-   "post_id": 498886147,
+   "post_id": 498912990,
    "uuid": "-4482902060425853552",
    "status": "PENDING",
-   "time": "2027-01-02 2:00 PM",
-   "note": "send and follow strips laid over the finished reel; same cover as on Instagram"
+   "time": "2027-01-02 8:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
   }
  },
  {
@@ -187,7 +202,14 @@
   "opening": "new: whole claim in frame one, two cuts in 3 s",
   "note": "Built on Dec 29 from four outlets, then rechecked at 4:12 PM CT against two Dec 29 reports: relations still severed, no second strike, no talks agreed. Scheduled at 4:18 PM CT after the spare had moved to Dec 30. Left out because only one source would open: cancelled flights and the FAA airspace ban. Research used 6 searches and 9 page reads, plus 6 pages that would not open.",
   "url": "https://www.instagram.com/reel/DhjUni7B1Md/",
-  "checked": "2026-12-30 3:45 PM CT: Metricool shows it published."
+  "checked": "2026-12-30 3:45 PM CT: Metricool shows it published.",
+  "tiktok": {
+   "post_id": 498915234,
+   "uuid": "-4999769651233927372",
+   "status": "PENDING",
+   "time": "2027-01-03 12:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2026-12-30-dispatch",
@@ -216,7 +238,14 @@
   "opening": "new: whole claim in frame one, two cuts in 3 s",
   "note": "Built on Dec 30 from three news agencies (AP, Reuters, AFP), then rechecked at 4:05 PM CT with one search and two more pages: nothing quoted was withdrawn and no second incident was reported. The apology is the Finnish president's account (Reuters, AFP); the Kremlin's own wording was in none of the reports, so the reel and the caption say 'Finland says'. Scheduled at 4:30 PM CT after the spare had moved to Jan 1; Metricool shows it at 6:00 PM with video and cover attached and the AI label on. Listener: in line 0 the name Putin was heard wrong on three takes ('prudent', 'who didn't', 'houan') and right in line 5. It is a name, it is on screen from the first frame and no PROBLEMS line was left, so it went out; listen to the first second if this reel does badly. Left out, one source each: the first shot Finland fired at a hostile target since the Second World War (AP), the first Russian cruise missile downed by a NATO country since 2022 (Reuters), the 450 kg warhead (AP). Research: 6 searches and 8 page reads, plus 6 pages that would not open (3 of them were links copied from another page, which the reader refuses without an approval). 45 tool calls. Leads for coming days, not confirmed: Taiwan answering Trump's remarks about China (Dec 29); Trump saying he would let the chip bill become law without signing it; Mongolia's new Buddhist leader and China (Dec 29).",
   "url": "https://www.instagram.com/reel/Dhl5gq_xWMz/",
-  "checked": "2026-12-31 3:45 PM CT: Metricool shows it published."
+  "checked": "2026-12-31 3:45 PM CT: Metricool shows it published.",
+  "tiktok": {
+   "post_id": 498914882,
+   "uuid": "-811826673424381760",
+   "status": "PENDING",
+   "time": "2027-01-03 4:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2026-12-31-pictures",
@@ -335,7 +364,14 @@
   "plan": "stories/2026-12-31-flight.json",
   "opening": "new: three photos cut in on the words, plane flying through",
   "note": "First reel with the new narrator and full-screen photos. The owner asked for two or three posts on Dec 31, better pictures and a more human voice. Opening line had to be New Year's Day and Eve: the years took 3.4 seconds to say.",
-  "url": "https://www.instagram.com/reel/DhoCwssisue/"
+  "url": "https://www.instagram.com/reel/DhoCwssisue/",
+  "tiktok": {
+   "post_id": 498913084,
+   "uuid": "-879900165091605623",
+   "status": "PENDING",
+   "time": "2027-01-03 8:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2026-12-31-rent",
@@ -365,7 +401,14 @@
   "opening": "new: map, two cuts, NOT CASHED stamp",
   "note": "Second Cuba reel in three days, a different angle from the Dec 29 dispatch. Reuters in 2007 wrote $4,085 a month; official sources say a year. The small listener misheard Guantanamo Bay; a stronger one heard every word.",
   "checked": "2027-01-01 3:45 PM CT: Metricool shows it published.",
-  "url": "https://www.instagram.com/reel/DhoeZ3TvwLK/"
+  "url": "https://www.instagram.com/reel/DhoeZ3TvwLK/",
+  "tiktok": {
+   "post_id": 498915293,
+   "uuid": "2071992080352822931",
+   "status": "PENDING",
+   "time": "2027-01-04 12:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2026-12-31-cosmonaut",
@@ -396,7 +439,14 @@
   "opening": "new: rocket, Mir, then the Soviet Union on a map, USSR: GONE stamp",
   "note": "Third post of the day, at the owner's request. Sources differ on 311 or 312 days (NASA-based ones say 311). He was told to stay and agreed, so the script says Moscow tells him to stay. First version said Russia still rents his launchpad: wrong, the Gagarin pad was handed back to Kazakhstan in 2025, so it became the spaceport before it was posted.",
   "checked": "2027-01-01 3:45 PM CT: Metricool shows it published.",
-  "url": "https://www.instagram.com/reel/Dhou_McBhoZ/"
+  "url": "https://www.instagram.com/reel/Dhou_McBhoZ/",
+  "tiktok": {
+   "post_id": 498915329,
+   "uuid": "7684423639521447282",
+   "status": "PENDING",
+   "time": "2027-01-04 4:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2027-01-03-plate",
@@ -464,7 +514,14 @@
   "opening": "new: map, three cuts, SOLD stamp; first sentence 2.6 s, movement 3.6 1.9 3.2",
   "note": "Read back: Jan 1, 11:10 AM, video and cover attached, AI label on. No real photos: no browser in this run. Jordan's land swap was dropped: Iran fired missiles toward Aqaba in July 2026. Sources disagree on the trust in 2004 (A$30 million or A$300 million), so the reel says 'most'. Nauru needs \"spell\" Nah-oo-roo or he says 'narrow'. pop.py: burst no longer crashes when a frame lands exactly on its start.",
   "url": "https://www.instagram.com/reel/DhqUB8Jpjv9/",
-  "checked": "2027-01-01 3:45 PM CT: Metricool shows it published (11:10 AM extra)."
+  "checked": "2027-01-01 3:45 PM CT: Metricool shows it published (11:10 AM extra).",
+  "tiktok": {
+   "post_id": 498915381,
+   "uuid": "-3944714754655436056",
+   "status": "PENDING",
+   "time": "2027-01-04 8:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2027-01-01-dispatch",
@@ -513,7 +570,14 @@
     "likes": 4,
     "comments": 1
    }
-  ]
+  ],
+  "tiktok": {
+   "post_id": 498915424,
+   "uuid": "3000553113718965969",
+   "status": "PENDING",
+   "time": "2027-01-05 12:00 PM",
+   "note": "older reel, put on TikTok in order (the owner, Jan 1, 2027)"
+  }
  },
  {
   "id": "2027-01-01-iran",
